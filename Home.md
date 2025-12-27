@@ -1,4 +1,3 @@
 Welcome to the erdosproblems wiki!
 
-* [AI contributions to Erdős problems](| [[728]](https://www.erdosproblems.com/728) | ChatGPT DeepResearch | 15 Dec, 2025 | No significant results found |
-)
+* [AI contributions to Erdős problems](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems)
