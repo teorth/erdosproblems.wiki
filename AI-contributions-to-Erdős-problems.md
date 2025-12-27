@@ -14,12 +14,12 @@ This page collects the various ways in which AI tools have contributed to the un
 | [[897]](https://www.erdosproblems.com/897) |  Archivara | 26 Dec, 2025 | 🟢 Full solution | Wirsing (1981) | 26 Dec, 2025 |
 | [[1026]](https://www.erdosproblems.com/1026)  | Aristotle | 7 Dec, 2025  | 🟢 Full solution | Tidor, Wang, and Yang (2016) | 8 Dec, 2025 
 
-# AI-generated tools applied to problems previously known to be solved
+# AI-generated tools applied to problems previously known to be solved (or partially solved)
 
 | Problem | AI tools used | Date | Literature result | Outcome |  
 | ------- | -------- | -------------- | ----------------- | ---- |
 | [[56]](https://www.erdosproblems.com/56) | Aristotle | 25 Nov, 2025 |  🟢 Ahlswede-Khachatrian (1995) | 🟢 New proof found
-| [[124]](https://www.erdosproblems.com/124) | Gemini DeepThink | 30 Nov, 2025 | 🟡 Aristotle (2025) | 🔴 Did not reproduce a known proof despite hints 
+| [[124]](https://www.erdosproblems.com/124) | Gemini DeepThink | 30 Nov, 2025 | 🟡 Aristotle (2025) | 🔴 Did not reproduce a known partial result despite hints 
 | [[198]](https://www.erdosproblems.com/198)  | AlphaProof | 2025 |  🟢 Baumgartner (1975) | 🟢 New proof found
 | [[264]](https://www.erdosproblems.com/264) | Aristotle | 18 Dec, 2025 | 🟡 Kovač and Tao | 🟡 New proof of partial result; 🔴 no progress on remaining open problems
 | [[493]](https://www.erdosproblems.com/493)  | Bytedance Seed AI4Math | 2025 |  🟢 Seamans (2025) | 🟢 New proof found
