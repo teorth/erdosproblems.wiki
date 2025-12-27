@@ -27,7 +27,7 @@ None reported yet.
 | [[367]](https://www.erdosproblems.com/367) | Boris Alexeev, Wouter van Doorn, Terence Tao | Gemini Deepthink, Aristotle | 20-22 Nov, 2025 |
 
 
-# AI-powered experiments with a negative outcome reported
+# AI-powered experiments (other than literature review) with a negative outcome reported
 | Problem | AI tools used | Date | Outcome | 
 | ------- | -------- | --- | -------------- |
 | [[124]](https://www.erdosproblems.com/124) | Gemini DeepThink | 30 Nov, 2025 | Did not reproduce a known proof despite hints |
