@@ -28,7 +28,7 @@ This page collects the various ways in which AI tools have contributed to the un
 
 | Problem | Human collaborators | AI tools used | Date | Outcome | 
 | ------- | -------- | --- | -------------- | --- |
-| [[367]](https://www.erdosproblems.com/367) | Boris Alexeev, Wouter van Doorn, Terence Tao | Gemini Deepthink, Aristotle | 20-22 Nov, 2025 | 🟢 Full solution
+| [[367]](https://www.erdosproblems.com/367) | Boris Alexeev, Wouter van Doorn, Terence Tao | Gemini Deepthink, Aristotle | 20-22 Nov, 2025 | 🟡 Partial result
 | [[1038]](https://www.erdosproblems.com/1038) | natso38, Terence Tao| ChatGPT, AlphaEvolve | In progress | 🟡 Partial result 
 
 # Problems with an AI-powered literature review
