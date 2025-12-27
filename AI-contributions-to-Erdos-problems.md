@@ -2,7 +2,7 @@
 
 # Fully AI-generated solutions to problems thought open, but for which an earlier human solution was subsequently found:
 
-| Problem | AI tools | AI proof found | Literature result | Literature result found |
+| Problem | AI tools | AI proof found on | Literature result | Literature result found on |
 | ------- | -------- | -------------- | ----------------- | ----------------------- |
 | [[333]](https://www.erdosproblems.com/333) | ChatGPT 5.2 Pro | 25 Dec, 2025 | Erdős and Newman (1977) | 25 Dec, 2025 |
 | [[897]](https://www.erdosproblems.com/897) | Archivara | 26 Dec, 2025 | Wirsing (1981) | 26 Dec, 2025 |
@@ -12,7 +12,7 @@
 
 # Proofs that were formalized by AI
 
-| Problem | Proof to be formalized | AI tool | Formalized on | Other proofs |
+| Problem | Proof to be formalized | AI formalization tools | Formalized on | Other proofs |
 | ------- | -------------- | ------- | -----------| -------- |
 | [[31]](https://www.erdosproblems.com/31) | Lorentz (1954), Wouter van Doorn | ChatGPT, Aristotle | 24 Nov, 2025 |
 | [[56]](https://www.erdosproblems.com/56) | Aristotle (2025) | Aristotle | 25 Nov, 2025 | Ahlswede-Khachatrian (1995) |
@@ -23,4 +23,19 @@
 | [[333]](https://www.erdosproblems.com/333) | GPT-5.2 Pro (2025) | Claude Opus 4.5 | 25 Dec, 2025 | Erdős and Newman (1977)  |
 | [[337]](https://www.erdosproblems.com/337) | Ruzsa and Turjányi (1985) | Aristotle | 10 Dec, 2025 | 
 | [[350]](https://www.erdosproblems.com/350) | Ryavec (1974) | ChatGPT, Aristotle | 25 Nov, 2025 | 
+| [[370]](https://www.erdosproblems.com/370) | Steinerberger (2025) | ChatGPT, Aristotle | 24 Nov, 2025 | 
+| [[418]](https://www.erdosproblems.com/418) | Browkin and Schinzel (1995) | ChatGPT, Aristotle | 22 Nov, 2025 | 
+| [[499]](https://www.erdosproblems.com/499) | Marcus and Minc (1962) | Aristotle | 29 Nov, 2025 | 
+| [[613]](https://www.erdosproblems.com/613) | Pikhurko (2001) | ChatGPT Pro | 4 Nov, 2025 | 
+| [[645]](https://www.erdosproblems.com/645) | Brown and Landman (1999) | ChatGPT, Aristotle| 23 Nov, 2025 | 
+| [[897]](https://www.erdosproblems.com/897) | Erdős and Wirsing (1975) | Aristotle| 27 Nov, 2025 | 
+| [[958]](https://www.erdosproblems.com/958) | Clemen, Dumitrescu, and Liu (2025) | Bytedance Seed AI4Math | 2025 | 
+| [[958]](https://www.erdosproblems.com/958) | Aristotle | Aristotle | 27 Dec, 2025 | Clemen, Dumitrescu, and Liu (2025) 
+| [[967]](https://www.erdosproblems.com/967) | Yip (2025) | Aristotle | 19 Dec, 2025 | 
+| [[1026]](https://www.erdosproblems.com/1026) | Aristotle (2025) | Aristotle | 7 Dec, 2025 | Tidor, Wang, Yang (2016)
+| [[1026]](https://www.erdosproblems.com/1026) | Erdős problems community (2025) | Aristotle | 12 Dec, 2025 | 
+| [[1034]](https://www.erdosproblems.com/1034) | Ma-Tang (2025) | Aristotle | 4 Dec, 2025 | 
+
+ 
+
 
