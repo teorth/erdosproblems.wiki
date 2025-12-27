@@ -58,6 +58,7 @@ None reported yet.
 | [[645]](https://www.erdosproblems.com/645) | GPT-5 | 20 Oct, 2025 | Full solution found |
 | [[689]](https://www.erdosproblems.com/689) | ChatGPT DeepResearch, Gemini DeepResearch | 29 Oct, 2025 | No significant results found |
 | [[700]](https://www.erdosproblems.com/700) | ChatGPT DeepResearch | 17 Dec, 2025 | No significant results found |
+| [[707]](https://www.erdosproblems.com/707) | ChatGPT | 22 Oct, 2025 | Literature proof not found |
 | [[728]](https://www.erdosproblems.com/728) | ChatGPT DeepResearch | 15 Dec, 2025 | No significant results found |
 | [[750]](https://www.erdosproblems.com/750) | GPT-5 | 13 Oct, 2025 | Partial results found |
 | [[786]](https://www.erdosproblems.com/786) | ChatGPT DeepResearch, Gemini DeepResearch | 18 Oct, 2025 | No significant results found |
