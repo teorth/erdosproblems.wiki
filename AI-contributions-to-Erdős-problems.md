@@ -21,6 +21,7 @@ This page collects the various ways in which AI tools have contributed to the un
 | [[56]](https://www.erdosproblems.com/56) | Aristotle | 25 Nov, 2025 | Ahlswede-Khachatrian (1995) | 🟢 New proof found
 | [[124]](https://www.erdosproblems.com/124) | Gemini DeepThink | 30 Nov, 2025 | Aristotle (2025) | 🔴 Did not reproduce a known proof despite hints 
 | [[198]](https://www.erdosproblems.com/198)  | AlphaProof | 2025 | Baumgartner (1975) | 🟢 New proof found
+| [[264]](https://www.erdosproblems.com/264) | Aristotle | 18 Dec, 2025 | Kovač and Tao | 🟡 New proof of partial result
 | [[493]](https://www.erdosproblems.com/493)  | Bytedance Seed AI4Math | 2025 | Seamans (2025) | 🟢 New proof found
 | [[958]](https://www.erdosproblems.com/958) | Aristotle | 27 Dec, 2025 | Clemen, Dumitrescu, and Liu (2025) | 🟢 New proof found
 
@@ -100,7 +101,7 @@ This page collects the various ways in which AI tools have contributed to the un
 | [[105]](https://www.erdosproblems.com/105) |  🟢 Xichuan (2025) | ChatGPT Pro, Aristotle | 17 Nov, 2025 |
 | [[189]](https://www.erdosproblems.com/189) |  🟢 Kovač (2023) | Gemini 3 Pro, Aristotle | 17 Dec, 2025 |
 | [[198]](https://www.erdosproblems.com/198) |  🟢 Baumgartner (1975) | ChatGPT, Aristotle | 24 Nov, 2025 |
-| [[264]](https://www.erdosproblems.com/264) |  🟡 Kovač and Tao (2024)  | Aristotle | 17-18 Dec, 2025 |
+| [[264]](https://www.erdosproblems.com/264) |  🟡 Aristotle  | Aristotle | 17-18 Dec, 2025 | Kovač and Tao (2024)
 | [[303]](https://www.erdosproblems.com/303) |  🟢 Brown and Rödl (1991) | SeedProver | 21 Dec, 2025 |
 | [[333]](https://www.erdosproblems.com/333) | 🟢 GPT-5.2 Pro (2025) | Claude Opus 4.5 | 25 Dec, 2025 | Erdős and Newman (1977)  |
 | [[337]](https://www.erdosproblems.com/337) | 🟢 Ruzsa and Turjányi (1985) | Aristotle | 10 Dec, 2025 | 
