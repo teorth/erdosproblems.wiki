@@ -92,6 +92,7 @@ None reported yet.
 | Problem | Proof to be formalized by | AI tools used to formalize | Formalized on | Other known proofs |
 | ------- | -------------- | ------- | -----------| -------- |
 | [[31]](https://www.erdosproblems.com/31) | Lorentz (1954), Wouter van Doorn | ChatGPT, Aristotle | 24 Nov, 2025 |
+| [[43]](https://www.erdosproblems.com/43) | Barreto (2025) | Aristotle | 21 Dec, 2025 |  |
 | [[56]](https://www.erdosproblems.com/56) | Aristotle (2025) | Aristotle | 25 Nov, 2025 | Ahlswede-Khachatrian (1995) |
 | [[105]](https://www.erdosproblems.com/105) |  Xichuan (2025) | ChatGPT Pro, Aristotle | 17 Nov, 2025 |
 | [[189]](https://www.erdosproblems.com/189) |  Kovač (2023) | Gemini 3 Pro, Aristotle | 17 Dec, 2025 |
