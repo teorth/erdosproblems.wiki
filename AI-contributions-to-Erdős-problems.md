@@ -99,6 +99,7 @@ None reported yet.
 | [[333]](https://www.erdosproblems.com/333) | GPT-5.2 Pro (2025) | Claude Opus 4.5 | 25 Dec, 2025 | Erdős and Newman (1977)  |
 | [[337]](https://www.erdosproblems.com/337) | Ruzsa and Turjányi (1985) | Aristotle | 10 Dec, 2025 | 
 | [[350]](https://www.erdosproblems.com/350) | Ryavec (1974) | ChatGPT, Aristotle | 25 Nov, 2025 | 
+| [[367]](https://www.erdosproblems.com/367) | Erdős problems community (2025) | Aristotle | 22 Nov, 2025 |
 | [[370]](https://www.erdosproblems.com/370) | Steinerberger (2025) | ChatGPT, Aristotle | 24 Nov, 2025 | 
 | [[418]](https://www.erdosproblems.com/418) | Browkin and Schinzel (1995) | ChatGPT, Aristotle | 22 Nov, 2025 | 
 | [[499]](https://www.erdosproblems.com/499) | Marcus and Minc (1962) | Aristotle | 29 Nov, 2025 | 
