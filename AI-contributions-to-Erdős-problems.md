@@ -20,6 +20,7 @@ This page collects the various ways in which AI tools have contributed to the un
 | ------- | -------- | -------------- | ----------------- | ---- |
 | [[56]](https://www.erdosproblems.com/56) | Aristotle | 25 Nov, 2025 | Ahlswede-Khachatrian (1995) | 🟢 New proof found
 | [[124]](https://www.erdosproblems.com/124) | Gemini DeepThink | 30 Nov, 2025 | Aristotle (2025) | 🔴 Did not reproduce a known proof despite hints 
+| [[198]](https://www.erdosproblems.com/198)  | AlphaProof | 2025 | Baumgartner (1975) | 🟢 New proof found
 | [[493]](https://www.erdosproblems.com/493)  | Bytedance Seed AI4Math | 2025 | Seamans (2025) | 🟢 New proof found
 | [[958]](https://www.erdosproblems.com/958) | Aristotle | 27 Dec, 2025 | Clemen, Dumitrescu, and Liu (2025) | 🟢 New proof found
 
