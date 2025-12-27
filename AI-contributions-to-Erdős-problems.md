@@ -1,8 +1,10 @@
 This page collects the various ways in which AI tools have contributed to the understanding of Erdős problems.  Note that a single problem may appear multiple times in these lists.
 
-# Fully AI-generated solutions to previously open problems
+# Fully AI-generated solutions (or partial solutions) to previously open problems
 
-None reported yet.
+| Problem | AI tools used | Date | Outcome | 
+| ------- | -------- | -------------- | ----| 
+| [[124]](https://www.erdosproblems.com/124) | Aristotle | 29 Nov, 2025 | 🟡 Partial result |
 
 # Fully AI-generated solutions to problems thought open, but for which an earlier human solution was subsequently found
 
@@ -17,7 +19,7 @@ None reported yet.
 | Problem | AI tools used | Date | Literature result | Outcome |  
 | ------- | -------- | -------------- | ----------------- | ---- |
 | [[56]](https://www.erdosproblems.com/56) | Aristotle | 25 Nov, 2025 | Ahlswede-Khachatrian (1995) | 🟢 New proof found
-| [[124]](https://www.erdosproblems.com/124) | Gemini DeepThink | 30 Nov, 2025 | | 🔴 Did not reproduce a known proof despite hints 
+| [[124]](https://www.erdosproblems.com/124) | Gemini DeepThink | 30 Nov, 2025 | Aristotle (2025) | 🔴 Did not reproduce a known proof despite hints 
 | [[493]](https://www.erdosproblems.com/493)  | Bytedance Seed AI4Math | 2025 | Seamans (2025) | 🟢 New proof found
 | [[958]](https://www.erdosproblems.com/958) | Aristotle | 27 Dec, 2025 | Clemen, Dumitrescu, and Liu (2025) | 🟢 New proof found
 
@@ -26,7 +28,7 @@ None reported yet.
 | Problem | Human collaborators | AI tools used | Date | Outcome | 
 | ------- | -------- | --- | -------------- | --- |
 | [[367]](https://www.erdosproblems.com/367) | Boris Alexeev, Wouter van Doorn, Terence Tao | Gemini Deepthink, Aristotle | 20-22 Nov, 2025 | 🟢 Full solution
-| [[1038]](https://www.erdosproblems.com/1038) | natso38, Terence Tao| ChatGPT, AlphaEvolve | In progress | 🟡 Partial results 
+| [[1038]](https://www.erdosproblems.com/1038) | natso38, Terence Tao| ChatGPT, AlphaEvolve | In progress | 🟡 Partial result 
 
 # Problems with an AI-powered literature review
 
