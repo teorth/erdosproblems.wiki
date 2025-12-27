@@ -89,7 +89,7 @@ None reported yet.
  
 # Proofs that were formalized by AI
 
-| Problem | Proof to be formalized by | AI formalization tools | Formalized on | Other known proofs |
+| Problem | Proof to be formalized by | AI tools used to formalize | Formalized on | Other known proofs |
 | ------- | -------------- | ------- | -----------| -------- |
 | [[31]](https://www.erdosproblems.com/31) | Lorentz (1954), Wouter van Doorn | ChatGPT, Aristotle | 24 Nov, 2025 |
 | [[56]](https://www.erdosproblems.com/56) | Aristotle (2025) | Aristotle | 25 Nov, 2025 | Ahlswede-Khachatrian (1995) |
