@@ -20,8 +20,8 @@ This page collects the various ways in which AI tools have contributed to the un
 
 
 # AI-powered experiments with a negative outcome reported
-| Problem | AI tools used | Outcome | 
-| ------- | -------- | -------------- |
+| Problem | AI tools used | Date | Outcome | 
+| ------- | -------- | --- | -------------- |
 | [[124]](https://www.erdosproblems.com/124) | Gemini DeepThink | 30 Nov, 2025 | Did not reproduce a known proof despite hints |
 
 # Problems with an AI-powered literature review
