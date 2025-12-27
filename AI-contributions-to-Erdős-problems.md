@@ -10,9 +10,10 @@ This page collects the various ways in which AI tools have contributed to the un
 
 | Problem | AI tools used | Date | Outcome | Literature result | Literature result found on |
 | ------- | -------- | -------------- | ----| ----------------- | ----------------------- |
-| [[333]](https://www.erdosproblems.com/333) | ChatGPT 5.2 Pro | 25 Dec, 2025 | 🟢 Full solution | Erdős and Newman (1977) | 25 Dec, 2025 |
-| [[897]](https://www.erdosproblems.com/897) |  Archivara | 26 Dec, 2025 | 🟢 Full solution | Wirsing (1981) | 26 Dec, 2025 |
-| [[1026]](https://www.erdosproblems.com/1026)  | Aristotle | 7 Dec, 2025  | 🟢 Full solution | Tidor, Wang, and Yang (2016) | 8 Dec, 2025 
+| [[333]](https://www.erdosproblems.com/333) | ChatGPT 5.2 Pro | 25 Dec, 2025 | 🟢 Full solution | 🟢 Erdős and Newman (1977) | 25 Dec, 2025 |
+| [[481]](https://www.erdosproblems.com/481) | Claude, Aristotle | 1 Dec, 2025 | 🟢 Full solution | 🟢 Klarner (1982) | 3 Dec, 2025 |
+| [[897]](https://www.erdosproblems.com/897) |  Archivara | 26 Dec, 2025 | 🟢 Full solution | 🟢 Wirsing (1981) | 26 Dec, 2025 |
+| [[1026]](https://www.erdosproblems.com/1026)  | Aristotle | 7 Dec, 2025  | 🟢 Full solution | 🟢 Tidor, Wang, and Yang (2016) | 8 Dec, 2025 
 
 # AI-generated tools applied to problems previously known to be solved (or partially solved)
 
@@ -52,7 +53,8 @@ This page collects the various ways in which AI tools have contributed to the un
 | [[370]](https://www.erdosproblems.com/370) | ChatGPT DeepReseach, Gemini, Gemini DeepResearch | 17 Oct, 2025 | 🟡 Problem found to be misstated; solutions to variants found |
 | [[387]](https://www.erdosproblems.com/387) | ChatGPT DeepResearch | 1 Nov, 2025 | 🟡 Partial results found |
 | [[421]](https://www.erdosproblems.com/421) | ChatGPT DeepResearch, Gemini DeepResearch | 18 Oct, 2025 | No significant results found |
-| [[481]](https://www.erdosproblems.com/481) | ChatGPT DeepResearch, Gemini DeepResearch | 1 Dec, 2025 | No significant results found |
+| [[481]](https://www.erdosproblems.com/481) | ChatGPT DeepResearch, Gemini DeepResearch | 1 Dec, 2025 | 🟡 Unwittingly reproduced existing proof |
+| [[481]](https://www.erdosproblems.com/481) | ChatGPT | 3 Dec, 2025 | 🟢 Full solution found |
 | [[494]](https://www.erdosproblems.com/494) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[515]](https://www.erdosproblems.com/515) | GPT-5 | 15 Oct, 2025 | 🟢 Full solution found |
 | [[524]](https://www.erdosproblems.com/524) | ChatGPT 5.2 Pro | 27 Dec, 2025 | 🟡 Partial results found  |
