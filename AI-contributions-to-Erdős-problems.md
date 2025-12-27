@@ -40,7 +40,7 @@ This page collects the various ways in which AI tools have contributed to the un
 | [[124]](https://www.erdosproblems.com/124) | ChatGPT DeepResearch, Gemini DeepResearch | 30 Nov, 2025 | No significant results found |
 | [[167]](https://www.erdosproblems.com/167) | GPT-5 | 12 Oct, 2025 | 🟡 Partial results found |
 | [[188]](https://www.erdosproblems.com/188) | GPT-5 | 13 Oct, 2025 | 🟡 Partial results found |
-| [[203]](https://www.erdosproblems.com/203) | ChatGPT DeepResearh, Gemini DeepResearch | 19 Oct, 2025 | No significant results found |
+| [[203]](https://www.erdosproblems.com/203) | ChatGPT DeepResearch, Gemini DeepResearch | 19 Oct, 2025 | No significant results found |
 | [[223]](https://www.erdosproblems.com/223) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[248]](https://www.erdosproblems.com/248) | Gemini DeepResearch | 19 Oct, 2025 | No significant results found |
 | [[330]](https://www.erdosproblems.com/330) | ChatGPT DeepResearch, Gemini DeepResearch, Claude | 19 Dec, 2025 | 🔴 Partial results found; did not find literature proof |
