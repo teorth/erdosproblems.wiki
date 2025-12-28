@@ -1,5 +1,10 @@
 This page collects the various ways in which AI tools have contributed to the understanding of Erdős problems.  Note that a single problem may appear multiple times in these lists.
 
+Legend:
+* 🟢 : full solution to the problem
+* 🟡 : partial solution to the problem
+* 🔴 : failure to make progress on the problem
+
 # Fully AI-generated solutions (or partial solutions) to previously open problems
 
 | Problem | AI tools used | Date | Outcome | 
@@ -115,7 +120,7 @@ This page collects the various ways in which AI tools have contributed to the un
 | [[499]](https://www.erdosproblems.com/499) | 🟢 Marcus and Minc (1962) | Aristotle | 29 Nov, 2025 | 
 | [[613]](https://www.erdosproblems.com/613) | 🟢 Pikhurko (2001) | ChatGPT Pro | 4 Nov, 2025 | 
 | [[645]](https://www.erdosproblems.com/645) | 🟢 Brown and Landman (1999) | ChatGPT, Aristotle| 23 Nov, 2025 | 
-| [[707]](https://www.erdosproblems.com/707) | 🟢 Alexeev and Mixon | ChatGPT | 23 Nov, 2025 | Hall (1947)
+| [[707]](https://www.erdosproblems.com/707) | 🟢 Alexeev and Mixon | ChatGPT | 23 Nov, 2025 | 🟢 Hall (1947)
 | [[897]](https://www.erdosproblems.com/897) | 🟢 Erdős and Wirsing (1975) | Aristotle| 27 Nov, 2025 | 
 | [[958]](https://www.erdosproblems.com/958) | 🟢 Clemen, Dumitrescu, and Liu (2025) | Bytedance Seed AI4Math | 2025 | 
 | [[958]](https://www.erdosproblems.com/958) | 🟢 Aristotle | Aristotle | 27 Dec, 2025 | 🟢 Clemen, Dumitrescu, and Liu (2025) 
