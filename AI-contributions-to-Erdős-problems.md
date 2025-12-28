@@ -51,7 +51,7 @@ Legend:
 | [[203]](https://www.erdosproblems.com/203) | ChatGPT DeepResearch, Gemini DeepResearch | 19 Oct, 2025 | No significant results found |
 | [[223]](https://www.erdosproblems.com/223) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[248]](https://www.erdosproblems.com/248) | Gemini DeepResearch | 19 Oct, 2025 | No significant results found |
-| [[330]](https://www.erdosproblems.com/330) | ChatGPT DeepResearch, Gemini DeepResearch, Claude | 19 Dec, 2025 | 🔴 Partial results found; did not find literature proof |
+| [[330]](https://www.erdosproblems.com/330) | ChatGPT DeepResearch, Gemini DeepResearch, Claude | 19 Dec, 2025 | 🔴 Partial results found (with inaccuracies); did not find literature proof |
 | [[339]](https://www.erdosproblems.com/339) | GPT-5 | 11 Oct, 2025 | 🟢 Full solution found |
 | [[347]](https://www.erdosproblems.com/347) | ChatGPT DeepResearch | 25 Oct, 2025 | 🟢 Full solution found |
 | [[367]](https://www.erdosproblems.com/367) | ChatGPT DeepResearch, Gemini DeepResearch | 22 Nov, 2025 | 🔴 No significant results found; did not find Erdős problems community proof |
