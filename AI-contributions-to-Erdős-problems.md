@@ -81,7 +81,7 @@ Disclaimers: one should interpret the contributions listed here with the followi
 | [[481]](https://www.erdosproblems.com/481) | ChatGPT | 3 Dec, 2025 | 🟢 Full solution found |
 | [[494]](https://www.erdosproblems.com/494) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[515]](https://www.erdosproblems.com/515) | GPT-5 | 15 Oct, 2025 | 🟢 Full solution found |
-| [[516]](https://www.erdosproblems.com/516) | ChatGPT DeepResearch, Claude, Gemini DeepResearch | 28 Dec, 2025 | 🟡 Partial results found, but also hallucinations |
+| [[516]](https://www.erdosproblems.com/516) | ChatGPT DeepResearch, Claude, Gemini DeepResearch | 28 Dec, 2025 | 🟢 Problem found to be misstated; full solution to actual problem found  |
 | [[524]](https://www.erdosproblems.com/524) | ChatGPT 5.2 Pro | 27 Dec, 2025 | 🟡 Partial results found  |
 | [[559]](https://www.erdosproblems.com/559) | ChatGPT DeepResearch, Gemini DeepResearch | 26 Oct, 2025 | 🟡 Partial results found |
 | [[621]](https://www.erdosproblems.com/621) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
