@@ -116,7 +116,8 @@ Legend:
 
 | Problem | Proof to be formalized by | AI tools used to formalize | Formalized on | Other known proofs |
 | ------- | -------------- | ------- | -----------| -------- |
-| [[31]](https://www.erdosproblems.com/31) | 🟢 Lorentz (1954), Wouter van Doorn | ChatGPT, Aristotle | 24 Nov, 2025 |
+| [[26]](https://www.erdosproblems.com/26) | 🟢 Ruzsa | Aristotle | 28 Dec, 2025 |
+| [[31]](https://www.erdosproblems.com/31) | 🟢 Lorentz (1954), Wouter van Doorn (2025) | ChatGPT, Aristotle | 24 Nov, 2025 |
 | [[43]](https://www.erdosproblems.com/43) | 🟡 Barreto (2025) | Aristotle | 21 Dec, 2025 |  |🟢 Ahlswede and Khachatrian (1995) |
 | [[105]](https://www.erdosproblems.com/105) |  🟢 Xichuan (2025) | ChatGPT Pro, Aristotle | 17 Nov, 2025 |
 | [[106]](https://www.erdosproblems.com/106) | 🟡 Baek, Koizumi, and Ueoro (2024) | Aristotle | 10 Dec, 2025 |
@@ -141,6 +142,7 @@ Legend:
 | [[967]](https://www.erdosproblems.com/967) | 🟢 Yip (2025) | Aristotle | 19 Dec, 2025 | 
 | [[1000]](https://www.erdosproblems.com/1000) | 🟢 Haight | ChatGPT, Aristotle | 28 Dec, 2025 | 
 | [[1034]](https://www.erdosproblems.com/1034) | 🟢 Ma-Tang (2025) | Aristotle | 4 Dec, 2025 | 
+| [[1080]](https://www.erdosproblems.com/1080) | 🟢 De Caen and Székely (1992) | Aristotle | 28 Dec, 2025 |
 
  
 
