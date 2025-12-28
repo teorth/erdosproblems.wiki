@@ -24,7 +24,7 @@ Legend:
 
 | Problem | AI tools used | Date | Literature result | Outcome |  
 | ------- | -------- | -------------- | ----------------- | ---- |
-| [[43]](https://www.erdosproblems.com/43) | Aristotle | 4 Dec, 2025 |  🟡 Kstar (2021) | 🟡 New proof of partial result
+| [[43]](https://www.erdosproblems.com/43) | Aristotle | 4 Dec, 2025 |  🟡 Kstar (2025) | 🟡 New proof of partial result
 | [[56]](https://www.erdosproblems.com/56) | Aristotle | 25 Nov, 2025 |  🟢 Ahlswede-Khachatrian (1995) | 🟢 New proof found
 | [[124]](https://www.erdosproblems.com/124) | Gemini DeepThink | 30 Nov, 2025 | 🟡 Aristotle (2025) | 🔴 Did not reproduce a known partial result despite hints 
 | [[198]](https://www.erdosproblems.com/198)  | AlphaProof | 2025 |  🟢 Baumgartner (1975) | 🟢 New proof found
