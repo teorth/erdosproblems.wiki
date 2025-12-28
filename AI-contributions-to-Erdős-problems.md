@@ -10,6 +10,7 @@ Legend:
 | Problem | AI tools used | Date | Outcome | 
 | ------- | -------- | -------------- | ----| 
 | [[36]](https://www.erdosproblems.com/36) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Slight improvement to past construction |
+| [[52]](https://www.erdosproblems.com/52) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🔴 Did not match past constructions |
 | [[64]](https://www.erdosproblems.com/64) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
 | [[67]](https://www.erdosproblems.com/67) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🔴 Did not match past constructions |
 | [[106]](https://www.erdosproblems.com/106) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | Matched past construction |
