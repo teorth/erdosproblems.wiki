@@ -49,6 +49,7 @@ One should interpret the contributions listed here with the following caveats in
 | [[264]](https://www.erdosproblems.com/264) | Aristotle | 18 Dec, 2025 | 🟡 Kovač and Tao (2024) | 🟡 New proof of partial result; 🔴 no progress on remaining open problems
 | [[488]](https://www.erdosproblems.com/488) | Aristotle | 27 Nov, 2025 | 🟡 Alexeev (2024) | 🟡 New disproof of alternate version
 | [[493]](https://www.erdosproblems.com/493) | SeedProver, Aristotle, ChatGPT | 2025 | 🟢 Seamans (2025) | 🟢 New or existing proof found
+| [[942]](https://www.erdosproblems.com/942) | Gemini | 23 Nov, 2025 | 🟡 Erdős (unpublished, 1976) | 🟡 New proof found
 | [[958]](https://www.erdosproblems.com/958) | Aristotle | 27 Dec, 2025 |  🟢 Clemen, Dumitrescu, and Liu (2025) | 🟢 New proof found
 | [[1043]](https://www.erdosproblems.com/1043) | Aristotle | 28 Dec, 2025 |  🟢 Pommerenke (1961) | 🟢 New proof found
 
@@ -73,8 +74,10 @@ One should interpret the contributions listed here with the following caveats in
 | [[223]](https://www.erdosproblems.com/223) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[248]](https://www.erdosproblems.com/248) | Gemini DeepResearch | 19 Oct, 2025 | No significant results found |
 | [[330]](https://www.erdosproblems.com/330) | ChatGPT DeepResearch, Gemini DeepResearch, Claude | 19 Dec, 2025 | 🔴 Partial results found (with inaccuracies); did not find literature proof |
+| [[334]](https://www.erdosproblems.com/334) | Gemini DeepResearch | 19 Nov, 2025 | No significant results found |
 | [[339]](https://www.erdosproblems.com/339) | GPT-5 | 11 Oct, 2025 | 🟢 Full solution found |
 | [[347]](https://www.erdosproblems.com/347) | ChatGPT DeepResearch | 25 Oct, 2025 | 🟢 Full solution found |
+| [[354]](https://www.erdosproblems.com/354) | ChatGPT DeepResearch | 19 Oct, 2025 | 🟡 Partial results found |
 | [[367]](https://www.erdosproblems.com/367) | ChatGPT DeepResearch, Gemini DeepResearch | 22 Nov, 2025 | 🔴 No significant results found; did not find Erdős problems community proof |
 | [[370]](https://www.erdosproblems.com/370) | ChatGPT DeepReseach, Gemini, Gemini DeepResearch | 17 Oct, 2025 | 🟡 Problem found to be misstated; solutions to variants found |
 | [[387]](https://www.erdosproblems.com/387) | ChatGPT DeepResearch | 1 Nov, 2025 | 🟡 Partial results found |
@@ -96,14 +99,17 @@ One should interpret the contributions listed here with the following caveats in
 | [[750]](https://www.erdosproblems.com/750) | GPT-5 | 13 Oct, 2025 | 🟡 Partial results found |
 | [[786]](https://www.erdosproblems.com/786) | ChatGPT DeepResearch, Gemini DeepResearch | 18 Oct, 2025 | No significant results found |
 | [[788]](https://www.erdosproblems.com/788) | GPT-5 | 14 Oct, 2025 | 🟡 Partial results found |
+| [[793]](https://www.erdosproblems.com/793) | ChatGPT DeepResearch | 30 Nov, 2025 | 🟡 Partial results found |
 | [[811]](https://www.erdosproblems.com/811) | GPT-5 | 13 Oct, 2025 | 🟡 Partial results found |
 | [[822]](https://www.erdosproblems.com/822) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[827]](https://www.erdosproblems.com/827) | GPT-5 | 14 Oct, 2025 | 🟡 Partial results found |
 | [[829]](https://www.erdosproblems.com/829) | GPT-5 | 13 Oct, 2025 | 🟡 Partial results found |
+| [[871]](https://www.erdosproblems.com/871) | ChatGPT DeepResearch | 6 Dec, 2025 | 🟡 Partial results found |
 | [[903]](https://www.erdosproblems.com/903) | GPT-5 | 14 Oct, 2025 | 🟢 Full solution found |
 | [[906]](https://www.erdosproblems.com/906) | ChatGPT DeepReseach, Gemini DeepResearch | 17 Oct, 2025 | No significant results found |
 | [[915]](https://www.erdosproblems.com/915) | ChatGPT DeepResearch | 26 Oct, 2025 | 🟡 Partial results found |
 | [[940]](https://www.erdosproblems.com/940) | ChatGPT DeepResearch | 24 Oct, 2025 | No significant results found |
+| [[942]](https://www.erdosproblems.com/942) | ChatGPT DeepResearch | 23 Nov, 2025 | 🟡 Partial results found |
 | [[990]](https://www.erdosproblems.com/990) | ChatGPT DeepResearch, Gemini DeepResearch | 20 Oct, 2025 | 🟡 Partial results found |
 | [[1002]](https://www.erdosproblems.com/1002) | ChatGPT DeepResearch, Gemini DeepResearch | 3 Nov, 2025 | No significant results found |
 | [[1008]](https://www.erdosproblems.com/1008) | ChatGPT, Gemini DeepResearch | 17 Oct, 2025 | No significant results found |
