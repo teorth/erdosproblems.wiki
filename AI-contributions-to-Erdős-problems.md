@@ -5,6 +5,11 @@ Legend:
 * 🟡 : partial solution to the problem
 * 🔴 : failure to make progress on the problem
 
+Disclaimers: one should interpret the contributions listed here with the following caveats in mind.
+* Erdős problems vary widely in difficulty (by several orders of magnitude), with a core of very interesting, but extremely difficult problems at one end of the spectrum, and a "long tail" of under-explored problems at the other, many of which are "low hanging fruit" that are very suitable for being attacked by current AI tools.  Unfortunately, it is hard to tell which problems are which, short of an expert literature review.
+* Many of the problems on the site currently lack a thorough literature review.  In particular, it has already happened multiple times that an AI tool has managed to solve a problem listed as open on the site, only to find shortly afterwards that the problem was in fact solved in the literature; see Section 2 below.
+* The reporting of these AI tools on this page is highly incomplete, particularly with regards to negative results.  One should keep selection bias in mind before drawing any conclusions about the success rate of these tools.
+
 # 1. AI-generated solutions, partial solutions, or negative results for previously open problems
 
 | Problem | AI tools used | Date | Outcome | 
