@@ -117,15 +117,13 @@ Legend:
 | Problem | Proof to be formalized by | AI tools used to formalize | Formalized on | Other known proofs |
 | ------- | -------------- | ------- | -----------| -------- |
 | [[31]](https://www.erdosproblems.com/31) | 🟢 Lorentz (1954), Wouter van Doorn | ChatGPT, Aristotle | 24 Nov, 2025 |
-| [[43]](https://www.erdosproblems.com/43) | 🟡 Barreto (2025) | Aristotle | 21 Dec, 2025 |  |
-| [[56]](https://www.erdosproblems.com/56) | 🟢 Aristotle (2025) | Aristotle | 25 Nov, 2025 | 🟢 Ahlswede and Khachatrian (1995) |
+| [[43]](https://www.erdosproblems.com/43) | 🟡 Barreto (2025) | Aristotle | 21 Dec, 2025 |  |🟢 Ahlswede and Khachatrian (1995) |
 | [[105]](https://www.erdosproblems.com/105) |  🟢 Xichuan (2025) | ChatGPT Pro, Aristotle | 17 Nov, 2025 |
 | [[106]](https://www.erdosproblems.com/106) | 🟡 Baek, Koizumi, and Ueoro (2024) | Aristotle | 10 Dec, 2025 |
 | [[189]](https://www.erdosproblems.com/189) |  🟢 Kovač (2023) | Gemini 3 Pro, Aristotle | 17 Dec, 2025 |
 | [[198]](https://www.erdosproblems.com/198) |  🟢 Baumgartner (1975) | ChatGPT, Aristotle | 24 Nov, 2025 |
 | [[229]](https://www.erdosproblems.com/229) |  🟢 Barth and Schneider (1972) | Aristotle | 28 Dec, 2025 |
 | [[246]](https://www.erdosproblems.com/246) |  🟢 Birch (1959) | Aristotle | 28 Dec, 2025 |
-| [[264]](https://www.erdosproblems.com/264) |  🟡 Aristotle (2025) | Aristotle | 17-18 Dec, 2025 | 🟡 Kovač and Tao (2024)
 | [[303]](https://www.erdosproblems.com/303) |  🟢 Brown and Rödl (1991) | SeedProver | 21 Dec, 2025 |
 | [[333]](https://www.erdosproblems.com/333) | 🟢 GPT-5.2 Pro (2025) | Claude Opus 4.5 | 25 Dec, 2025 | 🟢 Erdős and Newman (1977)  |
 | [[337]](https://www.erdosproblems.com/337) | 🟢 Ruzsa and Turjányi (1985) | Aristotle | 10 Dec, 2025 | 
@@ -142,7 +140,6 @@ Legend:
 | [[958]](https://www.erdosproblems.com/958) | 🟢 Clemen, Dumitrescu, and Liu (2025) | Bytedance Seed AI4Math | 2025 | 
 | [[967]](https://www.erdosproblems.com/967) | 🟢 Yip (2025) | Aristotle | 19 Dec, 2025 | 
 | [[1000]](https://www.erdosproblems.com/1000) | 🟢 Haight | ChatGPT, Aristotle | 28 Dec, 2025 | 
-| [[1026]](https://www.erdosproblems.com/1026) | 🟢 Aristotle (2025) | Aristotle | 7 Dec, 2025 | 🟢 Tidor, Wang, Yang (2016)
 | [[1034]](https://www.erdosproblems.com/1034) | 🟢 Ma-Tang (2025) | Aristotle | 4 Dec, 2025 | 
 
  
