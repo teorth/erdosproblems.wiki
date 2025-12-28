@@ -29,6 +29,7 @@ Legend:
 | [[124]](https://www.erdosproblems.com/124) | Gemini DeepThink | 30 Nov, 2025 | 🟡 Aristotle (2025) | 🔴 Did not reproduce a known partial result despite hints 
 | [[198]](https://www.erdosproblems.com/198)  | AlphaProof | 2025 |  🟢 Baumgartner (1975) | 🟢 New proof found
 | [[264]](https://www.erdosproblems.com/264) | Aristotle | 18 Dec, 2025 | 🟡 Kovač and Tao (2024) | 🟡 New proof of partial result; 🔴 no progress on remaining open problems
+| [[488]](https://www.erdosproblems.com/488) | Aristotle | 27 Nov, 2025 | 🟡 Alexeev (2024) | 🟡 New disproof of alternate version
 | [[493]](https://www.erdosproblems.com/493)  | Bytedance Seed AI4Math | 2025 |  🟢 Seamans (2025) | 🟢 New proof found
 | [[958]](https://www.erdosproblems.com/958) | Aristotle | 27 Dec, 2025 |  🟢 Clemen, Dumitrescu, and Liu (2025) | 🟢 New proof found
 
@@ -117,6 +118,7 @@ Legend:
 | [[367]](https://www.erdosproblems.com/367) | 🟡 Erdős problems community (2025) | Aristotle | 22 Nov, 2025 |
 | [[370]](https://www.erdosproblems.com/370) | 🟢 Steinerberger (2025) | ChatGPT, Aristotle | 24 Nov, 2025 | 
 | [[418]](https://www.erdosproblems.com/418) | 🟢 Browkin and Schinzel (1995) | ChatGPT, Aristotle | 22 Nov, 2025 | 
+| [[480]](https://www.erdosproblems.com/480) | 🟢 Browkin and Schinzel (1995) | Aristotle | 28 Nov, 2025 | 
 | [[499]](https://www.erdosproblems.com/499) | 🟢 Marcus and Minc (1962) | Aristotle | 29 Nov, 2025 | 
 | [[613]](https://www.erdosproblems.com/613) | 🟢 Pikhurko (2001) | ChatGPT Pro | 4 Nov, 2025 | 
 | [[645]](https://www.erdosproblems.com/645) | 🟢 Brown and Landman (1999) | ChatGPT, Aristotle| 23 Nov, 2025 | 
