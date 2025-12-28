@@ -143,7 +143,6 @@ Legend:
 | [[967]](https://www.erdosproblems.com/967) | 🟢 Yip (2025) | Aristotle | 19 Dec, 2025 | 
 | [[1000]](https://www.erdosproblems.com/1000) | 🟢 Haight | ChatGPT, Aristotle | 28 Dec, 2025 | 
 | [[1026]](https://www.erdosproblems.com/1026) | 🟢 Aristotle (2025) | Aristotle | 7 Dec, 2025 | 🟢 Tidor, Wang, Yang (2016)
-| [[1026]](https://www.erdosproblems.com/1026) | 🟢 Erdős problems community (2025) | Aristotle | 12 Dec, 2025 | 
 | [[1034]](https://www.erdosproblems.com/1034) | 🟢 Ma-Tang (2025) | Aristotle | 4 Dec, 2025 | 
 
  
