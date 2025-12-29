@@ -40,7 +40,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[333]](https://www.erdosproblems.com/333) | ChatGPT 5.2 Pro, Claude Opus 4.5 | 25 Dec, 2025 | 🟢 Full solution | 🟢 Erdős and Newman (1977) | 25 Dec, 2025 | Yes 
 | [[897]](https://www.erdosproblems.com/897) |  Archivara | 26 Dec, 2025 | 🟢 Full solution | 🟢 Wirsing (1981) | 26 Dec, 2025 | Yes
 | [[1026]](https://www.erdosproblems.com/1026)  | Aristotle | 7 Dec, 2025  | 🟢 Full solution | 🟢 Tidor, Wang, and Yang (2016) | 8 Dec, 2025 | Only after applying an argument from Seidenberg (1959) 
-| [[1077]](https://www.erdosproblems.com/1077) | Aristotle | 24 Dec, 2025 | 🟡 Trivial counterexample to current formulation of problem | 🟢 Jiang and Longbrake (2025) | 28 Dec, 2025 | No
+| [[1077]](https://www.erdosproblems.com/1077) | Aristotle | 24 Dec, 2025 | 🟡 Trivial counterexample to previous formulation of problem | 🟢 Jiang and Longbrake (2025) | 28 Dec, 2025 | No
 
 # 3. AI-generated tools applied to problems previously known to be solved (or partially solved)
 
