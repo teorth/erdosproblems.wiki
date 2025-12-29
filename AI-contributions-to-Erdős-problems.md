@@ -147,7 +147,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[106]](https://www.erdosproblems.com/106) | 🟡 Baek, Koizumi, and Ueoro (2024) | Aristotle | 10 Dec, 2025 |
 | [[189]](https://www.erdosproblems.com/189) |  🟢 Kovač (2023) | Gemini 3 Pro, Aristotle | 17 Dec, 2025 |
 | [[198]](https://www.erdosproblems.com/198) |  🟢 Baumgartner (1975) | ChatGPT, Aristotle | 24 Nov, 2025 |
-| [[226]](https://www.erdosproblems.com/226) |  🟢 Barth and Schneider (1970) | Aristotle | 29 Dec, 2025 |
+| [[226]](https://www.erdosproblems.com/226) |  🟢 Sato and Rankin (1974) | Aristotle | 29 Dec, 2025 | 🟢 Barth and Schneider (1970)
 | [[229]](https://www.erdosproblems.com/229) |  🟢 Barth and Schneider (1972) | Aristotle | 28 Dec, 2025 |
 | [[246]](https://www.erdosproblems.com/246) |  🟢 Birch (1959) | Aristotle | 28 Dec, 2025 |
 | [[303]](https://www.erdosproblems.com/303) |  🟢 Brown and Rödl (1991) | SeedProver | 21 Dec, 2025 |
