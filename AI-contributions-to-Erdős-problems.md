@@ -122,8 +122,6 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[990]](https://www.erdosproblems.com/990) | ChatGPT DeepResearch, Gemini DeepResearch | 20 Oct, 2025 | 🟡 Partial results found |
 | [[1002]](https://www.erdosproblems.com/1002) | ChatGPT DeepResearch, Gemini DeepResearch | 3 Nov, 2025 | No significant results found |
 | [[1008]](https://www.erdosproblems.com/1008) | GPT-5 | 29 Sep, 2025 | 🟢 Full solution found |
-| [[494]](https://www.erdosproblems.com/494) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
-
 | [[1011]](https://www.erdosproblems.com/1011) | GPT-5 | 13 Oct, 2025 | 🟡 Partial results found |
 | [[1016]](https://www.erdosproblems.com/1016) | ChatGPT DeepResearch, Gemini DeepResearch | 18 Oct, 2025 | 🟡 Partial results found |
 | [[1019]](https://www.erdosproblems.com/1019) | ChatGPT DeepResearch, Gemini DeepResearch | 18 Oct, 2025 | 🟡 Solution claim found, but precise citation not found |
