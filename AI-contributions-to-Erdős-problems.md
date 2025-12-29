@@ -31,12 +31,11 @@ One should interpret the contributions listed here with the following caveats in
 
 # 2. Fully AI-generated solutions to problems thought open, but for which an earlier human solution was subsequently found
 
-| Problem | AI tools used | Date | Outcome | Literature result | Literature result found on |
-| ------- | -------- | -------------- | ----| ----------------- | ----------------------- |
-| [[333]](https://www.erdosproblems.com/333) | ChatGPT 5.2 Pro | 25 Dec, 2025 | 🟢 Full solution | 🟢 Erdős and Newman (1977) | 25 Dec, 2025 |
-| [[481]](https://www.erdosproblems.com/481) | Claude, Aristotle | 1 Dec, 2025 | 🟢 Full solution | 🟢 Klarner (1982) | 3 Dec, 2025 |
-| [[897]](https://www.erdosproblems.com/897) |  Archivara | 26 Dec, 2025 | 🟢 Full solution | 🟢 Wirsing (1981) | 26 Dec, 2025 |
-| [[1026]](https://www.erdosproblems.com/1026)  | Aristotle | 7 Dec, 2025  | 🟢 Full solution | 🟢 Tidor, Wang, and Yang (2016) | 8 Dec, 2025 
+| Problem | AI tools used | Date | Outcome | Literature result | Literature result found on | Similar proofs? |
+| ------- | -------- | -------------- | ----| ----------------- | ----------------------- | --- |
+| [[333]](https://www.erdosproblems.com/333) | ChatGPT 5.2 Pro | 25 Dec, 2025 | 🟢 Full solution | 🟢 Erdős and Newman (1977) | 25 Dec, 2025 | Yes 
+| [[897]](https://www.erdosproblems.com/897) |  Archivara | 26 Dec, 2025 | 🟢 Full solution | 🟢 Wirsing (1981) | 26 Dec, 2025 | Yes
+| [[1026]](https://www.erdosproblems.com/1026)  | Aristotle | 7 Dec, 2025  | 🟢 Full solution | 🟢 Tidor, Wang, and Yang (2016) | 8 Dec, 2025 | Only after applying an argument from Seidenberg (1959) 
 
 # 3. AI-generated tools applied to problems previously known to be solved (or partially solved)
 
@@ -133,7 +132,7 @@ One should interpret the contributions listed here with the following caveats in
 | ------- | -------------- | ------- | -----------| -------- |
 | [[26]](https://www.erdosproblems.com/26) | 🟢 Ruzsa | Aristotle | 28 Dec, 2025 |
 | [[31]](https://www.erdosproblems.com/31) | 🟢 Lorentz (1954), Wouter van Doorn (2025) | ChatGPT, Aristotle | 24 Nov, 2025 |
-| [[43]](https://www.erdosproblems.com/43) | 🟡 Barreto (2025) | Aristotle | 21 Dec, 2025 |  |🟢 Ahlswede and Khachatrian (1995) |
+| [[43]](https://www.erdosproblems.com/43) | 🟡 Barreto (2025) | Claude, Aristotle | 21 Dec, 2025 |  |🟢 Ahlswede and Khachatrian (1995) |
 | [[105]](https://www.erdosproblems.com/105) |  🟢 Xichuan (2025) | ChatGPT Pro, Aristotle | 17 Nov, 2025 |
 | [[106]](https://www.erdosproblems.com/106) | 🟡 Baek, Koizumi, and Ueoro (2024) | Aristotle | 10 Dec, 2025 |
 | [[189]](https://www.erdosproblems.com/189) |  🟢 Kovač (2023) | Gemini 3 Pro, Aristotle | 17 Dec, 2025 |
@@ -148,6 +147,7 @@ One should interpret the contributions listed here with the following caveats in
 | [[370]](https://www.erdosproblems.com/370) | 🟢 Steinerberger (2025) | ChatGPT, Aristotle | 24 Nov, 2025 | 
 | [[418]](https://www.erdosproblems.com/418) | 🟢 Browkin and Schinzel (1995) | ChatGPT, Aristotle | 22 Nov, 2025 | 
 | [[480]](https://www.erdosproblems.com/480) | 🟢 Browkin and Schinzel (1995) | Aristotle | 28 Nov, 2025 | 
+| [[481]](https://www.erdosproblems.com/481) | 🟢 Barreto (2025) | Claude, Aristotle | 1 Dec, 2025 | 🟢 Klarner (1982) 
 | [[499]](https://www.erdosproblems.com/499) | 🟢 Marcus and Minc (1962) | Aristotle | 29 Nov, 2025 | 
 | [[613]](https://www.erdosproblems.com/613) | 🟢 Pikhurko (2001) | ChatGPT Pro | 4 Nov, 2025 | 
 | [[645]](https://www.erdosproblems.com/645) | 🟢 Brown and Landman (1999) | ChatGPT, Aristotle| 23 Nov, 2025 | 
