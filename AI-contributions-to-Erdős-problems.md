@@ -156,7 +156,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[367]](https://www.erdosproblems.com/367) | 🟡 Erdős problems community (2025) | Aristotle | 22 Nov, 2025 |
 | [[370]](https://www.erdosproblems.com/370) | 🟢 Steinerberger (2025) | ChatGPT, Aristotle | 24 Nov, 2025 | 
 | [[418]](https://www.erdosproblems.com/418) | 🟢 Browkin and Schinzel (1995) | ChatGPT, Aristotle | 22 Nov, 2025 | 
-| [[480]](https://www.erdosproblems.com/480) | 🟢 Browkin and Schinzel (1995) | Aristotle | 28 Nov, 2025 | 
+| [[480]](https://www.erdosproblems.com/480) | 🟢 Chung and Graham (1984) | Aristotle | 28 Nov, 2025 | 
 | [[481]](https://www.erdosproblems.com/481) | 🟢 Barreto (2025) | Claude, Aristotle | 1 Dec, 2025 | 🟢 Klarner (1982) 
 | [[499]](https://www.erdosproblems.com/499) | 🟢 Marcus and Minc (1962) | Aristotle | 29 Nov, 2025 | 
 | [[613]](https://www.erdosproblems.com/613) | 🟢 Pikhurko (2001) | ChatGPT Pro | 4 Nov, 2025 | 
