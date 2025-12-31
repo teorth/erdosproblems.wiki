@@ -174,6 +174,11 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[1034]](https://www.erdosproblems.com/1034) | 🟢 Ma-Tang (2025) | Aristotle | 4 Dec, 2025 | 
 | [[1080]](https://www.erdosproblems.com/1080) | 🟢 De Caen and Székely (1992) | Aristotle | 28 Dec, 2025 |
 
- 
+# 7. Human solutions with some secondary AI tool use
 
+| Problem | Result | Date | AI tools used | Nature of tool use| 
+| ------- | -------- | --- | -------------- | --- |
+| [[69]](https://www.erdosproblems.com/69), [[248]](https://www.erdosproblems.com/248), [[946]](https://www.erdosproblems.com/946) | 🟢🟢🟡 Tao and Teravainen | 1 Dec, 2025 | ChatGPT | Numerics and image generation
+| [[114]](https://www.erdosproblems.com/114) | 🟡 Tao | 13 Dec, 2025 | Gemini, AlphaEvolve | Initial numerics, code and image generation
+| [[682]](https://www.erdosproblems.com/682) | 🟢 Gafni and Tao | 8 Aug, 2025 | ChatGPT | Initial code generation
 
