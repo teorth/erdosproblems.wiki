@@ -133,6 +133,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[1043]](https://www.erdosproblems.com/1043) | GPT-5 | 12 Oct, 2025 | 🟢 Full solution found |
 | [[1079]](https://www.erdosproblems.com/1079) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[1099]](https://www.erdosproblems.com/1099) | ChatGPT DeepResearch, Gemini, Gemini DeepResearch | 19 Oct, 2025 | 🟢 Full solution found |
+| [[1124]](https://www.erdosproblems.com/1124) | ChatGPT | 31 Dec, 2025 | 🟢 Full solution to proposed variant found |
 
 
 
