@@ -184,3 +184,9 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[114]](https://www.erdosproblems.com/114) | 🟡 Tao | 13 Dec, 2025 | Gemini, AlphaEvolve | Initial numerics, code and image generation
 | [[682]](https://www.erdosproblems.com/682) | 🟢 Gafni and Tao | 8 Aug, 2025 | ChatGPT | Initial code generation
 
+# 8. Pending assessment
+
+| Problem | AI tools used | Date | Status |
+| ------- | ------------- | ---- | ------ |
+| [[728]](https://www.erdosproblems.com/728) | GPT-5.2, Aristotle | 4 Jan, 2026 | Obtained formal proof, but whether it answers intended question is still unclear
+| [[871]](https://www.erdosproblems.com/871) | Aristotle, Claude Opus 4.5 | 5 Jan, 2026 | Obtained formal proof, but how much to credit AI parts is still unclear
