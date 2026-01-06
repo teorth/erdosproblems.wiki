@@ -30,6 +30,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[391]](https://www.erdosproblems.com/391) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🔴 Did not match past constructions |
 | [[493]](https://www.erdosproblems.com/493) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
 | [[507]](https://www.erdosproblems.com/507) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Surpassed some past constructions |
+| [[728]](https://www.erdosproblems.com/728) | Aristotle, ChatGPT 5.2 Pro | 6 Jan, 2026 | 🟢 Full solution (Lean) |
 | [[1097]](https://www.erdosproblems.com/1097) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Slight improvement to past construction |
 
 
@@ -37,8 +38,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 
 | Problem | AI tools used | Date | Outcome | Literature result | Literature result found on | Similar proofs? |
 | ------- | -------- | -------------- | ----| ----------------- | ----------------------- | --- |
-| [[333]](https://www.erdosproblems.com/333) | ChatGPT 5.2 Pro, Claude Opus 4.5 | 25 Dec, 2025 | 🟢 Full solution | 🟢 Erdős and Newman (1977) | 25 Dec, 2025 | Yes 
-| [[728]](https://www.erdosproblems.com/728) | Aristotle, ChatGPT | 5 Jan, 2026 | 🟢 Full solution | 🟡 Pomerance (2015) | 5 Jan, 2026 | Yes, though the full solution required an additional (human-generated) observation
+| [[333]](https://www.erdosproblems.com/333) | ChatGPT 5.2 Pro, Claude Opus 4.5 | 25 Dec, 2025 | 🟢 Full solution | 🟢 Erdős and Newman (1977) | 25 Dec, 2025 | Yes
 | [[897]](https://www.erdosproblems.com/897) |  Archivara | 26 Dec, 2025 | 🟢 Full solution | 🟢 Wirsing (1981) | 26 Dec, 2025 | Yes
 | [[1026]](https://www.erdosproblems.com/1026)  | Aristotle | 7 Dec, 2025  | 🟢 Full solution | 🟢 Tidor, Wang, and Yang (2016) | 8 Dec, 2025 | Only after applying an argument from Seidenberg (1959) 
 | [[1077]](https://www.erdosproblems.com/1077) | Aristotle | 24 Dec, 2025 | 🟡 Trivial counterexample to previous formulation of problem | 🟢 Jiang and Longbrake (2025) | 28 Dec, 2025 | No
@@ -190,5 +190,4 @@ If the social media post is very recent, then most likely the claim is undergoin
 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
-| [[728]](https://www.erdosproblems.com/728) | GPT-5.2, Aristotle | 4 Jan, 2026 | Obtained formal proof, but whether it answers intended question is still unclear
-| [[871]](https://www.erdosproblems.com/871) | Aristotle, Claude Opus 4.5 | 5 Jan, 2026 | Obtained formal proof, but how much to credit AI parts is still unclear
+| [[871]](https://www.erdosproblems.com/871) | Claude Opus 4.5, Gemini 3 Pro | 5 Jan, 2026 | Obtained formal proof, but how much to credit AI parts is still unclear
