@@ -30,7 +30,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[391]](https://www.erdosproblems.com/391) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🔴 Did not match past constructions |
 | [[493]](https://www.erdosproblems.com/493) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
 | [[507]](https://www.erdosproblems.com/507) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Surpassed some past constructions |
-| [[728]](https://www.erdosproblems.com/728) | Aristotle, ChatGPT | 5 Jan, 2026 | 🟡 Partial result |
+| [[728]](https://www.erdosproblems.com/728) | Aristotle, ChatGPT | 5 Jan, 2026 | 🟢 Full solution (similar to 🟡 Pomerance (2015)) |
 | [[1097]](https://www.erdosproblems.com/1097) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Slight improvement to past construction |
 
 
