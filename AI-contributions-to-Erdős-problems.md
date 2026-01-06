@@ -47,7 +47,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 
 | Problem | AI tools used | Date | Literature result | Outcome |  
 | ------- | -------- | -------------- | ----------------- | ---- |
-| [[43]](https://www.erdosproblems.com/43) | Aristotle | 4 Dec, 2025 |  🟡 Baretto (2025) | 🟡 New proof of partial result
+| [[43]](https://www.erdosproblems.com/43) | Aristotle | 4 Dec, 2025 |  🟡 Barreto (2025) | 🟡 New proof of partial result
 | [[124]](https://www.erdosproblems.com/124) | Gemini DeepThink | 30 Nov, 2025 | 🟡 Aristotle (2025) | 🔴 Did not reproduce a known partial result despite hints 
 | [[198]](https://www.erdosproblems.com/198)  | AlphaProof | 2025 |  🟢 Baumgartner (1975) | 🟢 New proof found
 | [[264]](https://www.erdosproblems.com/264) | Aristotle | 18 Dec, 2025 | 🟡 Kovač and Tao (2024) | 🟡 New proof of partial result; 🔴 no progress on remaining open problems
