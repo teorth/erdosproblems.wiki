@@ -38,7 +38,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | Problem | AI tools used | Date | Outcome | Literature result | Literature result found on | Similar proofs? |
 | ------- | -------- | -------------- | ----| ----------------- | ----------------------- | --- |
 | [[333]](https://www.erdosproblems.com/333) | ChatGPT 5.2 Pro, Claude Opus 4.5 | 25 Dec, 2025 | 🟢 Full solution | 🟢 Erdős and Newman (1977) | 25 Dec, 2025 | Yes 
-| [[728]](https://www.erdosproblems.com/728) | Aristotle, ChatGPT | 5 Jan, 2026 | 🟢 Full solution | 🟡 Pomerance (2015) | 5 Jan, 2025 | Yes, though the full solution required an additional (human-generated) observation
+| [[728]](https://www.erdosproblems.com/728) | Aristotle, ChatGPT | 5 Jan, 2026 | 🟢 Full solution | 🟡 Pomerance (2015) | 5 Jan, 2026 | Yes, though the full solution required an additional (human-generated) observation
 | [[897]](https://www.erdosproblems.com/897) |  Archivara | 26 Dec, 2025 | 🟢 Full solution | 🟢 Wirsing (1981) | 26 Dec, 2025 | Yes
 | [[1026]](https://www.erdosproblems.com/1026)  | Aristotle | 7 Dec, 2025  | 🟢 Full solution | 🟢 Tidor, Wang, and Yang (2016) | 8 Dec, 2025 | Only after applying an argument from Seidenberg (1959) 
 | [[1077]](https://www.erdosproblems.com/1077) | Aristotle | 24 Dec, 2025 | 🟡 Trivial counterexample to previous formulation of problem | 🟢 Jiang and Longbrake (2025) | 28 Dec, 2025 | No
