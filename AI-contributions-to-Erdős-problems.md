@@ -107,6 +107,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[645]](https://www.erdosproblems.com/645) | GPT-5 | 20 Oct, 2025 | 🟢 Full solution found |
 | [[686]](https://www.erdosproblems.com/686) | ChatGPT, Gemini DeepThink, Gemini DeepResearch | 18 Oct, 2025 | No significant results found  |
 | [[689]](https://www.erdosproblems.com/689) | ChatGPT DeepResearch, Gemini DeepResearch | 29 Oct, 2025 | No significant results found |
+| [[672]](https://www.erdosproblems.com/672) | ChatGPT | 7 Jan, 2025 | 🟡 Partial results found |
 | [[700]](https://www.erdosproblems.com/700) | ChatGPT DeepResearch | 17 Dec, 2025 | No significant results found |
 | [[707]](https://www.erdosproblems.com/707) | ChatGPT | 22 Oct, 2025 | 🔴 Literature proof not found |
 | [[728]](https://www.erdosproblems.com/728) | ChatGPT DeepResearch | 15 Dec, 2025 | No significant results found |
@@ -188,7 +189,13 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[114]](https://www.erdosproblems.com/114) | 🟡 Tao | 13 Dec, 2025 | Gemini, AlphaEvolve | Initial numerics, code and image generation
 | [[682]](https://www.erdosproblems.com/682) | 🟢 Gafni and Tao | 8 Aug, 2025 | ChatGPT | Initial code generation
 
-# 8. Pending assessment
+# 8.  AI tools used to rewrite an existing argument
+| Problem | AI tools used | Date | Previous argument |
+| ------- | ------------- | ---- | ------ |
+| [[728]](https://www.erdosproblems.com/728) | Aristotle, ChatGPT | 5-7 Jan, 2026 | 🟢 Barreto / ChatGPT / Aristotle (2026)
+
+
+# 9. Pending assessment
 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
