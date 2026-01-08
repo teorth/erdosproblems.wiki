@@ -174,6 +174,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[541]](https://www.erdosproblems.com/541) | 🟢 Grynkiewicz (2011) | ChatGPT, Aristotle | 30 Dec, 2025 | 🟢 Gao, Hamidoune, and Wang (2010) 
 | [[613]](https://www.erdosproblems.com/613) | 🟢 Pikhurko (2001) | ChatGPT Pro | 4 Nov, 2025 | 
 | [[645]](https://www.erdosproblems.com/645) | 🟢 Brown and Landman (1999) | ChatGPT, Aristotle| 23 Nov, 2025 | 
+| [[689]](https://www.erdosproblems.com/689) | 🟢 Cambie (2025) | Aristotle| 7 Jan, 2026 | 
 | [[707]](https://www.erdosproblems.com/707) | 🟢 Hall (1947) | ChatGPT | 23 Nov, 2025 | 🟢 Alexeev and Mixon (2025)
 | [[897]](https://www.erdosproblems.com/897) | 🟢 Erdős and Wirsing (1975) | Aristotle| 27 Nov, 2025 | 
 | [[958]](https://www.erdosproblems.com/958) | 🟢 Clemen, Dumitrescu, and Liu (2025) | Bytedance Seed AI4Math | 2025 | 
