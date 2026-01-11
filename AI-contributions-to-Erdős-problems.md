@@ -24,6 +24,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | Problem | AI tools used | Date | Outcome | 
 | ------- | -------- | -------------- | ----| 
 | [[36]](https://www.erdosproblems.com/36) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Slight improvement to past construction |
+| [[51]](https://www.erdosproblems.com/51) | ChatGPT (free version) | 11 Jan, 2026 | 🔴 Incorrect proof found |
 | [[52]](https://www.erdosproblems.com/52) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🔴 Did not match past constructions |
 | [[64]](https://www.erdosproblems.com/64) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
 | [[67]](https://www.erdosproblems.com/67) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🔴 Did not match past constructions |
