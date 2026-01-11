@@ -29,7 +29,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[67]](https://www.erdosproblems.com/67) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🔴 Did not match past constructions |
 | [[106]](https://www.erdosproblems.com/106) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | Matched past construction |
 | [[124]](https://www.erdosproblems.com/124) | Aristotle | 29 Nov, 2025 | 🟡 Partial result (Lean) |
-| [[205]](https://www.erdosproblems.com/205) | Aristotle, ChatGPT 5.2 Pro | 10 Jan, 2026 | 🟢 Full solution (Lean) |
+| [[205]](https://www.erdosproblems.com/205) | Aristotle, ChatGPT 5.2 Thinking | 10 Jan, 2026 | 🟢 Full solution (Lean) |
 | [[391]](https://www.erdosproblems.com/391) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🔴 Did not match past constructions |
 | [[477]](https://www.erdosproblems.com/477) | AlphaProof | 7 Jan, 2026 | 🟡 Proof of variant problem (Lean) |
 | [[493]](https://www.erdosproblems.com/493) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
@@ -44,11 +44,11 @@ If the social media post is very recent, then most likely the claim is undergoin
 
 | Problem | AI tools used | Date | Outcome | Literature result | Literature result found on | Similar proofs? |
 | ------- | -------- | -------------- | ----| ----------------- | ----------------------- | --- |
-| [[333]](https://www.erdosproblems.com/333) | ChatGPT 5.2 Pro, Claude Opus 4.5 | 25 Dec, 2025 | 🟢 Full solution | 🟢 Erdős and Newman (1977) | 25 Dec, 2025 | Yes
+| [[333]](https://www.erdosproblems.com/333) | ChatGPT 5.2 Pro, Claude Opus 4.5 | 25 Dec, 2025 | 🟢 Full solution (Lean) | 🟢 Erdős and Newman (1977) | 25 Dec, 2025 | Yes
 | [[397]](https://www.erdosproblems.com/397) | ChatGPT 5.2 Pro | 10 Jan, 2026 | 🟢 Full solution | 🟢 Elkies (2013) | 10 Jan, 2026 | No
 | [[897]](https://www.erdosproblems.com/897) |  Archivara | 26 Dec, 2025 | 🟢 Full solution | 🟢 Wirsing (1981) | 26 Dec, 2025 | Yes
-| [[1026]](https://www.erdosproblems.com/1026)  | Aristotle | 7 Dec, 2025  | 🟢 Full solution | 🟢 Tidor, Wang, and Yang (2016) | 8 Dec, 2025 | Only after applying an argument from Seidenberg (1959) 
-| [[1077]](https://www.erdosproblems.com/1077) | Aristotle | 24 Dec, 2025 | 🟡 Trivial counterexample to previous formulation of problem | 🟢 Jiang and Longbrake (2025) | 28 Dec, 2025 | No
+| [[1026]](https://www.erdosproblems.com/1026)  | Aristotle | 7 Dec, 2025  | 🟢 Full solution (Lean) | 🟢 Tidor, Wang, and Yang (2016) | 8 Dec, 2025 | Only after applying an argument from Seidenberg (1959) 
+| [[1077]](https://www.erdosproblems.com/1077) | Aristotle | 24 Dec, 2025 | 🟡 Trivial counterexample to previous formulation of problem (Lean) | 🟢 Jiang and Longbrake (2025) | 28 Dec, 2025 | No
 
 # 3. AI-generated tools applied to problems previously known to be solved (or partially solved)
 
