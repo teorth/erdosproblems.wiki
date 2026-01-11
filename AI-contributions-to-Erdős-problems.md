@@ -31,6 +31,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[124]](https://www.erdosproblems.com/124) | Aristotle | 29 Nov, 2025 | 🟡 Partial result (Lean) |
 | [[205]](https://www.erdosproblems.com/205) | Aristotle, ChatGPT 5.2 Pro | 10 Jan, 2026 | 🟢 Full solution (Lean) |
 | [[391]](https://www.erdosproblems.com/391) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🔴 Did not match past constructions |
+| [[397]](https://www.erdosproblems.com/397) | ChatGPT 5.2 Pro | 10 Jan, 2026 | 🟢 Full solution |
 | [[477]](https://www.erdosproblems.com/477) | AlphaProof | 7 Jan, 2026 | 🟡 Proof of variant problem (Lean) |
 | [[493]](https://www.erdosproblems.com/493) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
 | [[507]](https://www.erdosproblems.com/507) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Surpassed some past constructions |
