@@ -60,6 +60,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[124]](https://www.erdosproblems.com/124) | Gemini DeepThink | 30 Nov, 2025 | 🟡 Aristotle (2025) | 🔴 Did not reproduce a known partial result despite hints 
 | [[198]](https://www.erdosproblems.com/198)  | AlphaProof | 2025 |  🟢 Baumgartner (1975) | 🟢 New proof found
 | [[264]](https://www.erdosproblems.com/264) | Aristotle | 18 Dec, 2025 | 🟡 Kovač and Tao (2024) | 🟡 New proof of partial result (Lean); 🔴 no progress on remaining open problems
+| [[379]](https://www.erdosproblems.com/379) | Seed-Prover 1.5 | 21 Dec, 2025 |  🟢 Cambie, Kovač and Tao (2025) | 🟢 New proof found
 | [[392]](https://www.erdosproblems.com/392) | GPT-5.2 Pro, Aristotle | 31 Dec, 2025 |  🟢 Erdős and Graham (unpublished, 1980), Cambie (2025) | Unable to reconstruct proof
 | [[488]](https://www.erdosproblems.com/488) | Aristotle | 27 Nov, 2025 | 🟡 Cambie (2025) | 🟡 New disproof of alternate version (Lean)
 | [[493]](https://www.erdosproblems.com/493) | SeedProver, Aristotle, ChatGPT | 2025 | 🟢 Seamans (2025) | 🟢 New or existing proof found (Lean)
@@ -153,10 +154,6 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[1079]](https://www.erdosproblems.com/1079) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[1099]](https://www.erdosproblems.com/1099) | ChatGPT DeepResearch, Gemini, Gemini DeepResearch | 19 Oct, 2025 | 🟢 Full solution found |
 | [[1124]](https://www.erdosproblems.com/1124) | ChatGPT | 31 Dec, 2025 | 🟢 Full solution to proposed variant found |
-
-
-
-
  
 # 6. Proofs that were formalized by AI
 
@@ -208,8 +205,15 @@ If the social media post is very recent, then most likely the claim is undergoin
 | ------- | ------------- | ---- | ------ |
 | [[728]](https://www.erdosproblems.com/728) | Aristotle, ChatGPT | 5-7 Jan, 2026 | 🟢 Barreto / ChatGPT / Aristotle (2026)
 
+# 9.  AI tools used to perform numerical exploration
 
-# 9. Pending assessment
+| Problem | Date | AI tools used | Nature of tool use| 
+| ------- | --- | -------------- | --- |
+| [[271]](https://www.erdosproblems.com/271) | 11 Jan, 2026 | Unspecified | OEIS sequence generation
+| [[872]](https://www.erdosproblems.com/872) | 11 Jan, 2026 | ChatGPT | OEIS sequence generation
+
+
+# 10. Pending assessment
 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
