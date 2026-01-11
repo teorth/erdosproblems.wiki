@@ -100,6 +100,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[367]](https://www.erdosproblems.com/367) | ChatGPT DeepResearch, Gemini DeepResearch | 22 Nov, 2025 | 🔴 No significant results found; did not find Erdős problems community proof |
 | [[370]](https://www.erdosproblems.com/370) | ChatGPT DeepReseach, Gemini, Gemini DeepResearch | 17 Oct, 2025 | 🟡 Problem found to be misstated; solutions to variants found |
 | [[387]](https://www.erdosproblems.com/387) | ChatGPT DeepResearch | 1 Nov, 2025 | 🟡 Partial results found |
+| [[397]](https://www.erdosproblems.com/397) | ChatGPT DeepResearch | 10 Jan, 2026 | 🟢 Full solution found  |
 | [[401]](https://www.erdosproblems.com/401) | Claude | Jan 10, 2026 | No significant results found |
 | [[421]](https://www.erdosproblems.com/421) | ChatGPT DeepResearch, Gemini DeepResearch | 18 Oct, 2025 | No significant results found |
 | [[434]](https://www.erdosproblems.com/434) | GPT-5 | 29 Oct, 2025 | 🔴 Literature proof not found |
