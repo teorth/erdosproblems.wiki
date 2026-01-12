@@ -64,6 +64,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[392]](https://www.erdosproblems.com/392) | GPT-5.2 Pro, Aristotle | 31 Dec, 2025 |  🟢 Erdős and Graham (unpublished, 1980), Cambie (2025) | Unable to reconstruct proof
 | [[488]](https://www.erdosproblems.com/488) | Aristotle | 27 Nov, 2025 | 🟡 Cambie (2025) | 🟡 New disproof of alternate version (Lean)
 | [[493]](https://www.erdosproblems.com/493) | SeedProver, Aristotle, ChatGPT | 2025 | 🟢 Seamans (2025) | 🟢 New or existing proof found (Lean)
+| [[679]](https://www.erdosproblems.com/679) | 🟡 DottedCalculator (2025) | Aristotle| 12 Jan, 2026 | 🟡 Improved proof by reducing dependence on prime number theorem
 | [[871]](https://www.erdosproblems.com/871) | Claude Opus 4.5, Gemini 3 Pro | 5 Jan, 2026 | 🟡 Erdős and Nathanson (1989) | 🟢 Existing partial result upgraded to full solution (Lean)
 | [[942]](https://www.erdosproblems.com/942) | Gemini | 23 Nov, 2025 | 🟡 Erdős (unpublished, 1976) | 🟡 New proof found
 | [[958]](https://www.erdosproblems.com/958) | Aristotle | 27 Dec, 2025 |  🟢 Clemen, Dumitrescu, and Liu (2025) | 🟢 New proof found (Lean)
@@ -183,7 +184,6 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[613]](https://www.erdosproblems.com/613) | 🟢 Pikhurko (2001) | ChatGPT Pro | 4 Nov, 2025 | 
 | [[645]](https://www.erdosproblems.com/645) | 🟢 Brown and Landman (1999) | ChatGPT, Aristotle| 23 Nov, 2025 | 
 | [[678]](https://www.erdosproblems.com/678) | 🟢 Cambie (2025) | Aristotle| 7 Jan, 2026 | 
-| [[679]](https://www.erdosproblems.com/679) | 🟡 DottedCalculator (2025) | Aristotle| 12 Jan, 2026 | 
 | [[707]](https://www.erdosproblems.com/707) | 🟢 Hall (1947) | ChatGPT | 23 Nov, 2025 | 🟢 Alexeev and Mixon (2025)
 | [[845]](https://www.erdosproblems.com/845) | 🟢 van Doorn and Everts (2025) | Aristotle | 8 Jan, 2026 |
 | [[897]](https://www.erdosproblems.com/897) | 🟢 Erdős and Wirsing (1975) | Aristotle| 27 Nov, 2025 | 
