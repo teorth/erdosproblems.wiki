@@ -37,7 +37,6 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[486]](https://www.erdosproblems.com/486) | ChatGPT 5.2 | 11 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of the problem |
 | [[493]](https://www.erdosproblems.com/493) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
 | [[507]](https://www.erdosproblems.com/507) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Surpassed some past constructions |
-| [[729]](https://www.erdosproblems.com/729) | Aristotle, ChatGPT 5.2 Pro | 8-10 Jan, 2026 | 🟢 Full solution (Lean), using a modification of the solution to #728 |
 | [[949]](https://www.erdosproblems.com/949) | AlphaProof | 7 Jan, 2026 | 🟡 Proof of variant problem (Lean) |
 | [[1097]](https://www.erdosproblems.com/1097) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Slight improvement to past construction |
 
@@ -55,7 +54,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[1026]](https://www.erdosproblems.com/1026)  | Aristotle | 7 Dec, 2025  | 🟢 Full solution (Lean) | 🟢 Tidor, Wang, and Yang (2016) | 8 Dec, 2025 | Only after applying an argument from Seidenberg (1959) 
 | [[1077]](https://www.erdosproblems.com/1077) | Aristotle | 24 Dec, 2025 | 🟡 Trivial counterexample to previous formulation of problem (Lean) | 🟢 Jiang and Longbrake (2025) | 28 Dec, 2025 | No
 
-# 3. AI-generated tools applied to problems previously known to be solved (or partially solved)
+# 3. AI-generated tools applied to problems with previously known full or partial solutions
 
 | Problem | AI tools used | Date | Literature result | Outcome |  
 | ------- | -------- | -------------- | ----------------- | ---- |
@@ -68,6 +67,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[488]](https://www.erdosproblems.com/488) | Aristotle | 27 Nov, 2025 | 🟡 Cambie (2025) | 🟡 New disproof of alternate version (Lean)
 | [[493]](https://www.erdosproblems.com/493) | SeedProver, Aristotle, ChatGPT | 2025 | 🟢 Seamans (2025) | 🟢 New or existing proof found (Lean)
 | [[679]](https://www.erdosproblems.com/679) | Aristotle| 12 Jan, 2026 | 🟡 DottedCalculator (2025) | 🟡 Improved proof by reducing dependence on prime number theorem
+| [[729]](https://www.erdosproblems.com/729) | Aristotle, ChatGPT 5.2 Pro | 8-10 Jan, 2026 | 🟡 Barretto, GPT 5.2-Pro, Aristotle (full solution to #728)| 🟢 Full solution (Lean)
 | [[871]](https://www.erdosproblems.com/871) | Claude Opus 4.5, Gemini 3 Pro | 5 Jan, 2026 | 🟡 Erdős and Nathanson (1989) | 🟢 Existing partial result upgraded to full solution (Lean)
 | [[942]](https://www.erdosproblems.com/942) | Gemini | 23 Nov, 2025 | 🟡 Erdős (unpublished, 1976) | 🟡 New proof found
 | [[958]](https://www.erdosproblems.com/958) | Aristotle | 27 Dec, 2025 |  🟢 Clemen, Dumitrescu, and Liu (2025) | 🟢 New proof found (Lean)
