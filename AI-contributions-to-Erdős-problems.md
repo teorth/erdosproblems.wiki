@@ -43,12 +43,12 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[1097]](https://www.erdosproblems.com/1097) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Slight improvement to past construction |
 
 
-# 2. Fully AI-generated solutions to problems thought open, but for which an earlier human solution was subsequently found
+# 2. Fully AI-generated solutions to problems thought open, but for which subsequent literature review found full or partial solutions
 
 | Problem | AI tools used | Date | Outcome | Literature result | Literature result found on | Similar proofs? |
 | ------- | -------- | -------------- | ----| ----------------- | ----------------------- | --- |
 | [[333]](https://www.erdosproblems.com/333) | ChatGPT 5.2 Pro, Claude Opus 4.5 | 25 Dec, 2025 | 🟢 Full solution (Lean) | 🟢 Erdős and Newman (1977) | 25 Dec, 2025 | Yes
-| [[397]](https://www.erdosproblems.com/397) | Aristotle, ChatGPT 5.2 Pro | 10 Jan, 2026 | 🟢 Full solution (Lean) | 🟡 Elkies (2013) [likely upgradeable to full solution] | 10 Jan, 2026 | No
+| [[397]](https://www.erdosproblems.com/397) | Aristotle, ChatGPT 5.2 Pro | 10 Jan, 2026 | 🟢 Full solution (Lean) | 🟡 Elkies (2013) | 10 Jan, 2026 | No
 | [[659]](https://www.erdosproblems.com/659) |  Gemini 3.0 | 13 Jan, 2026 | 🟢 Full solution (Lean) | 🟡 Moree and Osburn (2006), 🟡 Sheffer (2014) [upgradeable to full solution] | 13 Jan, 2026 | Yes
 | [[897]](https://www.erdosproblems.com/897) |  Aristotle, Archivara | 26 Dec, 2025 | 🟢 Full solution (Lean) | 🟢 Wirsing (1981) | 26 Dec, 2025 | Yes
 | [[1026]](https://www.erdosproblems.com/1026)  | Aristotle | 7 Dec, 2025  | 🟢 Full solution (Lean) | 🟢 Tidor, Wang, and Yang (2016) | 8 Dec, 2025 | Only after applying an argument from Seidenberg (1959) 
