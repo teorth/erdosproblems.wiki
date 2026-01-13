@@ -43,7 +43,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 
 **IMPORTANT NOTE:** Some new AI-generated solutions to open problems are categorized under Sections 2, 3 or 4, due to prior or subsequent literature review revealing partial solutions or alternate full solutions, or significant interactions with human contributors. I would caution against blindly using the section placement of an AI contribution (which is primarily for the organizational purposes of the wiki) as a rating of the significance of the contribution; this needs to be evaluated holistically, bearing in mind all the caveats mentioned previously.  For instance, we have found empirically that problems that could be solved fully by AI without the benefit of prior literature or human interaction tend to be simpler and have shorter proofs than problems that required a combination of AI, human input, and past literature to solve.   For this and other reasons, **one should not treat the tables in this wiki as any sort of leaderboard.**
 
-# 2. Fully AI-generated solutions to problems thought open, but for which subsequent literature review found full or partial solutions
+# 2. Fully AI-generated solutions to problems, for which subsequent literature review found full or partial solutions
 
 | Problem | AI tools used | Date | Outcome | Literature result | Literature result found on | Similar proofs? |
 | ------- | -------- | -------------- | ----| ----------------- | ----------------------- | --- |
