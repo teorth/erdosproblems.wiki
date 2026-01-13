@@ -20,7 +20,7 @@ One should interpret the contributions listed here with the following caveats in
 
 If the social media post is very recent, then most likely the claim is undergoing an expedited, but not instantaneous, peer review over at the [Erdős problem web site](https://www.erdosproblems.com/).  The discussion page for the Erdős problem in question is most likely the best place to get the most recent updates, and in particular to perform the due diligence needed to take into account the caveats listed above; until then, the problem may be placed in the "pending assessment" category below.  Once the discussion on that page has reached consensus, this contribution will most likely be moved from "pending assessment" to a different category on this site; but until then, I recommend taking any bold claims about this achievement with a grain of salt, and check back in a couple hours or days for a more accurate update.
 
-# 1. Primarily AI-generated solutions, partial solutions, or negative results for previously open problems, for which subsequent literature review did not reveal any new relevant prior partial or full solutions.
+# 1. Fully AI-generated solutions, partial solutions, or negative results for previously open problems, for which subsequent literature review did not reveal any new relevant prior partial or full solutions.
 
 | Problem | AI tools used | Date | Outcome | 
 | ------- | -------- | -------------- | ----| 
