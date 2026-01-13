@@ -49,7 +49,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | ------- | -------- | -------------- | ----| ----------------- | ----------------------- | --- |
 | [[333]](https://www.erdosproblems.com/333) | ChatGPT 5.2 Pro, Claude Opus 4.5 | 25 Dec, 2025 | 🟢 Full solution (Lean) | 🟢 Erdős and Newman (1977) | 25 Dec, 2025 | Yes
 | [[397]](https://www.erdosproblems.com/397) | Aristotle, ChatGPT 5.2 Pro | 10 Jan, 2026 | 🟢 Full solution (Lean) | 🟡 Elkies (2013) [likely upgradeable to full solution] | 10 Jan, 2026 | No
-| [[659]](https://www.erdosproblems.com/659) |  Gemini 3.0 | 12 Jan, 2026 | 🟢 Full solution (Lean) | 🟡 Moree and Osburn (2006), Sheffer (2014) (upgradeable to full solution) | 12 Jan, 2026 | Yes
+| [[659]](https://www.erdosproblems.com/659) |  Gemini 3.0 | 13 Jan, 2026 | 🟢 Full solution (Lean) | 🟡 Moree and Osburn (2006), Sheffer (2014) (upgradeable to full solution) | 13 Jan, 2026 | Yes
 | [[897]](https://www.erdosproblems.com/897) |  Aristotle, Archivara | 26 Dec, 2025 | 🟢 Full solution (Lean) | 🟢 Wirsing (1981) | 26 Dec, 2025 | Yes
 | [[1026]](https://www.erdosproblems.com/1026)  | Aristotle | 7 Dec, 2025  | 🟢 Full solution (Lean) | 🟢 Tidor, Wang, and Yang (2016) | 8 Dec, 2025 | Only after applying an argument from Seidenberg (1959) 
 | [[1077]](https://www.erdosproblems.com/1077) | Aristotle | 24 Dec, 2025 | 🟡 Trivial counterexample to previous formulation of problem (Lean) | 🟢 Jiang and Longbrake (2025) | 28 Dec, 2025 | No
@@ -120,7 +120,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[559]](https://www.erdosproblems.com/559) | ChatGPT DeepResearch, Gemini DeepResearch | 26 Oct, 2025 | 🟡 Partial results found |
 | [[621]](https://www.erdosproblems.com/621) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[645]](https://www.erdosproblems.com/645) | GPT-5 | 20 Oct, 2025 | 🟢 Full solution found |
-| [[659]](https://www.erdosproblems.com/659) | Gemini DeepResearch | 12 Jan, 2026 | 🟡 Partial solution (upgradeable to full solution) found |
+| [[659]](https://www.erdosproblems.com/659) | Gemini DeepResearch | 13 Jan, 2026 | 🟡 Partial solution (upgradeable to full solution) found |
 | [[686]](https://www.erdosproblems.com/686) | ChatGPT, Gemini DeepThink, Gemini DeepResearch | 18 Oct, 2025 | No significant results found  |
 | [[689]](https://www.erdosproblems.com/689) | ChatGPT DeepResearch, Gemini DeepResearch | 29 Oct, 2025 | No significant results found |
 | [[672]](https://www.erdosproblems.com/672) | ChatGPT | 7 Jan, 2025 | 🟡 Partial results found |
