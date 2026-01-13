@@ -20,7 +20,7 @@ One should interpret the contributions listed here with the following caveats in
 
 If the social media post is very recent, then most likely the claim is undergoing an expedited, but not instantaneous, peer review over at the [Erdős problem web site](https://www.erdosproblems.com/).  The discussion page for the Erdős problem in question is most likely the best place to get the most recent updates, and in particular to perform the due diligence needed to take into account the caveats listed above; until then, the problem may be placed in the "pending assessment" category below.  Once the discussion on that page has reached consensus, this contribution will most likely be moved from "pending assessment" to a different category on this site; but until then, I recommend taking any bold claims about this achievement with a grain of salt, and check back in a couple hours or days for a more accurate update.
 
-# 1. AI-generated solutions, partial solutions, or negative results for previously open problems
+# 1. AI-generated solutions, partial solutions, or negative results for previously open problems, for which subsequent literature review did not reveal any new relevant prior partial or full solutions.
 
 | Problem | AI tools used | Date | Outcome | 
 | ------- | -------- | -------------- | ----| 
@@ -37,11 +37,11 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[486]](https://www.erdosproblems.com/486) | ChatGPT 5.2 | 11 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of the problem |
 | [[493]](https://www.erdosproblems.com/493) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
 | [[507]](https://www.erdosproblems.com/507) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Surpassed some past constructions |
-| [[728]](https://www.erdosproblems.com/728) | Aristotle, ChatGPT 5.2 Pro | 6 Jan, 2026 | 🟢 Full solution (Lean), using arguments similar to 🟡 Pomerance (2014) |
 | [[729]](https://www.erdosproblems.com/729) | Aristotle, ChatGPT 5.2 Pro | 8-10 Jan, 2026 | 🟢 Full solution (Lean), using a modification of the solution to #728 |
 | [[949]](https://www.erdosproblems.com/949) | AlphaProof | 7 Jan, 2026 | 🟡 Proof of variant problem (Lean) |
 | [[1097]](https://www.erdosproblems.com/1097) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Slight improvement to past construction |
 
+**NOTE:** Some new AI-generated solutions to open problems are categorized under Section 2, due to subsequent literature review revealing partial solutions.
 
 # 2. Fully AI-generated solutions to problems thought open, but for which subsequent literature review found full or partial solutions
 
@@ -50,6 +50,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[333]](https://www.erdosproblems.com/333) | ChatGPT 5.2 Pro, Claude Opus 4.5 | 25 Dec, 2025 | 🟢 Full solution (Lean) | 🟢 Erdős and Newman (1977) | 25 Dec, 2025 | Yes
 | [[397]](https://www.erdosproblems.com/397) | Aristotle, ChatGPT 5.2 Pro | 10 Jan, 2026 | 🟢 Full solution (Lean) | 🟡 Elkies (2013) | 10 Jan, 2026 | No
 | [[659]](https://www.erdosproblems.com/659) |  Gemini 3.0 | 13 Jan, 2026 | 🟢 Full solution (Lean) | 🟡 Moree and Osburn (2006), 🟡 Sheffer (2014) [upgradeable to full solution] | 13 Jan, 2026 | Yes
+| [[728]](https://www.erdosproblems.com/728) | Aristotle, ChatGPT 5.2 Pro | 6 Jan, 2026 | 🟢 Full solution (Lean) | 🟡 Pomerance (2014) |
 | [[897]](https://www.erdosproblems.com/897) |  Aristotle, Archivara | 26 Dec, 2025 | 🟢 Full solution (Lean) | 🟢 Wirsing (1981) | 26 Dec, 2025 | Yes
 | [[1026]](https://www.erdosproblems.com/1026)  | Aristotle | 7 Dec, 2025  | 🟢 Full solution (Lean) | 🟢 Tidor, Wang, and Yang (2016) | 8 Dec, 2025 | Only after applying an argument from Seidenberg (1959) 
 | [[1077]](https://www.erdosproblems.com/1077) | Aristotle | 24 Dec, 2025 | 🟡 Trivial counterexample to previous formulation of problem (Lean) | 🟢 Jiang and Longbrake (2025) | 28 Dec, 2025 | No
