@@ -41,7 +41,7 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[949]](https://www.erdosproblems.com/949) | AlphaProof | 7 Jan, 2026 | 🟡 Proof of variant problem (Lean) |
 | [[1097]](https://www.erdosproblems.com/1097) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Slight improvement to past construction |
 
-**IMPORTANT NOTE:** Some new AI-generated solutions to open problems are categorized under Sections 2 or 3, due to prior or subsequent literature review revealing partial solutions. I would caution against blindly using the section placement of an AI contribution (which is primarily for the organizational purposes of the wiki) as a rating of the significance of the contribution; this needs to be evaluated holistically, bearing in mind all the caveats mentioned previously.
+**IMPORTANT NOTE:** Some new AI-generated solutions to open problems are categorized under Sections 2 or 3, due to prior or subsequent literature review revealing partial solutions or alternate full solutions. I would caution against blindly using the section placement of an AI contribution (which is primarily for the organizational purposes of the wiki) as a rating of the significance of the contribution; this needs to be evaluated holistically, bearing in mind all the caveats mentioned previously.
 
 # 2. Fully AI-generated solutions to problems thought open, but for which subsequent literature review found full or partial solutions
 
