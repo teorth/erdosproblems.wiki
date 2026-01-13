@@ -85,6 +85,8 @@ If the social media post is very recent, then most likely the claim is undergoin
 | [[1026]](https://www.erdosproblems.com/1026)  | Boris Alexeev, Stijn Cambie, Terence Tao, Lawrence Wu | ChatGPT, Aristotle, AlphaEvolve, Gemini | 8 Dec, 2025  | 🟢 Full solution (Lean)
 | [[1038]](https://www.erdosproblems.com/1038) | Junnosuke Koizumi, jspier, Nat Sothanaphan, Terence Tao| ChatGPT, AlphaEvolve | In progress | 🟡 Partial result 
 
+**NOTE**: It is expected that research projects involving significant human input will likely rely, or at least be inspired by, previous literature on this or related problems; and during the course of literature review (or the refereeing process), it is also not uncommon that other relevant existing literature is brought to light.  In contrast to Sections 2 and 3, we do not report these (rather standard) linkages to the literature here, but refer the reader to the discussion pages for the indicated Erdős problem, as well as the writeup of these results, for such connections to the literature.
+
 # 5. Problems with an AI-powered literature review
 
 | Problem | AI tools used | Review performed on | Outcome |
