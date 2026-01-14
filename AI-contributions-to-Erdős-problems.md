@@ -185,6 +185,7 @@ If you believe you have satisfactorily answered these questions, then it would b
 | [[1038]](https://www.erdosproblems.com/1038) | Gemini DeepResearch | 16 Nov, 2025 | No significant results found |
 | [[1041]](https://www.erdosproblems.com/1041) | GPT-5 | 16 Nov, 2025 | No significant results found |
 | [[1043]](https://www.erdosproblems.com/1043) | GPT-5 | 12 Oct, 2025 | 🟢 Full solution found |
+| [[1044]](https://www.erdosproblems.com/1044) | ChatGPT DeepResearch | 14 Jan, 2026 | No new significant results found |
 | [[1079]](https://www.erdosproblems.com/1079) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[1099]](https://www.erdosproblems.com/1099) | ChatGPT DeepResearch, Gemini, Gemini DeepResearch | 19 Oct, 2025 | 🟢 Full solution found |
 | [[1124]](https://www.erdosproblems.com/1124) | ChatGPT | 31 Dec, 2025 | 🟢 Full solution to proposed variant found |
