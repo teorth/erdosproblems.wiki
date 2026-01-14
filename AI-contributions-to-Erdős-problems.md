@@ -151,6 +151,7 @@ Finally, it is worth reiterating Disclaimer 6: **the Erdős problems are not a b
 | [[516]](https://www.erdosproblems.com/516) | ChatGPT DeepResearch, Claude, Gemini DeepResearch | 28 Dec, 2025 | 🟢 Problem found to be misstated; full solution to actual problem found  |
 | [[524]](https://www.erdosproblems.com/524) | ChatGPT 5.2 Pro | 27 Dec, 2025 | 🟡 Partial results found  |
 | [[559]](https://www.erdosproblems.com/559) | ChatGPT DeepResearch, Gemini DeepResearch | 26 Oct, 2025 | 🟡 Partial results found |
+| [[575]](https://www.erdosproblems.com/575) | ChatGPT | 14 Jan, 2026 | 🟡 Paper identifying a misstatement to the problem found |
 | [[621]](https://www.erdosproblems.com/621) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[645]](https://www.erdosproblems.com/645) | GPT-5 | 20 Oct, 2025 | 🟢 Full solution found |
 | [[659]](https://www.erdosproblems.com/659) | Gemini DeepResearch | 13 Jan, 2026 | 🟡 Partial solution (upgradeable to full solution) found |
