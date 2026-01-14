@@ -34,7 +34,7 @@ Another good practice is to submit your AI-generated proof to a separate AI tool
 
 If you believe you have satisfactorily answered these questions, then it would be appropriate to announce your solution, with relevant links and summaries, to the Erdős problem page, where the community there will likely evaluate this submission, for instance by investigating the questions outlined above.  One should bear in mind the <A HREF="https://www.erdosproblems.com/forum/">comment policy</A> of that site when doing so, with the following portions of that policy being particularly relevant for such announcements:
 * Comments prepared with the assistance of AI are permitted, provided (a) this is disclosed, (b) the contents (including mathematics, code, numerical data, and the existence of relevant sources) have been carefully checked and verified by the user themselves without the assistance of AI, and (c) the comment is not unreasonably long.
-* Low-value comments that I judge to be written by AI may be not shown and/or deleted at my discretion.
+* Low-value comments that [an admin] judge[s] to be written by AI may be not shown and/or deleted at [their] discretion.
 * Long detailed formal proofs of problems should not be posted as comments; if you have such a proof (and have checked yourself, as a human, that it is correct), you are encouraged to write it up as a preprint in the traditional fashion and submit it to a journal. 
 
 # 1. Fully AI-generated solutions, partial solutions, or negative results for previously open problems, for which subsequent literature review did not reveal any new relevant prior partial or full solutions.
