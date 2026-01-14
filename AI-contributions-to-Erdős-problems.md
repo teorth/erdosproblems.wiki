@@ -219,6 +219,7 @@ Finally, it is worth reiterating Disclaimer 6: **the Erdős problems are not a b
 | [[541]](https://www.erdosproblems.com/541) | 🟢 Grynkiewicz (2011) | ChatGPT, Aristotle | 30 Dec, 2025 | 🟢 Gao, Hamidoune, and Wang (2010) 
 | [[613]](https://www.erdosproblems.com/613) | 🟢 Pikhurko (2001) | ChatGPT Pro | 4 Nov, 2025 | 
 | [[645]](https://www.erdosproblems.com/645) | 🟢 Brown and Landman (1999) | ChatGPT, Aristotle| 23 Nov, 2025 | 
+| [[659]](https://www.erdosproblems.com/659) | 🟢 Grayzel, Gemini (2026) | Aristotle| 14 Jan, 2025 | 
 | [[678]](https://www.erdosproblems.com/678) | 🟢 Cambie (2025) | Aristotle| 7 Jan, 2026 | 
 | [[707]](https://www.erdosproblems.com/707) | 🟢 Hall (1947) | ChatGPT | 23 Nov, 2025 | 🟢 Alexeev and Mixon (2025)
 | [[845]](https://www.erdosproblems.com/845) | 🟢 van Doorn and Everts (2025) | Aristotle | 8 Jan, 2026 |
