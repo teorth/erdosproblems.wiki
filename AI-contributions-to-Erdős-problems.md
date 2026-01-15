@@ -211,6 +211,7 @@ Finally, it is worth reiterating Disclaimer 6: **the Erdős problems are not a b
 | [[226]](https://www.erdosproblems.com/226) |  🟢 Sato and Rankin (1974) | Aristotle | 29 Dec, 2025 | 🟢 Barth and Schneider (1970)
 | [[229]](https://www.erdosproblems.com/229) |  🟢 Barth and Schneider (1972) | Aristotle | 28 Dec, 2025 |
 | [[246]](https://www.erdosproblems.com/246) |  🟢 Birch (1959) | Aristotle | 28 Dec, 2025 |
+| [[290]](https://www.erdosproblems.com/290) |  🟢 van Doorn (2026) | Aristotle | 14 Jan, 2026 |
 | [[303]](https://www.erdosproblems.com/303) |  🟢 Brown and Rödl (1991) | SeedProver | 21 Dec, 2025 |
 | [[337]](https://www.erdosproblems.com/337) | 🟢 Ruzsa and Turjányi (1985) | Aristotle | 10 Dec, 2025 | 
 | [[350]](https://www.erdosproblems.com/350) | 🟢 Ryavec (1974) | ChatGPT, Aristotle | 25 Nov, 2025 | 
