@@ -202,7 +202,8 @@ Finally, it is worth reiterating Disclaimer 6: **the Erdős problems are not a b
 | [[26]](https://www.erdosproblems.com/26) | 🟢 Ruzsa | Aristotle | 28 Dec, 2025 |
 | [[31]](https://www.erdosproblems.com/31) | 🟢 Lorentz (1954), Wouter van Doorn (2025) | ChatGPT, Aristotle | 24 Nov, 2025 |
 | [[43]](https://www.erdosproblems.com/43) | 🟡 Barreto (2025) | Claude, Aristotle | 21 Dec, 2025 |  |🟢 Ahlswede and Khachatrian (1995) |
-| [[56]](https://www.erdosproblems.com/56) | 🟢 Ahlswede-Khachatrian (1995) | ChatGPT, Aristotle | 25 Nov, 2025 |  
+| [[56]](https://www.erdosproblems.com/56) | 🟢 Ahlswede-Khachatrian (1995) | ChatGPT, Aristotle | 25 Nov, 2025 |
+| [[94]](https://www.erdosproblems.com/94) |  🟢 Lefmann and Thiele (1995) | ChatGPT 5.2 Thinking, Codex | 15 Jan, 2026 |
 | [[105]](https://www.erdosproblems.com/105) |  🟢 Xichuan (2025) | ChatGPT Pro, Aristotle | 17 Nov, 2025 |
 | [[106]](https://www.erdosproblems.com/106) | 🟡 Baek, Koizumi, and Ueoro (2024) | Aristotle | 10 Dec, 2025 |
 | [[189]](https://www.erdosproblems.com/189) |  🟢 Kovač (2023) | Gemini 3 Pro, Aristotle | 17 Dec, 2025 |
