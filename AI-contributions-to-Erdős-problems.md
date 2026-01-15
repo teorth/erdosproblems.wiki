@@ -235,6 +235,8 @@ Finally, it is worth reiterating Disclaimer 6: **the Erdős problems are not a b
 | [[1034]](https://www.erdosproblems.com/1034) | 🟢 Ma-Tang (2025) | Aristotle | 4 Dec, 2025 | 
 | [[1080]](https://www.erdosproblems.com/1080) | 🟢 De Caen and Székely (1992) | Aristotle | 28 Dec, 2025 |
 
+For a general discussion of how such problems have been formalized by AI tools, see [this blog post of Boris Alexeev](https://xenaproject.wordpress.com/2025/12/05/formalization-of-erdos-problems/) from 5 December, 2025.
+
 # 7. Human solutions with some secondary AI tool use
 
 | Problem | Result | Date | AI tools used | Nature of tool use| 
