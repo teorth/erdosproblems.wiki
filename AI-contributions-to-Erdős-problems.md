@@ -228,6 +228,7 @@ Finally, it is worth reiterating Disclaimer 6: **the Erdős problems are not a b
 | [[645]](https://www.erdosproblems.com/645) | 🟢 Brown and Landman (1999) | ChatGPT, Aristotle| 23 Nov, 2025 | 
 | [[659]](https://www.erdosproblems.com/659) | 🟢 Grayzel, Gemini (2026) | Aristotle| 14 Jan, 2025 | 
 | [[678]](https://www.erdosproblems.com/678) | 🟢 Cambie (2025) | Aristotle| 7 Jan, 2026 | 
+| [[698]](https://www.erdosproblems.com/698) | 🟢 Bergman (2011) | Aristotle| 16 Jan, 2026 | 
 | [[707]](https://www.erdosproblems.com/707) | 🟢 Hall (1947) | ChatGPT | 23 Nov, 2025 | 🟢 Alexeev and Mixon (2025)
 | [[845]](https://www.erdosproblems.com/845) | 🟢 van Doorn and Everts (2025) | Aristotle | 8 Jan, 2026 |
 | [[897]](https://www.erdosproblems.com/897) | 🟢 Erdős and Wirsing (1975) | Aristotle| 27 Nov, 2025 | 
@@ -257,6 +258,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | Problem | Date | AI tools used | Nature of tool use| 
 | ------- | --- | -------------- | --- |
 | [[271]](https://www.erdosproblems.com/271) | 11 Jan, 2026 | Unspecified | OEIS sequence generation
+| [[860]](https://www.erdosproblems.com/860) | 16 Jan, 2026 | Claude Opus 4.5 | OEIS sequence location
 | [[872]](https://www.erdosproblems.com/872) | 11 Jan, 2026 | ChatGPT | OEIS sequence generation
 
 
