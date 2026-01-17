@@ -236,6 +236,7 @@ Finally, it is worth reiterating Disclaimer 6: **the Erdős problems are not a b
 | [[958]](https://www.erdosproblems.com/958) | 🟢 Clemen, Dumitrescu, and Liu (2025) | Bytedance Seed AI4Math | 2025 | 
 | [[967]](https://www.erdosproblems.com/967) | 🟢 Yip (2025) | Aristotle | 19 Dec, 2025 | 
 | [[1000]](https://www.erdosproblems.com/1000) | 🟢 Haight | ChatGPT, Aristotle | 28 Dec, 2025 | 
+| [[1008]](https://www.erdosproblems.com/1008) | 🟢 Conlon, Fox and Sudakov (2014) | Aristotle | 17 Jan, 2026 | 
 | [[1034]](https://www.erdosproblems.com/1034) | 🟢 Ma-Tang (2025) | Aristotle | 4 Dec, 2025 | 
 | [[1080]](https://www.erdosproblems.com/1080) | 🟢 De Caen and Székely (1992) | Aristotle | 28 Dec, 2025 |
 
