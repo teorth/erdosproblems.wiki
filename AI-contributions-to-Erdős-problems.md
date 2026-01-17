@@ -41,6 +41,10 @@ If you believe you have performed enough due diligence to satisfactorily answer 
 
 Finally, it is worth reiterating Disclaimer 6: **the Erdős problems are not a benchmaxxing competition**.  In many ways, many of the problems are only a convenient set of guideposts for deepening our understanding of an area of mathematics; while some of them have turned out to be quite central to the further development of a field, most of them are not really an objective in and of themselves.  (An exception would be for the small number of problems for which Erdős did offer some minor cash prizes; these are currently administered by [Steve Butler](https://sites.google.com/view/stevebutler) at the Combinatorics Foundation.)  Viewing these problems through an overly competitive lens is in fact counter to the collaborative spirit of modern mathematics, and is generally discouraged by the mathematics community.
 
+## External sources
+
+- [This webpage](https://mehmetmars7.github.io/Erdosproblems-llm-hunter/erdos.html) collects some attempts using AI to solve Erdős problems.
+
 # 1. Fully AI-generated solutions, partial solutions, or negative results for previously open problems, for which subsequent literature review did not reveal any new relevant prior partial or full solutions.
 
 | Problem | AI tools used | Date | Outcome | 
