@@ -266,4 +266,4 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
-[None currently]
+[[281]](https://www.erdosproblems.com/281) | GPT-5.2 Pro | 17 Jan, 2026 | Full solution claimed
