@@ -54,7 +54,7 @@ Because of this, it is unlikely that one will be able to entice many domain expe
 3. Describe, at a high level, and preferably in human-generated text, how the original problem will follow from this statement.  
 4. Supply a formalized proof (e.g., in Lean) of this reduction.
 
-If you have achieved these tasks, you might try discussing this partial solution on the Erdos problem web site.  But be prepared that the expert opinions you might recieve will likely be that the statement that the AI tool has reduced the problem to looks at least as difficult to resolve as the original problem.
+If you have achieved these tasks, you might try discussing this partial solution on the Erdos problem web site.  But be prepared that the expert opinions you might recieve will likely be to the effect that the statement that the AI tool has reduced the problem to looks at least as difficult to resolve as the original problem.
 
 
 ## External sources
