@@ -57,6 +57,7 @@ Finally, it is worth reiterating Disclaimer 6: **the Erdős problems are not a b
 | [[106]](https://www.erdosproblems.com/106) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | Matched past construction |
 | [[124]](https://www.erdosproblems.com/124) | Aristotle | 29 Nov, 2025 | 🟡 Partial result (Lean) |
 | [[205]](https://www.erdosproblems.com/205) | Aristotle, ChatGPT 5.2 Thinking | 10 Jan, 2026 | 🟢 Full solution (Lean) |
+| [[281]](https://www.erdosproblems.com/281) | GPT 5.2 Pro | 17 Jan, 2026 | 🟢 Full solution |
 | [[391]](https://www.erdosproblems.com/391) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🔴 Did not match past constructions |
 | [[460]](https://www.erdosproblems.com/460) | ChatGPT 5.2 Extended Thinking | 14 Jan, 2026 | 🟡 Cheap solution to previous formulation of the problem |
 | [[477]](https://www.erdosproblems.com/477) | AlphaProof | 7 Jan, 2026 | 🟡 Proof of variant problem (Lean) |
@@ -138,6 +139,7 @@ Finally, it is worth reiterating Disclaimer 6: **the Erdős problems are not a b
 | [[205]](https://www.erdosproblems.com/205) | ChatGPT DeepResearch | 10 Jan, 2026 | No significant results found |
 | [[223]](https://www.erdosproblems.com/223) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[248]](https://www.erdosproblems.com/248) | Gemini DeepResearch | 19 Oct, 2025 | No significant results found |
+| [[281]](https://www.erdosproblems.com/281) | ChatGPT DeepResearch, Gemini DeepResearch, Claude | 17 Jan, 2026 | 🟡 Partial results found |
 | [[330]](https://www.erdosproblems.com/330) | ChatGPT DeepResearch, Gemini DeepResearch, Claude | 19 Dec, 2025 | 🔴 Partial results found (with inaccuracies); did not find literature proof |
 | [[333]](https://www.erdosproblems.com/333) | ChatGPT 5.2 Pro | 25 Dec, 2025 | 🔴 Incorrect proof claimed; did not find literature proof |
 | [[334]](https://www.erdosproblems.com/334) | Gemini DeepResearch | 19 Nov, 2025 | No significant results found |
