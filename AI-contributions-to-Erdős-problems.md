@@ -76,6 +76,7 @@ If you have achieved these tasks, you might try discussing this partial solution
 | [[106]](https://www.erdosproblems.com/106) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | Matched past construction |
 | [[124]](https://www.erdosproblems.com/124) | Aristotle | 29 Nov, 2025 | 🟡 Partial result (Lean) |
 | [[205]](https://www.erdosproblems.com/205) | Aristotle, ChatGPT 5.2 Thinking | 10 Jan, 2026 | 🟢 Full solution (Lean) |
+| [[233]](https://www.erdosproblems.com/233) | ChatGPT 5.2 Pro | 18 Jan, 2026 | 🔴 Incorrect (conditional) proof found  |
 | [[391]](https://www.erdosproblems.com/391) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🔴 Did not match past constructions |
 | [[460]](https://www.erdosproblems.com/460) | ChatGPT 5.2 Extended Thinking | 14 Jan, 2026 | 🟡 Cheap solution to previous formulation of the problem |
 | [[477]](https://www.erdosproblems.com/477) | AlphaProof | 7 Jan, 2026 | 🟡 Proof of variant problem (Lean) |
