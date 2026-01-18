@@ -84,6 +84,9 @@ If you have achieved these tasks, you might try discussing this partial solution
 | [[486]](https://www.erdosproblems.com/486) | ChatGPT 5.2 | 11 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of the problem |
 | [[493]](https://www.erdosproblems.com/493) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
 | [[507]](https://www.erdosproblems.com/507) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Surpassed some past constructions |
+| [[514]](https://www.erdosproblems.com/514) | ChatGPT 5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
+| [[563]](https://www.erdosproblems.com/563) | ChatGPT 5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
+| [[616]](https://www.erdosproblems.com/616) | ChatGPT 5.2 Pro, Gemini 3 Pro, Claude 4.5 Sonnet| 18 Jan, 2026 | 🔴 Incorrect proof found |
 | [[652]](https://www.erdosproblems.com/652) | GPT 5.2 Pro | 17 Jan, 2026 | 🟢 Full solution (by applying an existing theorem) |
 | [[868]](https://www.erdosproblems.com/868) | ChatGPT 5.2 multi-agent system | 13 Jan, 2026 | 🔴 Did not find viable approach |
 | [[888]](https://www.erdosproblems.com/888) | GPT 5.2 Thinking, Opus 4.5,  Gemini 3 Pro| 18 Jan, 2026 | 🔴 Incorrect proof found |
