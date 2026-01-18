@@ -64,7 +64,7 @@ If you have achieved these tasks, you might try discussing this partial solution
 - [This webpage](https://mehmetmars7.github.io/Erdosproblems-llm-hunter/erdos.html) collects some attempts using AI to solve Erdős problems.
 - [This blog post "Is AI solving open Erdős problems?"](https://zeyu-zheng.github.io/blog/erd%C5%91sConjectures.html) discusses some of the AI-generated solutions to Erdős problems (last updated, Jan 7, 2026).
 
-# 1. Fully AI-generated solutions, partial solutions, or negative results for previously open problems, for which subsequent literature review did not reveal any new relevant prior partial or full solutions.
+# 1. Fully AI-generated solutions, partial solutions, or negative results for previously open problems, for which subsequent literature review did not reveal any further relevant prior partial or full solutions.
 
 | Problem | AI tools used | Date | Outcome | 
 | ------- | -------- | -------------- | ----| 
