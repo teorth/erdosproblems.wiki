@@ -309,4 +309,4 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
-| None currently
+| [[42]](https://www.erdosproblems.com/42) | Various | 19 Jan, 2026 | Claims partial solution
