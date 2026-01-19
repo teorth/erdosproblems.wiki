@@ -70,6 +70,7 @@ If you have achieved these tasks, you might try discussing this partial solution
 | Problem | AI tools used | Date | Outcome | 
 | ------- | -------- | -------------- | ----| 
 | [[36]](https://www.erdosproblems.com/36) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Slight improvement to past construction |
+| [[42]](https://www.erdosproblems.com/42) | GPT-5.2 Pro, ChatGPT DeepResearch, Manus' Wide Research, Codex, Aristotle | 19 Jan, 2026 | 🟡 Partial result (Lean)
 | [[51]](https://www.erdosproblems.com/51) | ChatGPT (free version) | 11 Jan, 2026 | 🔴 Incorrect proof found |
 | [[52]](https://www.erdosproblems.com/52) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🔴 Did not match past constructions |
 | [[64]](https://www.erdosproblems.com/64) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
@@ -313,4 +314,4 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
-| [[42]](https://www.erdosproblems.com/42) | GPT-5.2 Pro, DeepResearch, Wide Research, Codex, Aristotle | 19 Jan, 2026 | Claims partial solution
+| None currently
