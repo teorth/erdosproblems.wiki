@@ -311,4 +311,4 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
-| [[42]](https://www.erdosproblems.com/42) | Various | 19 Jan, 2026 | Claims partial solution
+| [[42]](https://www.erdosproblems.com/42) | GPT-5.2 Pro, DeepResearch, Wide Research, Codex, Aristotle | 19 Jan, 2026 | Claims partial solution
