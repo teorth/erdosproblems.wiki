@@ -275,6 +275,7 @@ If you have achieved these tasks, you might try discussing this partial solution
 | [[967]](https://www.erdosproblems.com/967) | 🟢 Yip (2025) | Aristotle | 19 Dec, 2025 | 
 | [[1000]](https://www.erdosproblems.com/1000) | 🟢 Haight | ChatGPT, Aristotle | 28 Dec, 2025 | 
 | [[1008]](https://www.erdosproblems.com/1008) | 🟢 Conlon, Fox and Sudakov (2014) | Aristotle | 17 Jan, 2026 | 
+| [[1028]](https://www.erdosproblems.com/1028) | 🟢 Erdős (1963); Erdős and Spencer (1971) | Aristotle | 19 Jan, 2026 | 
 | [[1034]](https://www.erdosproblems.com/1034) | 🟢 Ma-Tang (2025) | Aristotle | 4 Dec, 2025 | 
 | [[1037]](https://www.erdosproblems.com/1037) | 🟢 Cambie, Chan, and Hunter (2025) | Aristotle | 19 Jan, 2026 | 
 | [[1080]](https://www.erdosproblems.com/1080) | 🟢 De Caen and Székely (1992) | Aristotle | 28 Dec, 2025 |
