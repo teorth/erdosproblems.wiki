@@ -28,8 +28,8 @@ One should interpret the contributions listed here with the following caveats in
 
 ## External sources
 
-- [This webpage](https://mehmetmars7.github.io/Erdosproblems-llm-hunter/erdos.html) collects some attempts using AI to solve Erdős problems.
-- [This blog post "Is AI solving open Erdős problems?"](https://zeyu-zheng.github.io/blog/erd%C5%91sConjectures.html) discusses some of the AI-generated solutions to Erdős problems (last updated, Jan 7, 2026).
+- [This webpage](https://mehmetmars7.github.io/Erdosproblems-llm-hunter/erdos.html) by Mehmet Mars Seven collects some attempts using AI to solve Erdős problems.
+- [This blog post "Is AI solving open Erdős problems?"](https://zeyu-zheng.github.io/blog/erd%C5%91sConjectures.html) by Zeyu Zheng discusses some of the AI-generated solutions to Erdős problems (last updated, Jan 7, 2026).
 
 # 1. Fully AI-generated solutions, partial solutions, or negative results for previously open problems, for which subsequent literature review did not reveal any further relevant prior partial or full solutions.
 
