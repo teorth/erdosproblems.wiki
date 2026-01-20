@@ -11,7 +11,7 @@ Because of this, it is unlikely that one will be able to entice many domain expe
 3. Describe, at a high level, and preferably in human-generated text, how the original problem will follow from this statement.  
 4. Supply a formalized proof (e.g., in Lean) of this reduction.
 
-(Many of the questions that were suggested to ask in the previous section are also worth asking, with appropriate modifications, for this current situation.)
+(Many of the questions that were suggested to ask [here](https://github.com/teorth/erdosproblems/wiki/I-think-I-managed-to-get-my-favorite-AI-tool-to-solve-an-open-Erd%C5%91s-problem!--What-do-I-do-next%3F) are also worth asking, with appropriate modifications, for this current situation.)
 
 If you have achieved these tasks, you might try discussing this partial solution on the Erdős problem web site, where you may be able to recieve an expert assessment on whether the AI tool has reduced the problem that is genuinely simpler to solve than the original problem, or instead looks at least as difficult to resolve as the original problem.
 
