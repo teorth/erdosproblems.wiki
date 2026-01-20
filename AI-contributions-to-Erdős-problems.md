@@ -29,6 +29,8 @@ For a more in depth discussion of these caveats, see [this page](https://github.
 2. [I think I managed to get my favorite AI tool to solve an open Erdős problem!  What do I do next?](https://github.com/teorth/erdosproblems/wiki/I-think-I-managed-to-get-my-favorite-AI-tool-to-solve-an-open-Erd%C5%91s-problem!--What-do-I-do-next%3F)
 3. [I'm not a domain expert, but my AI tool seems to have made some partial progress on an Erdős problem, before getting stuck.  How can I finish the job?](https://github.com/teorth/erdosproblems/wiki/I'm-not-a-domain-expert,-but-my-AI-tool-seems-to-have-made-some-partial-progress-on-an-Erd%C5%91s-problem,-before-getting-stuck.--How-can-I-finish-the-job%3F)
 
+See also [the FAQ for the Erdős problem web site](https://www.erdosproblems.com/faq).
+
 ## External sources
 
 - [This webpage](https://mehmetmars7.github.io/Erdosproblems-llm-hunter/erdos.html) by Mehmet Mars Seven collects some attempts using AI to solve Erdős problems.
