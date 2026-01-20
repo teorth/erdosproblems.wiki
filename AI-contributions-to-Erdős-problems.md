@@ -7,7 +7,7 @@ This page collects the various ways in which AI tools have contributed to the un
 
 ## Disclaimers
 
-The evaluation of AI contributions to these problems is incredibly complex and subtle, and cannot be reduced to a simple leaderboard or a numerical metric.
+The evaluation of AI contributions to these problems is incredibly complex and nuanced, and cannot be reduced to a simple leaderboard or a numerical metric.
 
 One should interpret the contributions listed here with the following caveats in mind:
 1. **One should not view this page as representing any sort of finely calibrated benchmark.**  
