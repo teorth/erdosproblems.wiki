@@ -10,18 +10,18 @@ This page collects the various ways in which AI tools have contributed to the un
 The evaluation of AI contributions to these problems is incredibly complex and nuanced, and cannot be reduced to a simple leaderboard or a numerical metric.
 
 One should interpret the contributions listed here with the following caveats in mind:
-1. **One should not view this page as representing any sort of finely calibrated benchmark.**  
-2. **Many of the problems on the site currently lack a thorough literature review**. 
-3. **One should keep selection bias in mind before drawing any conclusions about the success rate of these tools**.  
-4. **In a few cases, Erdős stated the problem incorrectly**.  
-5. **Absence of any past progress may be a reflection of the obscurity of the problem rather than of its difficulty**. 
-6. **Contributions to Erdős problems should be evaluated holistically**.  
-7. **Not every solution to an open Erdős problem would automatically qualify as a publishable paper in a reputable math journal**.  
-8. **It is considered good practice to formalize AI-generated proofs in a proof assistant language such as Lean**.  
-9. **One should view this wiki as reference to allow one to begin the complex process of assessing the full ramifications of an AI-assisted contribution, rather than a definitive verdict on that assessment**. 
-10. **If the result was only obtained in the last few days, the information provided on this site should be regarded as fluid and provisional, rather than definitive and final**.   
+1. [One should not view this page as representing any sort of finely calibrated benchmark](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#1-one-should-not-view-this-page-as-representing-any-sort-of-finely-calibrated-benchmark).  
+2. [Many of the problems on the site currently lack a thorough literature review](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#2-many-of-the-problems-on-the-site-currently-lack-a-thorough-literature-review). 
+3. [One should keep selection bias in mind before drawing any conclusions about the success rate of these tools](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#3-one-should-keep-selection-bias-in-mind-before-drawing-any-conclusions-about-the-success-rate-of-these-tools).  
+4. [In a few cases, Erdős (or the problem web site) stated the problem incorrectly](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#4-in-a-few-cases-erd%C5%91s-or-the-problem-web-site-stated-the-problem-incorrectly).  
+5. [Absence of any past progress may be a reflection of the obscurity of the problem rather than of its difficulty](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#5-absence-of-any-past-progress-may-be-a-reflection-of-the-obscurity-of-the-problem-rather-than-of-its-difficulty). 
+6. [Contributions to Erdős problems should be evaluated holistically](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#6-contributions-to-erd%C5%91s-problems-should-be-evaluated-holistically).  
+7. [Not every solution to an open Erdős problem would automatically qualify as a publishable paper in a reputable math journal](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#7-not-every-solution-to-an-open-erd%C5%91s-problem-would-automatically-qualify-as-a-publishable-paper-in-a-reputable-math-journal).  
+8. [It is considered good practice to formalize AI-generated proofs in a proof assistant language such as Lean](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#8-it-is-considered-good-practice-to-formalize-ai-generated-proofs-in-a-proof-assistant-language-such-as-lean).  
+9. [One should view this wiki as reference to allow one to begin the complex process of assessing the full ramifications of an AI-assisted contribution, rather than a definitive verdict on that assessment](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#9-one-should-view-this-wiki-as-reference-to-allow-one-to-begin-the-complex-process-of-assessing-the-full-ramifications-of-an-ai-assisted-contribution-rather-than-a-definitive-verdict-on-that-assessment). 
+10. [If the result was only obtained in the last few days, the information provided on this site should be regarded as fluid and provisional, rather than definitive and final](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#10-if-the-result-was-only-obtained-in-the-last-few-days-the-information-provided-on-this-site-should-be-regarded-as-fluid-and-provisional-rather-than-definitive-and-final).   
 
-For a more in depth discussion of these caveats, see [this page](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats).
+For a more in depth discussion of these caveats, see [this page](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats), or click in the individual items listed above.
 
 ## Frequently asked questions
 
