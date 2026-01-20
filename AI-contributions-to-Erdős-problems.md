@@ -33,17 +33,26 @@ One should interpret the contributions listed here with the following caveats in
 
 ## The section placement system
 
-Sections 1 to 4 below contain full, partial, or attempted solutions to Erdős problems in which AI tools played a primary role, as opposed to performing secondary tasks such as literature search (Section 5), autoformalization (Section 6), code or image generation (Section 7), rewriting (Section 8), or numerical experiments (Section 9).  Such solutions have been placed into four sections in order to record additional "metadata" about the solution, including previously known or subsequently discovered literature, as well as input from human collaborators.  But this section placement is primarily for administrative data recording purposes and **should not be viewed as an assessment of how significant or impressive the AI-generated proof is**.  Currently, there are new and original AI-generated solutions to Erdős problems in all four sections; and we have found empirically that problems that could be solved fully by AI without the benefit of prior literature or human interaction tend to be simpler and have shorter proofs than problems that required a combination of AI, human input, and past literature to solve.   For this and other reasons, **one should not treat the tables in this wiki as any sort of leaderboard.**
+We divide AI contributions into three top-level categories:
+* Section 1 contains full, partial, or attempted solutions to Erdős problems in which AI tools played a primary role.
+* Section 2 contains contributions to Erdős problems in which AI tools played a secondary or supporting role.
+* Section 3 contains recent contributions that are currently undergoing assessment.
 
-The precise placement algorithm of Sections 1-4 can be described as follows.
-* If there was significant human input or guidance involved in the generation of the solution beyond providing an initial prompt, it will be placed in Section 4.  (This section tends to contain the most interesting and nontrivial solutions, that often involve a complex combination of human insight, past literature, and AI assistance.)
-* Otherwise, if there was relevant literature on the problem (or closely related problems) that was discovered *after* the proof was generated, it will be placed in Section 2.  (This includes cases where the AI-generated solution is significantly different in nature from the literature that was discovered, and does not automatically imply that the AI tool simply regurgitated an argument from the literature.)
-* Otherwise, if there was relevant literature on the problem (or closely related problems) that was already recorded on the web page for the problem *before* the proof was generated, or provided directly to the AI tool, it will be placed as Section 3.  (This includes cases where the relevant literature was only a partial solution, a solution to a related problem, or not provided explicitly to the tool.)
-* Finally, if no significant human input or guidance was involved beyond the initial prompt, and no relevant literature is known to exist, it is placed in Section 1. (But bear in mind that placement in this section may actually be an indication that this problem was both obscure and relatively easy to solve.)
+Section 2 results are subdivided further depending on whether the secondary assistance of AI came from literature search (Section 2(a)), autoformalization (Section 2(b)), code or image generation (Section 2(c)), rewriting (Section 2(d)), or numerical experiments (Section 2(e)).  
+
+Section 1 results have been subdivided into four subsections 1(a), 1(b), 1(c), 1(d) in order to record additional "metadata" about the solution, including previously known or subsequently discovered literature, as well as input from human collaborators.  But this section placement is primarily for administrative data recording purposes and **should not be viewed as an assessment of how significant or impressive the AI-generated proof is**.  Currently, there are new and original AI-generated solutions to Erdős problems in all four subsections; and we have found empirically that problems that could be solved fully by AI without the benefit of prior literature or human interaction tend to be simpler and have shorter proofs than problems that required a combination of AI, human input, and past literature to solve.   For this and other reasons, **one should not treat the tables in this wiki as any sort of leaderboard.**
+
+The precise placement algorithm of the subsections of Section 1 can be described as follows.
+* If there was significant human input or guidance involved in the generation of the solution beyond providing an initial prompt, it will be placed in Section 1(d).  (This section tends to contain the most interesting and nontrivial solutions, that often involve a complex combination of human insight, past literature, and AI assistance.)
+* Otherwise, if there was relevant literature on the problem (or closely related problems) that was discovered *after* the proof was generated, it will be placed in Section 1(b).  (This includes cases where the AI-generated solution is significantly different in nature from the literature that was discovered, and does not automatically imply that the AI tool simply regurgitated an argument from the literature.)
+* Otherwise, if there was relevant literature on the problem (or closely related problems) that was already recorded on the web page for the problem *before* the proof was generated, or provided directly to the AI tool, it will be placed as Section 1(c).  (This includes cases where the relevant literature was only a partial solution, a solution to a related problem, or not provided explicitly to the tool.)
+* Finally, if no significant human input or guidance was involved beyond the initial prompt, and no relevant literature is known to exist, it is placed in Section 1(a). (But bear in mind that placement in this section may actually be an indication that this problem was both obscure and relatively easy to solve.)
 
 As per Disclaimer 10 above, it is possible that the section placement of an AI-generated proof may be updated shortly after it is first recorded, if new information comes to light that requires a reclassification.
 
-# 1. Fully AI-generated solutions, partial solutions, or negative results for previously open problems, for which subsequent literature review did not reveal any further relevant prior partial or full solutions.
+# 1. Solutions to Erdős problems where AI tools played a primary role
+
+# 1(a). Fully AI-generated solutions, partial solutions, or negative results for previously open problems, for which subsequent literature review did not reveal any further relevant prior partial or full solutions.
 
 | Problem | AI tools used | Date | Outcome | 
 | ------- | -------- | -------------- | ----| 
@@ -69,7 +78,7 @@ As per Disclaimer 10 above, it is possible that the section placement of an AI-g
 
 **IMPORTANT NOTE:** The results in this section in particular are particularly prone to a strong reporting bias: an application of an autonomous AI tool to an open Erdős problem that does not result in significant progress will most likely fail to be reported on the site.  As such, there are a large number of 🔴 failures to solve such problems that are absent from the above table; indeed, it may be safe to assume that for any widely available AI tool capable of mathematical reasoning, that the tool has already been quietly applied at least once to a significant fraction of the currently open Erdős problems, without notable success.  **One should keep this reporting bias in mind when trying to assess the success rates of these tools**. (See [this web page](https://mehmetmars7.github.io/Erdosproblems-llm-hunter/erdos.html) for one example of a more comprehensive reporting of AI-generated solutions to Erdos problems, that has a more complete reporting of negative results.)
 
-# 2. Fully AI-generated solutions to problems, for which subsequent literature review found full or partial solutions
+# 1(b). Fully AI-generated solutions to problems, for which subsequent literature review found full or partial solutions
 
 | Problem | AI tools used | Date | Outcome | Literature result | Literature result found on | Similar proofs? |
 | ------- | -------- | -------------- | ----| ----------------- | ----------------------- | --- |
@@ -83,7 +92,7 @@ As per Disclaimer 10 above, it is possible that the section placement of an AI-g
 
 **NOTE**: The process by which an AI arrives at an output text is a convoluted and opaque one.  In the situations listed in the above table, the prior literature on the problem was likely used as a (tiny) portion of the data set used to train the AI tool.  However, it is difficult to say with any degree of certainty whether the solution produced by the AI was genuinely influenced, either directly or indirectly, by this prior literature; in some cases the AI tool may well have "independently" arrived at a comparable (or superior) solution to that in the literature, despite the presence of that literature in the AI's training data.  Readers are invited to compare the AI-generated solution with the prior literature and draw their own tentative conclusions. 
 
-# 3. AI-generated tools applied to problems with previously known full or partial solutions
+# 1(c). AI-generated tools applied to problems with previously known full or partial solutions
 
 | Problem | AI tools used | Date | Literature result | Outcome |  
 | ------- | -------- | -------------- | ----------------- | ---- |
@@ -116,9 +125,9 @@ As per Disclaimer 10 above, it is possible that the section placement of an AI-g
 | [[1097]](https://www.erdosproblems.com/1097) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 |🟡 Lemm (2015) | 🟡 Slight improvement to past construction |
 
 
-**NOTE**: For the problems in this section, an existing result in the literature may have been provided as input to an autonomous AI tool, which in some (though not all) cases was able to obtain alternate proofs or improved results.  As indicated in the table, the existing result that was inputted could be either human-generated, AI-generated, or some combination of both.  In some cases, the prior literature was not explicitly given to the tool, but (as in Section 2) it is possible that this literature was included its training data. The exact nature of the interaction with the prior literature varies from problem to problem, and readers are encouraged to visit the problem page on the Erdős problem web site to find out more details about each such instance.
+**NOTE**: For the problems in this section, an existing result in the literature may have been provided as input to an autonomous AI tool, which in some (though not all) cases was able to obtain alternate proofs or improved results.  As indicated in the table, the existing result that was inputted could be either human-generated, AI-generated, or some combination of both.  In some cases, the prior literature was not explicitly given to the tool, but (as in Section 1(b)) it is possible that this literature was included its training data. The exact nature of the interaction with the prior literature varies from problem to problem, and readers are encouraged to visit the problem page on the Erdős problem web site to find out more details about each such instance.
 
-# 4. Solutions generated by humans in collaboration with AI
+# 1(d). Solutions generated by humans in collaboration with AI
 
 | Problem | Human collaborators | AI tools used | Date | Outcome | 
 | ------- | -------- | --- | -------------- | --- |
@@ -131,9 +140,11 @@ As per Disclaimer 10 above, it is possible that the section placement of an AI-g
 | [[1026]](https://www.erdosproblems.com/1026)  | Boris Alexeev, Stijn Cambie, Terence Tao, Lawrence Wu | ChatGPT, Aristotle, AlphaEvolve, Gemini | 8 Dec, 2025  | 🟢 Full solution (Lean)
 | [[1038]](https://www.erdosproblems.com/1038) | Junnosuke Koizumi, jspier, Nat Sothanaphan, Terence Tao| ChatGPT, AlphaEvolve | In progress | 🟡 Partial result 
 
-**NOTE**: It is expected that research projects involving significant human input will likely rely upon, or be directly or indirectly inspired by, previous literature on this or related problems; and during the course of literature review (or the refereeing process), it is also not uncommon that other relevant existing literature is brought to light.  In contrast to Sections 2 and 3, we do not report these (routine) linkages to the literature here, but refer the reader to the discussion pages for the indicated Erdős problem, as well as the writeup of these results, for such connections to the literature.
+**NOTE**: It is expected that research projects involving significant human input will likely rely upon, or be directly or indirectly inspired by, previous literature on this or related problems; and during the course of literature review (or the refereeing process), it is also not uncommon that other relevant existing literature is brought to light.  In contrast to Sections 1(b) and 1(c), we do not report these (routine) linkages to the literature here, but refer the reader to the discussion pages for the indicated Erdős problem, as well as the writeup of these results, for such connections to the literature.
 
-# 5. Problems with an AI-powered literature review
+# 2. Secondary contributions by AI tools
+
+# 2(a). Problems with an AI-powered literature review
 
 | Problem | AI tools used | Review performed on | Outcome |
 | ------- | -------- | ------------------- | ------- |
@@ -218,7 +229,7 @@ As per Disclaimer 10 above, it is possible that the section placement of an AI-g
 | [[1129]](https://www.erdosproblems.com/1129) | GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Full solution found |
 | [[1130]](https://www.erdosproblems.com/1130) | GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Full solution found |
 
-# 6. Proofs that were formalized by AI
+# 2(b). Proofs that were formalized by AI
 
 | Problem | Proof to be formalized by | AI tools used to formalize | Formalized on | Other known proofs |
 | ------- | -------------- | ------- | -----------| -------- |
@@ -267,7 +278,7 @@ As per Disclaimer 10 above, it is possible that the section placement of an AI-g
 
 For a general discussion of how such problems have been formalized by AI tools, see [this blog post of Boris Alexeev](https://xenaproject.wordpress.com/2025/12/05/formalization-of-erdos-problems/) from 5 December, 2025.
 
-# 7. Human solutions with some secondary AI tool use
+# 2(c). Human solutions with some secondary AI tool use
 
 | Problem | Result | Date | AI tools used | Nature of tool use| 
 | ------- | -------- | --- | -------------- | --- |
@@ -275,13 +286,13 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[114]](https://www.erdosproblems.com/114) | 🟡 Tao | 13 Dec, 2025 | Gemini, AlphaEvolve | Initial numerics, code and image generation
 | [[682]](https://www.erdosproblems.com/682) | 🟢 Gafni and Tao | 8 Aug, 2025 | ChatGPT | Initial code generation
 
-# 8.  AI tools used to rewrite or confirm an existing argument
+# 2(d).  AI tools used to rewrite or confirm an existing argument
 | Problem | AI tools used | Date | Previous argument |
 | ------- | ------------- | ---- | ------ |
 | [[281]](https://www.erdosproblems.com/281) | Gemini 3 Pro, ChatGPT 5.2 Pro| 17 Jan, 2026 | 🟢 Somani / GPT 5.2 Pro (2026)
 | [[728]](https://www.erdosproblems.com/728) | Aristotle, ChatGPT | 5-7 Jan, 2026 | 🟢 Barreto / ChatGPT / Aristotle (2026)
 
-# 9.  AI tools used to perform numerical exploration
+# 2(e).  AI tools used to perform numerical exploration
 
 | Problem | Date | AI tools used | Nature of tool use| 
 | ------- | --- | -------------- | --- |
@@ -292,7 +303,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[872]](https://www.erdosproblems.com/872) | 11 Jan, 2026 | ChatGPT | OEIS sequence generation
 
 
-# 10. Pending assessment
+# 3. Pending assessment
 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
