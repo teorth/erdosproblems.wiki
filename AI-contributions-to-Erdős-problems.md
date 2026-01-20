@@ -56,7 +56,6 @@ One should interpret the contributions listed here with the following caveats in
 | [[616]](https://www.erdosproblems.com/616) | ChatGPT 5.2 Pro, Gemini 3 Pro, Claude 4.5 Sonnet| 18 Jan, 2026 | 🔴 Incorrect proof found |
 | [[652]](https://www.erdosproblems.com/652) | GPT 5.2 Pro | 17 Jan, 2026 | 🟢 Full solution (by applying an existing theorem) |
 | [[665]](https://www.erdosproblems.com/665) | ChatGPT 5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
-| [[684]](https://www.erdosproblems.com/684) | ChatGPT 5.2 Thinking | 19 Jan, 2026 | 🟡 New partial result |
 | [[850]](https://www.erdosproblems.com/850) | ChatGPT 5.2 Pro | 19 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
 | [[868]](https://www.erdosproblems.com/868) | ChatGPT 5.2 multi-agent system | 13 Jan, 2026 | 🔴 Did not find viable approach |
 | [[888]](https://www.erdosproblems.com/888) | GPT 5.2 Thinking, Opus 4.5,  Gemini 3 Pro| 18 Jan, 2026 | 🔴 Incorrect proof found |
@@ -115,6 +114,7 @@ One should interpret the contributions listed here with the following caveats in
 | [[401]](https://www.erdosproblems.com/401) | Boris Alexeev, Kevin Barreto, Leeham, Nat Sothanaphan | Aristotle, ChatGPT-5.2 Pro | 10-11 Jan, 2026 | 🟢 Counterexample to alternate formulation; full solution to revised formulation (Lean)
 | [[460]](https://www.erdosproblems.com/460) | Przemek Chojecki | GPT 5.2 | In progress | 🟡 Reduction to a simpler problem
 | [[659]](https://www.erdosproblems.com/659) | Benjamin Grayzel | Gemini 3.0 | 13 Jan, 2026 | 🟢 Full solution (Lean)
+| [[684]](https://www.erdosproblems.com/684) | Quanyu Tang | ChatGPT 5.2 Thinking | 19 Jan, 2026 | 🟡 New partial result |
 | [[848]](https://www.erdosproblems.com/848) | Mehtaab Sawhney, Mark Sellke | GPT-5 | 12 Oct-20 Nov, 2025 | 🟢 Full solution 
 | [[1026]](https://www.erdosproblems.com/1026)  | Boris Alexeev, Stijn Cambie, Terence Tao, Lawrence Wu | ChatGPT, Aristotle, AlphaEvolve, Gemini | 8 Dec, 2025  | 🟢 Full solution (Lean)
 | [[1038]](https://www.erdosproblems.com/1038) | Junnosuke Koizumi, jspier, Nat Sothanaphan, Terence Tao| ChatGPT, AlphaEvolve | In progress | 🟡 Partial result 
