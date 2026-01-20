@@ -12,10 +12,9 @@ In the absence of such a review, any designation of a problem as "open" should b
 
 The reporting of these AI tools on this page is highly incomplete, particularly with regards to negative results.  
 
-# 4. In a few cases, Erdős stated the problem incorrectly.  
+# 4. In a few cases, Erdős (or the problem web site) stated the problem incorrectly.  
 
-In some further cases, the problem was not stated properly on the web site. In either case, 
-the problem as literally stated might be solvable on a technicality, even though this was not the actual question Erdős intended to ask.  Working out what Erdős actually intended in such cases requires a somewhat subjective contextual analysis guided by expertise in the subject.
+In such cases, the problem as literally stated might be solvable on a technicality, even though this was not the actual question Erdős intended to ask.  Working out what Erdős actually intended in such cases requires a somewhat subjective contextual analysis guided by expertise in the subject.
 
 # 5. Absence of any past progress may be a reflection of the obscurity of the problem rather than of its difficulty.
 
