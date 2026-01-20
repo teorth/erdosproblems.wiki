@@ -41,7 +41,7 @@ The precise placement algorithm of Sections 1-4 can be described as follows.
 * Otherwise, if there was relevant literature on the problem (or closely related problems) that was already recorded on the web page for the problem *before* the proof was generated, or provided directly to the AI tool, it will be placed as Section 3.  (This includes cases where the relevant literature was only a partial solution, a solution to a related problem, or not provided explicitly to the tool.)
 * Finally, if no significant human input or guidance was involved beyond the initial prompt, and no relevant literature is known to exist, it is placed in Section 1. (But bear in mind that placement in this section may actually be an indication that this problem was both obscure and relatively easy to solve.)
 
-As per Disclaimer 10 above, it is possible that the placement of an AI-generated proof may be updated shortly after it is first recorded, if new information comes to light that requires a reclassification.
+As per Disclaimer 10 above, it is possible that the section placement of an AI-generated proof may be updated shortly after it is first recorded, if new information comes to light that requires a reclassification.
 
 # 1. Fully AI-generated solutions, partial solutions, or negative results for previously open problems, for which subsequent literature review did not reveal any further relevant prior partial or full solutions.
 
