@@ -281,4 +281,5 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
-| None currently
+| [[788]](https://www.erdosproblems.com/788) | GPT 5.2 Pro | 20 Jan, 2026 | New partial result claimed
+
