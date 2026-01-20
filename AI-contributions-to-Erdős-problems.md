@@ -309,3 +309,5 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | ------- | ------------- | ---- | ------ |
 | None currently
 
+**NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
+
