@@ -37,9 +37,11 @@ Sections 1 to 4 below contain full, partial, or attempted solutions to Erdős pr
 
 The precise placement algorithm of Sections 1-4 can be described as follows.
 * If there was significant human input or guidance involved in the generation of the solution beyond providing an initial prompt, it will be placed in Section 4.  (This section tends to contain the most complex solutions, that often rely significantly on both human insight and past literature, as well as AI assistance.)
-* Otherwise, if there was relevant literature on the problem (or closely related problems) that was already recorded on the web page for the problem *before* the proof was generated, or provided directly to the AI tool, it will be placed as Section 3.  (This includes cases where the relevant literature was only a partial solution, a solution to a related problem, or not provided explicitly to the tool.)
 * Otherwise, if there was relevant literature on the problem (or closely related problems) that was discovered *after* the proof was generated, it will be placed in Section 2.  (This includes cases where the AI-generated solution is significantly different in nature from the literature that was discovered.)
+* Otherwise, if there was relevant literature on the problem (or closely related problems) that was already recorded on the web page for the problem *before* the proof was generated, or provided directly to the AI tool, it will be placed as Section 3.  (This includes cases where the relevant literature was only a partial solution, a solution to a related problem, or not provided explicitly to the tool.)
 * Finally, if no significant human input or guidance was involved beyond the initial prompt, and no relevant literature is known to exist, it is placed in Section 1. (But bear in mind that placement in this section may actually be an indication that this problem was both obscure and relatively easy to solve.)
+
+As per Disclaimer 10 above, it is possible that the placement of an AI-generated proof may be updated shortly after it is first recorded, if new information comes to light that requires a reclassification.
 
 # 1. Fully AI-generated solutions, partial solutions, or negative results for previously open problems, for which subsequent literature review did not reveal any further relevant prior partial or full solutions.
 
