@@ -35,7 +35,7 @@ One should interpret the contributions listed here with the following caveats in
 
 We divide AI contributions into three top-level categories:
 * Section 1 contains full, partial, or attempted solutions to Erdős problems in which AI tools played a primary role.
-* Section 2 contains contributions to Erdős problems in which AI tools played a secondary or supporting role.
+* Section 2 contains contributions to Erdős problems in which AI tools played a secondary or supporting role in making progress.
 * Section 3 contains recent contributions that are currently undergoing assessment.
 
 Section 2 results are subdivided further depending on whether the secondary assistance of AI came from literature search (Section 2(a)), autoformalization (Section 2(b)), code or image generation (Section 2(c)), rewriting (Section 2(d)), or numerical experiments (Section 2(e)).  
