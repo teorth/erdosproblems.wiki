@@ -90,7 +90,7 @@ One should interpret the contributions listed here with the following caveats in
 | [[224]](https://www.erdosproblems.com/224) | GPT 5.2 Thinking, Codex | 14 Jan, 2026 | 🟢 Danzer and Grünbaum (1962) | 🟢 New proof found (Lean)
 | [[264]](https://www.erdosproblems.com/264) | Aristotle | 18 Dec, 2025 | 🟡 Kovač and Tao (2024) | 🟡 New proof of partial result (Lean); 🔴 no progress on remaining open problems
 | [[379]](https://www.erdosproblems.com/379) | Seed-Prover 1.5 | 21 Dec, 2025 |  🟢 Cambie, Kovač and Tao (2025) | 🟢 New proof found
-| [[392]](https://www.erdosproblems.com/392) | GPT-5.2 Pro, Aristotle | 31 Dec, 2025 |  🟢 Erdős and Graham (unpublished, 1980), Cambie (2025) | Unable to reconstruct unpublished proof (which is now believed to be incomplete)
+| [[392]](https://www.erdosproblems.com/392) | GPT-5.2 Pro, Aristotle | 31 Dec, 2025 |  🟢 Erdős and Graham (unpublished, 1980) + Cambie (2025) | Unable to reconstruct unpublished proof (which is now believed to be incomplete)
 | [[488]](https://www.erdosproblems.com/488) | Aristotle | 27 Nov, 2025 | 🟡 Cambie (2025) | 🟡 New disproof of alternate version (Lean)
 | [[493]](https://www.erdosproblems.com/493) | SeedProver, Aristotle, ChatGPT | 2025 | 🟢 Seamans (2025) | 🟢 New or existing proof found (Lean)
 | [[679]](https://www.erdosproblems.com/679) | Aristotle| 12 Jan, 2026 | 🟡 DottedCalculator (2025) | 🟡 Improved proof by reducing dependence on prime number theorem
