@@ -113,7 +113,7 @@ As per Disclaimer 10 above, it is possible that the section placement of an AI-g
 | [[1043]](https://www.erdosproblems.com/1043) | Aristotle | 28 Dec, 2025 |  🟢 Pommerenke (1961) | 🟢 New proof found (Lean)
 | [[1043]](https://www.erdosproblems.com/1043) | ChatGPT | 30 Dec, 2025 |  🟢 Pommerenke (1961), Aristotle | 🟢 New proof found
 | [[1095]](https://www.erdosproblems.com/1095) | Aristotle | 30 Dec, 2025 |  🟡 Ecklund, Erdős, and Selfridge (1975) | 🟡 New proof of (slightly weaker) partial result found (Lean); 🔴 no progress on remaining open problems
-| [[1097]](https://www.erdosproblems.com/1097) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Slight improvement to past construction |
+| [[1097]](https://www.erdosproblems.com/1097) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 |🟡 Lemm (2015) | 🟡 Slight improvement to past construction |
 
 
 **NOTE**: For the problems in this section, an existing result in the literature may have been provided as input to an autonomous AI tool, which in some (though not all) cases was able to obtain alternate proofs or improved results.  As indicated in the table, the existing result that was inputted could be either human-generated, AI-generated, or some combination of both.  In some cases, the prior literature was not explicitly given to the tool, but (as in Section 2) it is possible that this literature was included its training data. The exact nature of the interaction with the prior literature varies from problem to problem, and readers are encouraged to visit the problem page on the Erdős problem web site to find out more details about each such instance.
