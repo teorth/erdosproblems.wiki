@@ -31,7 +31,7 @@ One should interpret the contributions listed here with the following caveats in
 - [This webpage](https://mehmetmars7.github.io/Erdosproblems-llm-hunter/erdos.html) by Mehmet Mars Seven collects some attempts using AI to solve Erdős problems.
 - [This blog post "Is AI solving open Erdős problems?"](https://zeyu-zheng.github.io/blog/erd%C5%91sConjectures.html) by Zeyu Zheng discusses some of the AI-generated solutions to Erdős problems (last updated, Jan 7, 2026).
 
-# The section placement system.
+## The section placement system
 
 Sections 1 to 4 below contain full, partial, or attempted solutions to Erdős problems in which AI tools played a primary role, as opposed to performing secondary tasks such as literature search (Section 5), autoformalization (Section 6), code or image generation (Section 7), rewriting (Section 8), or numerical experiments (Section 9).  Such solutions have been placed into four sections in order to record additional "metadata" about the solution, including previously known or subsequently discovered literature, as well as input from human collaborators.  But this categorization is primarily for data recording purposes and **should not be viewed as an assessment of how significant or impressive the AI-generated proof is**.  Currently, there are new and original AI-generated solutions to Erdős problems in all four sections; and we have found empirically that problems that could be solved fully by AI without the benefit of prior literature or human interaction tend to be simpler and have shorter proofs than problems that required a combination of AI, human input, and past literature to solve.   For this and other reasons, **one should not treat the tables in this wiki as any sort of leaderboard.**
 
