@@ -272,6 +272,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | Date | AI tools used | Nature of tool use| 
 | ------- | --- | -------------- | --- |
+| [[42]](https://www.erdosproblems.com/42) | 20 Jan, 2026 | Grok | Computational verification and exploration
 | [[271]](https://www.erdosproblems.com/271) | 11 Jan, 2026 | Unspecified | OEIS sequence generation
 | [[860]](https://www.erdosproblems.com/860) | 16 Jan, 2026 | Claude Opus 4.5 | OEIS sequence location
 | [[872]](https://www.erdosproblems.com/872) | 11 Jan, 2026 | ChatGPT | OEIS sequence generation
