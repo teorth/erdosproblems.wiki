@@ -264,6 +264,7 @@ For information about how AI contributions are placed into the sections below, s
 | [[1008]](https://www.erdosproblems.com/1008) | 🟢 Conlon, Fox and Sudakov (2014) | Aristotle | 17 Jan, 2026 | 
 | [[1028]](https://www.erdosproblems.com/1028) | 🟢 Erdős (1963); Erdős and Spencer (1971) | Aristotle | 19 Jan, 2026 | 
 | [[1034]](https://www.erdosproblems.com/1034) | 🟢 Ma-Tang (2025) | Aristotle | 4 Dec, 2025 | 
+| [[1036]](https://www.erdosproblems.com/1036) | 🟢 Shelah (1998) | Aristotle | 20 Jan, 2026 | 
 | [[1037]](https://www.erdosproblems.com/1037) | 🟢 Cambie, Chan, and Hunter (2025) | Aristotle | 19 Jan, 2026 | 
 | [[1080]](https://www.erdosproblems.com/1080) | 🟢 De Caen and Székely (1992) | Aristotle | 28 Dec, 2025 |
 
