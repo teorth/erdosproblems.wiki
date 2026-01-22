@@ -156,7 +156,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[333]](https://www.erdosproblems.com/333) | ChatGPT 5.2 Pro | 25 Dec, 2025 | 🔴 Incorrect proof claimed; did not find literature proof |
 | [[334]](https://www.erdosproblems.com/334) | Gemini DeepResearch | 19 Nov, 2025 | No significant results found |
 | [[339]](https://www.erdosproblems.com/339) | GPT-5 | 11 Oct, 2025 | 🟢 Full solution found |
-| [[347]](https://www.erdosproblems.com/347) | ChatGPT DeepResearch | 25 Oct, 2025 | 🟢 Full solution found |
+| [[347]](https://www.erdosproblems.com/347) | ChatGPT DeepResearch | 25 Oct, 2025 | 🟡 Partial results found |
 | [[354]](https://www.erdosproblems.com/354) | ChatGPT DeepResearch | 19 Oct, 2025 | 🟡 Partial results found |
 | [[367]](https://www.erdosproblems.com/367) | ChatGPT DeepResearch, Gemini DeepResearch | 22 Nov, 2025 | 🔴 No significant results found; did not find Erdős problems community proof |
 | [[370]](https://www.erdosproblems.com/370) | ChatGPT DeepReseach, Gemini, Gemini DeepResearch | 17 Oct, 2025 | 🟡 Problem found to be misstated; solutions to variants found |
