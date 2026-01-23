@@ -312,6 +312,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
 | [[543]](https://www.erdosproblems.com/543) | 21 Jan, 2026 | ChatGPT 5.2 Pro | Disproof claimed
+| [[783]](https://www.erdosproblems.com/783) | 23 Jan, 2026 | ChatGPT 5.2 | Partial result claimed
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
 
