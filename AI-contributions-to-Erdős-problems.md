@@ -55,7 +55,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[486]](https://www.erdosproblems.com/486) | ChatGPT 5.2 | 11 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of the problem |
 | [[493]](https://www.erdosproblems.com/493) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
 | [[514]](https://www.erdosproblems.com/514) | ChatGPT 5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
-| [[543]](https://www.erdosproblems.com/543) | 21 Jan, 2026 | ChatGPT 5.2 Pro | 🟢 Full solution 
+| [[543]](https://www.erdosproblems.com/543) | ChatGPT 5.2 Pro | 21 Jan, 2026 | 🟢 Full solution 
 | [[563]](https://www.erdosproblems.com/563) | ChatGPT 5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
 | [[616]](https://www.erdosproblems.com/616) | ChatGPT 5.2 Pro, Gemini 3 Pro, Claude 4.5 Sonnet| 18 Jan, 2026 | 🔴 Incorrect proof found |
 | [[652]](https://www.erdosproblems.com/652) | GPT 5.2 Pro | 17 Jan, 2026 | 🟢 Full solution (by locating and then applying an existing theorem) |
