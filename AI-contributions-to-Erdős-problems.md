@@ -44,6 +44,7 @@ The data in this section is organized into four subsections, depending on what r
 
 | Problem | AI tools used | Date | Outcome | 
 | ------- | -------- | -------------- | ----| 
+| [[11]](https://www.erdosproblems.com/11) | ChatGPT, Aristotle | 24 Jan, 2026 | 🔴 Did not find viable approach
 | [[42]](https://www.erdosproblems.com/42) | GPT-5.2, GPT-5.2 Pro, Codex | 19 Jan, 2026 | 🟡 Partial result (Lean)
 | [[51]](https://www.erdosproblems.com/51) | ChatGPT (free version) | 11 Jan, 2026 | 🔴 Incorrect proof found |
 | [[64]](https://www.erdosproblems.com/64) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
