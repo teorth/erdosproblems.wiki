@@ -225,6 +225,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[1124]](https://www.erdosproblems.com/1124) | ChatGPT | 31 Dec, 2025 | 🟢 Full solution to proposed variant found |
 | [[1129]](https://www.erdosproblems.com/1129) | GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Full solution found |
 | [[1130]](https://www.erdosproblems.com/1130) | GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Full solution found |
+| [[1148]](https://www.erdosproblems.com/1148) | GPT-5.2 Pro | 23 Jan, 2026 | No significant results found |
 
 ## 2(b). Proofs that were formalized by AI
 
