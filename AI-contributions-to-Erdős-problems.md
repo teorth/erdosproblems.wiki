@@ -60,6 +60,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[616]](https://www.erdosproblems.com/616) | ChatGPT 5.2 Pro, Gemini 3 Pro, Claude 4.5 Sonnet| 18 Jan, 2026 | 🔴 Incorrect proof found |
 | [[652]](https://www.erdosproblems.com/652) | GPT 5.2 Pro | 17 Jan, 2026 | 🟢 Full solution (by locating and then applying an existing theorem) |
 | [[665]](https://www.erdosproblems.com/665) | ChatGPT 5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
+| [[783]](https://www.erdosproblems.com/783) | ChatGPT 5.2 | 23 Jan, 2026 | 🟡 Partial result
 | [[850]](https://www.erdosproblems.com/850) | ChatGPT 5.2 Pro | 19 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
 | [[868]](https://www.erdosproblems.com/868) | ChatGPT 5.2 multi-agent system | 13 Jan, 2026 | 🔴 Did not find viable approach |
 | [[888]](https://www.erdosproblems.com/888) | GPT 5.2 Thinking, Opus 4.5,  Gemini 3 Pro| 18 Jan, 2026 | 🔴 Incorrect proof found |
@@ -315,7 +316,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
-| [[783]](https://www.erdosproblems.com/783) | 23 Jan, 2026 | ChatGPT 5.2 | Partial result claimed
+| None currently
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
 
