@@ -292,11 +292,13 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[682]](https://www.erdosproblems.com/682) | 🟢 Gafni and Tao | 8 Aug, 2025 | ChatGPT | Initial code generation
 
 ## 2(d).  AI tools used to rewrite an existing argument
+
 | Problem | AI tools used | Date | Previous argument |
 | ------- | ------------- | ---- | ------ |
 | [[281]](https://www.erdosproblems.com/281) | Gemini 3 Pro, ChatGPT 5.2 Pro| 17 Jan, 2026 | 🟢 Somani / GPT 5.2 Pro (2026)
-| [[543]](https://www.erdosproblems.com/543) | ChatGPT 5.2 Pro| 23 Jan, 2026 | 🟢 Tang / GPT 5.2 Pro (2026)
+| [[543]](https://www.erdosproblems.com/543) | ChatGPT 5.2 | 23 Jan, 2026 | 🟢 Tang / GPT 5.2 Pro (2026)
 | [[728]](https://www.erdosproblems.com/728) | Aristotle, ChatGPT | 5-7 Jan, 2026 | 🟢 Barreto / ChatGPT / Aristotle (2026)
+| [[783]](https://www.erdosproblems.com/783) | ChatGPT 5.2 | 24 Jan, 2026 | 🟡 Chojecki / ChatGPT 5.2 (2026)
 
 ## 2(e).  AI tools used to perform numerical exploration
 
