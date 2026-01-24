@@ -1,9 +1,5 @@
 One should interpret the contributions listed on the [AI contributions page](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems) with the following caveats in mind.
 
-## 1. One should not view this page as representing any sort of finely calibrated benchmark.  
-
-Erdős problems vary widely in difficulty (by several orders of magnitude), with a core of very interesting, but extremely difficult problems at one end of the spectrum, and a "long tail" of under-explored problems at the other, many of which are "low hanging fruit" that are very suitable for being attacked by current AI tools.  Unfortunately, it is hard to tell in advance which category a given problem falls into, short of an expert literature review.  (However, if an Erdős problem is only stated once in the liOne should interpret the contributions listed on the [AI contributions page](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems) with the following caveats in mind.
-
 <a id="disclaimer-1"></a>
 ## 1. One should not view this page as representing any sort of finely calibrated benchmark.  
 
