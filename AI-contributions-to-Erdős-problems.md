@@ -68,7 +68,6 @@ The data in this section is organized into four subsections, depending on what r
 | [[949]](https://www.erdosproblems.com/949) | AlphaProof | 7 Jan, 2026 | 🟡 Proof of variant problem (Lean) |
 | [[963]](https://www.erdosproblems.com/963) |  Gemini 3 Pro  | 22 Jan, 2026  | 🔴 Argument with major gaps made |
 | [[1044]](https://www.erdosproblems.com/1044) | ChatGPT 5.2 Pro | 5 Jan, 2026  | 🔴 Incorrect claim made |
-| [[1141]](https://www.erdosproblems.com/1141) | ChatGPT 5.2 Thinking, ChatGPT 5.2 Pro | 25 Jan, 2026  | 🟡 Partial result of variant problem |
 
 **IMPORTANT NOTE:** The results in this section in particular are particularly prone to a strong reporting bias: an application of an autonomous AI tool to an open Erdős problem that does not result in significant progress will most likely fail to be reported on the site.  As such, there are a large number of 🔴 failures to solve such problems that are absent from the above table; indeed, it may be safe to assume that for any widely available AI tool capable of mathematical reasoning, that the tool has already been quietly applied at least once to a significant fraction of the currently open Erdős problems, without notable success.  **One should keep this reporting bias in mind when trying to assess the success rates of these tools**. (See [this web page](https://mehmetmars7.github.io/Erdosproblems-llm-hunter/erdos.html) for one example of a more comprehensive reporting of AI-generated solutions to Erdos problems, that has a more complete reporting of negative results.)
 
@@ -135,6 +134,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[848]](https://www.erdosproblems.com/848) | Mehtaab Sawhney, Mark Sellke | GPT-5 | 12 Oct-20 Nov, 2025 | 🟢 Full solution 
 | [[1026]](https://www.erdosproblems.com/1026)  | Boris Alexeev, Stijn Cambie, Terence Tao, Lawrence Wu | ChatGPT, Aristotle, AlphaEvolve, Gemini | 8 Dec, 2025  | 🟢 Full solution (Lean)
 | [[1038]](https://www.erdosproblems.com/1038) | Junnosuke Koizumi, jspier, Nat Sothanaphan, Terence Tao| ChatGPT, AlphaEvolve | In progress | 🟡 Partial result 
+| [[1141]](https://www.erdosproblems.com/1141) | Quanyu Tang | ChatGPT 5.2 Thinking, ChatGPT 5.2 Pro | 25 Jan, 2026  | 🟡 Partial result of variant problem |
 
 **NOTE**: It is expected that research projects involving significant human input will likely rely upon, or be directly or indirectly inspired by, previous literature on this or related problems; and during the course of literature review (or the refereeing process), it is also not uncommon that other relevant existing literature is brought to light.  In contrast to Sections 1(b) and 1(c), we do not report these (routine) linkages to the literature here, but refer the reader to the discussion pages for the indicated Erdős problem, as well as the writeup of these results, for such connections to the literature.
 
