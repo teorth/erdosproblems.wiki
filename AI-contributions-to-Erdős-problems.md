@@ -38,6 +38,8 @@ See also [the FAQ for the Erdős problem web site](https://www.erdosproblems.com
 
 # 1. Solutions to Erdős problems where AI tools played a primary role
 
+### Big note: sections 1(a)-1(d) are equally important. We do not intend section 1(a) to be more important than other sections.
+
 The data in this section is organized into four subsections, depending on what relevant context about the contribution needs to be supplied as metadata.  See [this page](https://github.com/teorth/erdosproblems/wiki/AI-contribution-section-placement-system) for a more detailed explanation of the placement system.
 
 ## 1(a). Fully AI-generated solutions, partial solutions, or negative results for previously open problems, for which subsequent literature review did not reveal any further relevant prior partial or full solutions.
