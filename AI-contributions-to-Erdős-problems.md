@@ -228,6 +228,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[1129]](https://www.erdosproblems.com/1129) | GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Full solution found |
 | [[1130]](https://www.erdosproblems.com/1130) | GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Full solution found |
 | [[1139]](https://www.erdosproblems.com/1139) | ChatGPT DeepResearch | 24 Jan, 2026 | No significant results found |
+| [[1147]](https://www.erdosproblems.com/1147) | ChatGPT 5.2 Thinking | 26 Jan, 2026 | 🟡 Partial results found |
 | [[1148]](https://www.erdosproblems.com/1148) | ChatGPT DeepResearch | 24 Jan, 2026 | No significant results found |
 | [[1154]](https://www.erdosproblems.com/1154) | ChatGPT 5.2 Thinking | 24 Jan, 2026 | 🟡 Partial results found |
 | [[1161]](https://www.erdosproblems.com/1161) | ChatGPT 5.2 Thinking | 24 Jan, 2026 | 🟢 Full solution found |
