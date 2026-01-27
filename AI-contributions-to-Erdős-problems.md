@@ -294,6 +294,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[1034]](https://www.erdosproblems.com/1034) | 🟢 Ma-Tang (2025) | Aristotle | 4 Dec, 2025 | 
 | [[1036]](https://www.erdosproblems.com/1036) | 🟢 Shelah (1998) | Aristotle | 20 Jan, 2026 | 
 | [[1037]](https://www.erdosproblems.com/1037) | 🟢 Cambie, Chan, and Hunter (2025) | Aristotle | 19 Jan, 2026 | 
+| [[1048]](https://www.erdosproblems.com/1048) | 🟢 Pommerenke (1961) | Aristotle | 27 Jan, 2026 | 
 | [[1080]](https://www.erdosproblems.com/1080) | 🟢 De Caen and Székely (1992) | Aristotle | 28 Dec, 2025 |
 
 For a general discussion of how such problems have been formalized by AI tools, see [this blog post of Boris Alexeev](https://xenaproject.wordpress.com/2025/12/05/formalization-of-erdos-problems/) from 5 December, 2025.
