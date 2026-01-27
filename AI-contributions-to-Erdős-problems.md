@@ -67,6 +67,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[868]](https://www.erdosproblems.com/868) | ChatGPT 5.2 multi-agent system | 13 Jan, 2026 | 🔴 Did not find viable approach |
 | [[888]](https://www.erdosproblems.com/888) | GPT 5.2 Thinking, Opus 4.5,  Gemini 3 Pro| 18 Jan, 2026 | 🔴 Incorrect proof found |
 | [[949]](https://www.erdosproblems.com/949) | AlphaProof | 7 Jan, 2026 | 🟡 Proof of variant problem (Lean) |
+| [[951]](https://www.erdosproblems.com/951) | GPT-5.2 Pro | 27 Jan, 2026 | 🟡 Partial result |
 | [[963]](https://www.erdosproblems.com/963) |  Gemini 3 Pro  | 22 Jan, 2026  | 🔴 Argument with major gaps made |
 | [[1044]](https://www.erdosproblems.com/1044) | ChatGPT 5.2 Pro | 5 Jan, 2026  | 🔴 Incorrect claim made |
 | [[1139]](https://www.erdosproblems.com/1139) | ChatGPT 5.2 | 26 Jan, 2026  | Initial exploration |
