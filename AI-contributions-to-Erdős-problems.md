@@ -43,7 +43,7 @@ See also [the FAQ for the Erdős problem web site](https://www.erdosproblems.com
 
 The data in this section is organized into four subsections, depending on what relevant context about the contribution needs to be supplied as metadata.  See [this page](https://github.com/teorth/erdosproblems/wiki/AI-contribution-section-placement-system) for a more detailed explanation of the placement system.
 
-## 1(a). Fully AI-generated solutions, partial solutions, or negative results for previously open problems, for which subsequent literature review did not reveal any further relevant prior partial or full solutions.
+## 1(a). Fully AI-generated solutions, partial solutions, or negative results for previously open problems, for which literature review did not reveal any further relevant prior partial or full solutions.
 
 | Problem | AI tools used | Date | Outcome | 
 | ------- | -------- | -------------- | ----| 
@@ -61,7 +61,6 @@ The data in this section is organized into four subsections, depending on what r
 | [[514]](https://www.erdosproblems.com/514) | ChatGPT 5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
 | [[563]](https://www.erdosproblems.com/563) | ChatGPT 5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
 | [[616]](https://www.erdosproblems.com/616) | ChatGPT 5.2 Pro, Gemini 3 Pro, Claude 4.5 Sonnet| 18 Jan, 2026 | 🔴 Incorrect proof found |
-| [[652]](https://www.erdosproblems.com/652) | GPT 5.2 Pro | 17 Jan, 2026 | 🟢 Full solution (by locating and then applying an existing theorem) |
 | [[665]](https://www.erdosproblems.com/665) | ChatGPT 5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
 | [[783]](https://www.erdosproblems.com/783) | ChatGPT 5.2 | 23 Jan, 2026 | 🟡 Partial result
 | [[850]](https://www.erdosproblems.com/850) | ChatGPT 5.2 Pro | 19 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
@@ -144,7 +143,7 @@ The data in this section is organized into four subsections, depending on what r
 
 # 2. Secondary contributions by AI tools
 
-## 2(a). Problems with an AI-powered literature review
+## 2(a). Problems with an AI-powered literature review, or which were primarily solved by such a review
 
 | Problem | AI tools used | Review performed on | Outcome |
 | ------- | -------- | ------------------- | ------- |
@@ -186,6 +185,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[591]](https://www.erdosproblems.com/591) | ChatGPT DeepResearch | 17 Jan, 2026 | 🟢 Full solution found |
 | [[621]](https://www.erdosproblems.com/621) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[645]](https://www.erdosproblems.com/645) | GPT-5 | 20 Oct, 2025 | 🟢 Full solution found |
+| [[652]](https://www.erdosproblems.com/652) | GPT 5.2 Pro | 17 Jan, 2026 | 🟢 Full solution |
 | [[652]](https://www.erdosproblems.com/652) | ChatGPT DeepResearch | 17 Jan, 2026 | 🔴 Failed to find the literature result that essentially solves the problem |
 | [[659]](https://www.erdosproblems.com/659) | Gemini DeepResearch | 13 Jan, 2026 | 🟡 Partial solution (upgradeable to full solution) found |
 | [[686]](https://www.erdosproblems.com/686) | ChatGPT, Gemini DeepThink, Gemini DeepResearch | 18 Oct, 2025 | No significant results found  |
