@@ -34,6 +34,7 @@ See also [the FAQ for the Erdős problem web site](https://www.erdosproblems.com
 ## External sources
 
 - [This webpage](https://mehmetmars7.github.io/Erdosproblems-llm-hunter/erdos.html) by Mehmet Mars Seven collects some attempts using AI to solve Erdős problems.
+- [This webpage](https://www.ocf.berkeley.edu/~neel/erdos.html) by Neel Somani collects a different set of AI attempts to solve Erdős problems.
 - [This blog post "Is AI solving open Erdős problems?"](https://zeyu-zheng.github.io/blog/erd%C5%91sConjectures.html) by Zeyu Zheng discusses some of the AI-generated solutions to Erdős problems (last updated, Jan 7, 2026).
 
 # 1. Solutions to Erdős problems where AI tools played a primary role
