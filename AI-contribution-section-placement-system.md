@@ -16,4 +16,4 @@ The precise placement algorithm of the subsections of Section 1 can be described
 
 As per Disclaimer 10 above, it is possible that the section placement of an AI-generated proof may be updated shortly after it is first recorded, if new information comes to light that requires a reclassification.
 
-Minor or unverifiable uses of AI will usually not be reported on this site.  For instance, use of AI to make minor writing improvements (such as spelling or grammar fixes) are not reported.  The recent practice of using AI tools to verify the output of other AI-generated text is also not reported here, as it requires non-trivial effort to evaluate whether the verification itself was valid.
+Minor or unverifiable uses of AI will usually not be reported on this site.  For instance, use of AI to make minor writing improvements (such as spelling or grammar fixes) are not reported.  The recent practice of using AI tools to verify the output of other AI-generated text is also not reported here.
