@@ -178,7 +178,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[515]](https://www.erdosproblems.com/515) | GPT-5 | 15 Oct, 2025 | 🟢 Full solution found |
 | [[516]](https://www.erdosproblems.com/516) | ChatGPT DeepResearch, Claude, Gemini DeepResearch | 28 Dec, 2025 | 🟢 Problem found to be misstated; full solution to actual problem found  |
 | [[524]](https://www.erdosproblems.com/524) | ChatGPT 5.2 Pro | 27 Dec, 2025 | 🟡 Partial results found  |
-| [[533]](https://www.erdosproblems.com/533) | ChatGPT | 26 Jan, 2026 | 🟡 Partial results found |
+| [[533]](https://www.erdosproblems.com/533) | ChatGPT | 26 Jan, 2026 | 🟢 Full solution found |
 | [[543]](https://www.erdosproblems.com/543) | ChatGPT DeepResearch, Gemini DeepResearch, Claude | 21 Jan, 2026 | No significant results found
 | [[559]](https://www.erdosproblems.com/559) | ChatGPT DeepResearch, Gemini DeepResearch | 26 Oct, 2025 | 🟡 Partial results found |
 | [[575]](https://www.erdosproblems.com/575) | ChatGPT | 14 Jan, 2026 | 🟡 Paper identifying a misstatement to the problem found |
