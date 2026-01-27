@@ -239,6 +239,8 @@ The data in this section is organized into four subsections, depending on what r
 | [[1154]](https://www.erdosproblems.com/1154) | ChatGPT 5.2 Thinking | 24 Jan, 2026 | 🟡 Partial results found |
 | [[1161]](https://www.erdosproblems.com/1161) | ChatGPT 5.2 Thinking | 24 Jan, 2026 | 🟢 Full solution found |
 
+**NOTE**: This category includes both (i) results of an AI explicitly being prompted to perform a literature review, and (ii) results of an AI that was not explicitly prompted to perform a literature review, but performed one anyway, and for which this review was an essential component of the final results.  
+
 ## 2(b). Proofs that were formalized by AI
 
 | Problem | Proof to be formalized by | AI tools used to formalize | Formalized on | Other known proofs |
