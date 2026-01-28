@@ -136,6 +136,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[659]](https://www.erdosproblems.com/659) | Benjamin Grayzel | Gemini 3.0 | 13 Jan, 2026 | 🟢 Full solution (Lean)
 | [[684]](https://www.erdosproblems.com/684) | Quanyu Tang | ChatGPT 5.2 Thinking | 19 Jan, 2026 | 🟡 New partial result |
 | [[848]](https://www.erdosproblems.com/848) | Mehtaab Sawhney, Mark Sellke | GPT-5 | 12 Oct-20 Nov, 2025 | 🟢 Full solution 
+| [[951]](https://www.erdosproblems.com/951) | Nat Sothanaphan | ChatGPT-5.2 Thinking | 28 Jan, 2026 | Solution to one formulation of problem
 | [[1026]](https://www.erdosproblems.com/1026)  | Boris Alexeev, Stijn Cambie, Terence Tao, Lawrence Wu | ChatGPT, Aristotle, AlphaEvolve, Gemini | 8 Dec, 2025  | 🟢 Full solution (Lean)
 | [[1038]](https://www.erdosproblems.com/1038) | Junnosuke Koizumi, jspier, Nat Sothanaphan, Terence Tao| ChatGPT, AlphaEvolve | In progress | 🟡 Partial result 
 | [[1141]](https://www.erdosproblems.com/1141) | Quanyu Tang | ChatGPT 5.2 Thinking, ChatGPT 5.2 Pro | 25 Jan, 2026  | 🟡 Partial result of variant problem |
