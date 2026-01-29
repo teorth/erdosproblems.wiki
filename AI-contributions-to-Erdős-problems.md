@@ -68,6 +68,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[868]](https://www.erdosproblems.com/868) | ChatGPT 5.2 multi-agent system | 13 Jan, 2026 | 🔴 Did not find viable approach |
 | [[888]](https://www.erdosproblems.com/888) | GPT 5.2 Thinking, Opus 4.5,  Gemini 3 Pro| 18 Jan, 2026 | 🔴 Incorrect proof found |
 | [[949]](https://www.erdosproblems.com/949) | AlphaProof | 7 Jan, 2026 | 🟡 Proof of variant problem (Lean) |
+| [[951]](https://www.erdosproblems.com/951) | GPT-5.2 Pro | 27 Jan, 2026 | 🟡 Solution to one formulation of problem |
 | [[963]](https://www.erdosproblems.com/963) |  Gemini 3 Pro  | 22 Jan, 2026  | 🔴 Argument with major gaps made |
 | [[1044]](https://www.erdosproblems.com/1044) | ChatGPT 5.2 Pro | 5 Jan, 2026  | 🔴 Incorrect claim made |
 | [[1139]](https://www.erdosproblems.com/1139) | ChatGPT 5.2 | 26 Jan, 2026  | Initial exploration |
@@ -115,6 +116,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[868]](https://www.erdosproblems.com/868) | ChatGPT 5.2 multi-agent system | 13 Jan, 2026 | 🟡 Erdős and Nathanson (1989) | 🟡 New partial solution |
 | [[871]](https://www.erdosproblems.com/871) | Claude Opus 4.5, Gemini 3 Pro | 5 Jan, 2026 | 🟡 Erdős and Nathanson (1989) | 🟢 Existing partial result upgraded to full solution (Lean)
 | [[942]](https://www.erdosproblems.com/942) | Gemini | 23 Nov, 2025 | 🟡 Erdős (unpublished, 1976) | 🟡 New proof found
+| [[951]](https://www.erdosproblems.com/951) | AlphaEvolve | 28 Jan, 2026 | 🟡 New solution to one formulation of problem
 | [[958]](https://www.erdosproblems.com/958) | Aristotle | 27 Dec, 2025 |  🟢 Clemen, Dumitrescu, and Liu (2025) | 🟢 New proof found (Lean)
 | [[1007]](https://www.erdosproblems.com/1007) | Aristotle | Jan 19, 2026 |  🟢 House (2013), 🟢 Chaffee and Noble (2016) | 🟢 New proof found (Lean)
 | [[1043]](https://www.erdosproblems.com/1043) | Aristotle | 28 Dec, 2025 |  🟢 Pommerenke (1961) | 🟢 New proof found (Lean)
@@ -138,7 +140,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[659]](https://www.erdosproblems.com/659) | Benjamin Grayzel | Gemini 3.0 | 13 Jan, 2026 | 🟢 Full solution (Lean)
 | [[684]](https://www.erdosproblems.com/684) | Quanyu Tang | ChatGPT 5.2 Thinking | 19 Jan, 2026 | 🟡 New partial result |
 | [[848]](https://www.erdosproblems.com/848) | Mehtaab Sawhney, Mark Sellke | GPT-5 | 12 Oct-20 Nov, 2025 | 🟢 Full solution 
-| [[951]](https://www.erdosproblems.com/951) | Nat Sothanaphan | ChatGPT-5.2 Thinking | 28 Jan, 2026 | Solution to one formulation of problem
+| [[951]](https://www.erdosproblems.com/951) | Nat Sothanaphan | ChatGPT-5.2 Thinking | 28 Jan, 2026 | 🟡 New solution to one formulation of problem
 | [[1026]](https://www.erdosproblems.com/1026)  | Boris Alexeev, Stijn Cambie, Terence Tao, Lawrence Wu | ChatGPT, Aristotle, AlphaEvolve, Gemini | 8 Dec, 2025  | 🟢 Full solution (Lean)
 | [[1038]](https://www.erdosproblems.com/1038) | Junnosuke Koizumi, jspier, Nat Sothanaphan, Terence Tao| ChatGPT, AlphaEvolve | In progress | 🟡 Partial result 
 | [[1141]](https://www.erdosproblems.com/1141) | Quanyu Tang | ChatGPT 5.2 Thinking, ChatGPT 5.2 Pro | 25 Jan, 2026  | 🟡 Partial result of variant problem |
@@ -342,7 +344,6 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
-| [[951]](https://www.erdosproblems.com/951) | GPT-5.2 Pro | 27 Jan, 2026 | Full result claimed to at least one formulation of the problem |
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
 
