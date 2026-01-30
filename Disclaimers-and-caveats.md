@@ -13,7 +13,7 @@ In the absence of such a review, any designation of a problem as "open" should b
 <a id="disclaimer-3"></a>
 ## 3. One should keep selection bias in mind before drawing any conclusions about the success rate of these tools.  
 
-The reporting of these AI tools on this page is highly incomplete, particularly with regards to negative results.  
+The reporting of these AI tools on this page is highly incomplete, particularly with regards to negative results.  For some more systematic efforts to collect both positive and negative results, see [here](https://mehmetmars7.github.io/Erdosproblems-llm-hunter/erdos.html) and [here](https://www.ocf.berkeley.edu/~neel/erdos.html).
 
 <a id="disclaimer-4"></a>
 ## 4. In a few cases, Erdős (or the problem web site) stated the problem incorrectly.  
