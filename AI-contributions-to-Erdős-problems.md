@@ -305,6 +305,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[1037]](https://www.erdosproblems.com/1037) | 🟢 Cambie, Chan, and Hunter (2025) | Aristotle | 19 Jan, 2026 | 
 | [[1048]](https://www.erdosproblems.com/1048) | 🟢 Pommerenke (1961) | Aristotle | 27 Jan, 2026 | 
 | [[1067]](https://www.erdosproblems.com/1067) | 🟢 Bowler and Pitz (2024) | Aristotle, Aleph Prover | 28 Jan, 2026 | 
+| [[1071]](https://www.erdosproblems.com/1071) | 🟡 Alexeev (2026) | Aristotle, Aleph Prover, ChatGPT | 29 Jan, 2026 |
 | [[1080]](https://www.erdosproblems.com/1080) | 🟢 De Caen and Székely (1992) | Aristotle | 28 Dec, 2025 |
 
 For a general discussion of how such problems have been formalized by AI tools, see [this blog post of Boris Alexeev](https://xenaproject.wordpress.com/2025/12/05/formalization-of-erdos-problems/) from 5 December, 2025.
