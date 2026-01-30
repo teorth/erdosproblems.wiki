@@ -269,7 +269,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[303]](https://www.erdosproblems.com/303) |  🟢 Brown and Rödl (1991) | SeedProver | 21 Dec, 2025 |
 | [[337]](https://www.erdosproblems.com/337) | 🟢 Ruzsa and Turjányi (1985) | Aristotle | 10 Dec, 2025 | 
 | [[350]](https://www.erdosproblems.com/350) | 🟢 Ryavec (1974) | ChatGPT, Aristotle | 25 Nov, 2025 | 
-| [[355]](https://www.erdosproblems.com/355) | 🟢 van Doorn and Kovac (2025) | Gemini 3, Aristotle | 30 Jan, 2026 |
+| [[355]](https://www.erdosproblems.com/355) | 🟢 van Doorn and Kovac (2025) (with simplified proof) | Gemini 3, Aristotle | 30 Jan, 2026 |
 | [[367]](https://www.erdosproblems.com/367) | 🟡 van Doorn and Tao (2025) | Aristotle | 22 Nov, 2025 |
 | [[370]](https://www.erdosproblems.com/370) | 🟢 Steinerberger (2025) | ChatGPT, Aristotle | 24 Nov, 2025 | 
 | [[418]](https://www.erdosproblems.com/418) | 🟢 Browkin and Schinzel (1995) | ChatGPT, Aristotle | 22 Nov, 2025 | 
