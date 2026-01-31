@@ -347,7 +347,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
 | [[524]](https://www.erdosproblems.com/524) | GPT 5.2, Gemini, Grok |  30 Jan, 2026 | Partial solution (simultaneous with independent work)
-| [[635]](https://www.erdosproblems.com/635) | GPT 5.2 Pro, Aristotle |  30 Jan, 2026 | Full solution (Lean)
+| [[635]](https://www.erdosproblems.com/635) | GPT 5.2 Pro, Aristotle |  30 Jan, 2026 | Solution to one part of problem (Lean)
 | [[1051]](https://www.erdosproblems.com/1051) | Gemini Deepthink | 29 Jan, 2026 | Full solution
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
