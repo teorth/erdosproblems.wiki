@@ -236,6 +236,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[1084]](https://www.erdosproblems.com/1084) | ChatGPT | 21 Jan, 2026 | 🟡 Partial results found |
 | [[1099]](https://www.erdosproblems.com/1099) | ChatGPT DeepResearch, Gemini, Gemini DeepResearch | 19 Oct, 2025 | 🟢 Full solution found |
 | [[1105]](https://www.erdosproblems.com/1105) | ChatGPT DeepResearch | 19 Jan, 2026 | 🟡 Partial results found |
+| [[1123]](https://www.erdosproblems.com/1123) | Gemini Deep Research | 31 Jan, 2026 | 🟢 Full solution found |
 | [[1124]](https://www.erdosproblems.com/1124) | ChatGPT | 31 Dec, 2025 | 🟢 Full solution to proposed variant found |
 | [[1129]](https://www.erdosproblems.com/1129) | GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Full solution found |
 | [[1130]](https://www.erdosproblems.com/1130) | GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Full solution found |
