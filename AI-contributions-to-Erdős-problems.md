@@ -273,6 +273,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[281]](https://www.erdosproblems.com/281) |  🟢 GPT-5.2 Pro (2026) | Aristotle, Gemini 3 Flash | 19 Jan, 2026 |
 | [[290]](https://www.erdosproblems.com/290) |  🟢 van Doorn (2024) | Aristotle | 14 Jan, 2026 |
 | [[303]](https://www.erdosproblems.com/303) |  🟢 Brown and Rödl (1991) | SeedProver | 21 Dec, 2025 |
+| [[315]](https://www.erdosproblems.com/315) | 🟢 Kamio (2025) | Aristotle | 31 Jan, 2026 | Li and Tang (2025)
 | [[337]](https://www.erdosproblems.com/337) | 🟢 Ruzsa and Turjányi (1985) | Aristotle | 10 Dec, 2025 | 
 | [[350]](https://www.erdosproblems.com/350) | 🟢 Ryavec (1974) | ChatGPT, Aristotle | 25 Nov, 2025 | 
 | [[355]](https://www.erdosproblems.com/355) | 🟢 van Doorn and Kovac (2025) (with simplified proof) | Gemini 3, Aristotle | 30 Jan, 2026 |
