@@ -281,6 +281,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[418]](https://www.erdosproblems.com/418) | 🟢 Browkin and Schinzel (1995) | ChatGPT, Aristotle | 22 Nov, 2025 | 
 | [[419]](https://www.erdosproblems.com/419) | 🟢 Sawhney (2025) | Aristotle | 31 Jan, 2026 | 
 | [[429]](https://www.erdosproblems.com/429) | 🟢 Weisenberg (2024) | Aristotle | 29 Jan, 2026 | 
+| [[453]](https://www.erdosproblems.com/453) | 🟢 Pomerance (1979) | Aristotle | 31 Jan, 2026 | 
 | [[480]](https://www.erdosproblems.com/480) | 🟢 Chung and Graham (1984) | Aristotle | 28 Nov, 2025 | 
 | [[481]](https://www.erdosproblems.com/481) | 🟢 Barreto (2025) | Claude, Aristotle | 1 Dec, 2025 | 🟢 Klarner (1982) 
 | [[498]](https://www.erdosproblems.com/498) | 🟢 Kleitman (1965) | Gemini Flash, Gemini Pro, Claude Opus, Aristotle | Jan 27, 2026 | 
