@@ -10,6 +10,8 @@ Erdős problems vary widely in difficulty (by several orders of magnitude), with
 
 In the absence of such a review, any designation of a problem as "open" should be viewed as provisional.  In particular, it has already happened multiple times that an AI tool has managed to solve a problem listed as open on the site, only to find shortly afterwards that the problem was in fact solved in the literature (though sometimes by a slightly different method); see Section 1(b) of the [main AI contributions page](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems). But this does not automatically imply that the AI somehow utilized the literature results to produce its own solution; it may instead be an indication that the problem was sufficiently low in difficulty that it was within reach of both the human literature and (independently) the AI tools.
 
+On the other hand, AI tools (particularly deep research tools) have been helpful in bridging this literature gap, although they are not 100% guaranteed to locate all relevant references.  Section 2(a) of the [main AI contributions page](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems) contains a reasonably comprehensive list of such uses of these tools for the \Erdős problems.
+
 <a id="disclaimer-3"></a>
 ## 3. One should keep selection bias in mind before drawing any conclusions about the success rate of these tools.  
 
@@ -19,6 +21,8 @@ The reporting of these AI tools on this page is highly incomplete, particularly 
 ## 4. In a few cases, Erdős (or the problem web site) stated the problem incorrectly.  
 
 In such cases, the problem as literally stated might be solvable on a technicality, even though this was not the actual question Erdős intended to ask.  Working out what Erdős actually intended in such cases requires a somewhat subjective contextual analysis guided by expertise in the subject.
+
+It is also worth bearing in mind that the Erdős problems are not meant to be a precise test or exam; their interest and value is not so much in the literal solvability of their "official" statement, but rather in how they advance the understanding of the field as a whole: see Disclaimer 6.
 
 <a id="disclaimer-5"></a>
 ## 5. Absence of any past progress may be a reflection of the obscurity of the problem rather than of its difficulty.
