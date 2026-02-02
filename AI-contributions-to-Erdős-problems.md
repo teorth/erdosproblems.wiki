@@ -89,7 +89,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[397]](https://www.erdosproblems.com/397) | Aristotle, ChatGPT 5.2 Pro | 10 Jan, 2026 | 🟢 Full solution (Lean) | 🟡 Elkies (2013); 🟢 China TST competition (2012) | 10 Jan, 2026; 14 Jan, 2026 | No (Elkies); Yes (TST)
 | [[397]](https://www.erdosproblems.com/397) | Aletheia | 2 Feb, 2026 | 🟢 Full solution (Lean) | 🟡 Elkies (2013); 🟢 China TST competition (2012) | 10 Jan, 2026; 14 Jan, 2026 | No (Elkies); Yes (TST)
 | [[543]](https://www.erdosproblems.com/543) | ChatGPT 5.2 Pro | 21 Jan, 2026 | 🟢 Full solution | 🟡 Erdős and Hall (1977) | 26 Jan, 2026 | Yes
-| [[635]](https://www.erdosproblems.com/635) | Aristotle, ChatGPT 5.2 Pro | 30 Jan, 2026 | 🟡 Solution to one part of problem (Lean) | 🟡 Elliott (1979) | 30 Jan, 2026 | Yes (for a large portion of the proof)
+| [[635]](https://www.erdosproblems.com/635) | Aristotle, ChatGPT 5.2 Pro | 30 Jan, 2026 | 🟡 Solution to one part of problem (Lean) | 🟡 Elliott (1979) [reduces one part of a problem to a much simpler one] | 30 Jan, 2026 | Yes (for a large portion of the proof)
 | [[659]](https://www.erdosproblems.com/659) | Aletheia | 2 Feb, 2026 | 🟢 Full solution | 🟡 Sheffer and Lund (2014); 🟢 Grayzel (2026) | 2 Feb, 2026; 14 Jan, 2026 | Yes
 | [[728]](https://www.erdosproblems.com/728) | Aristotle, ChatGPT 5.2 Pro | 6 Jan, 2026 | 🟢 Full solution (Lean) | 🟡 Pomerance (2014) | 5-6 Jan, 2026 | Yes
 | [[897]](https://www.erdosproblems.com/897) |  Aristotle, Archivara | 26 Dec, 2025 | 🟢 Full solution (Lean) | 🟢 Wirsing (1981) | 26 Dec, 2025 | Yes
