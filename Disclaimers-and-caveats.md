@@ -22,7 +22,7 @@ The reporting of these AI tools on this page is highly incomplete, particularly 
 
 In such cases, the problem as literally stated might be solvable on a technicality, even though this was not the actual question Erdős intended to ask.  Working out what Erdős actually intended in such cases requires a somewhat subjective contextual analysis guided by expertise in the subject.
 
-It is also worth bearing in mind that the Erdős problems are not meant to be a precise test or exam; their interest and value is not so much in the literal solvability of their "official" statement, but rather in how they advance the understanding of the field as a whole. See Disclaimer 6.
+It is also worth bearing in mind that the Erdős problems are not meant to be a precise test, benchmark or exam; their interest and value is not so much in the literal solvability of their "official" statement, but rather in how they advance the understanding of the field as a whole. See Disclaimers 1 and 6.
 
 <a id="disclaimer-5"></a>
 ## 5. Absence of any past progress may be a reflection of the obscurity of the problem rather than of its difficulty.
