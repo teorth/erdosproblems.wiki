@@ -69,7 +69,6 @@ The data in this section is organized into four subsections, depending on what r
 | [[850]](https://www.erdosproblems.com/850) | ChatGPT 5.2 Pro | 19 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
 | [[868]](https://www.erdosproblems.com/868) | ChatGPT 5.2 multi-agent system | 13 Jan, 2026 | 🔴 Did not find viable approach |
 | [[888]](https://www.erdosproblems.com/888) | GPT 5.2 Thinking, Opus 4.5,  Gemini 3 Pro| 18 Jan, 2026 | 🔴 Incorrect proof found |
-| [[935]](https://www.erdosproblems.com/935) | Aletheia | 1 Feb, 2026 | 🟡 Solution to one part of problem |
 | [[949]](https://www.erdosproblems.com/949) | AlphaProof | 7 Jan, 2026 | 🟡 Proof of variant problem (Lean) |
 | [[951]](https://www.erdosproblems.com/951) | GPT-5.2 Pro | 27 Jan, 2026 | 🟡 Solution to one formulation of problem |
 | [[963]](https://www.erdosproblems.com/963) |  Gemini 3 Pro  | 22 Jan, 2026  | 🔴 Argument with major gaps made |
@@ -94,6 +93,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[659]](https://www.erdosproblems.com/659) | Aletheia | 2 Feb, 2026 | 🟢 Full solution | 🟡 Sheffer and Lund (2014); 🟢 Grayzel (2026) | 2 Feb, 2026; 14 Jan, 2026 | Yes
 | [[728]](https://www.erdosproblems.com/728) | Aristotle, ChatGPT 5.2 Pro | 6 Jan, 2026 | 🟢 Full solution (Lean) | 🟡 Pomerance (2014) | 5-6 Jan, 2026 | Yes
 | [[897]](https://www.erdosproblems.com/897) |  Aristotle, Archivara | 26 Dec, 2025 | 🟢 Full solution (Lean) | 🟢 Wirsing (1981) | 26 Dec, 2025 | Yes
+| [[935]](https://www.erdosproblems.com/935) | Aletheia | 1 Feb, 2026 | 🟡 Solution to one part of problem | 🟡 van Doorn (2025) [solution to one part of #367] | Yes
 | [[1026]](https://www.erdosproblems.com/1026)  | Aristotle | 7 Dec, 2025  | 🟢 Full solution (Lean) | 🟢 Tidor, Wang, and Yang (2016) | 8 Dec, 2025 | Only after applying an argument from Seidenberg (1959) 
 | [[1077]](https://www.erdosproblems.com/1077) | Aristotle | 24 Dec, 2025 | 🟡 Trivial counterexample to previous formulation of problem (Lean) | 🟢 Jiang and Longbrake (2025) | 28 Dec, 2025 | No
 | [[1089]](https://www.erdosproblems.com/1089) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found | 🟢 Bannai and Bannai (1981) | 1 Feb, 2026 | Yes
