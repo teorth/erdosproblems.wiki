@@ -320,6 +320,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[862]](https://www.erdosproblems.com/862) | 🟢 Saxton and Thomason (2015) | Aristotle | 21 Jan, 2026 |
 | [[897]](https://www.erdosproblems.com/897) | 🟢 Erdős and Wirsing (1975) | Aristotle| 27 Nov, 2025 | 
 | [[898]](https://www.erdosproblems.com/898) | 🟢 Barrow and Mordell (1937) | Gemini 3 Flash, Aristotle | 28 Jan, 2026 | 
+| [[947]](https://www.erdosproblems.com/947) | 🟢 Mirsky and Newman + Davenport and Rado | Aristotle | 2 Feb, 2026 |
 | [[958]](https://www.erdosproblems.com/958) | 🟢 Clemen, Dumitrescu, and Liu (2025) | Bytedance Seed AI4Math | 2025 | 
 | [[967]](https://www.erdosproblems.com/967) | 🟢 Yip (2025) | Aristotle | 19 Dec, 2025 | 
 | [[1000]](https://www.erdosproblems.com/1000) | 🟢 Haight | ChatGPT, Aristotle | 28 Dec, 2025 | 
