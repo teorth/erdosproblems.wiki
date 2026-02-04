@@ -264,6 +264,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[1139]](https://www.erdosproblems.com/1139) | ChatGPT DeepResearch | 24 Jan, 2026 | No significant results found |
 | [[1147]](https://www.erdosproblems.com/1147) | ChatGPT 5.2 Thinking | 26 Jan, 2026 | 🟢 Full solution found |
 | [[1148]](https://www.erdosproblems.com/1148) | ChatGPT DeepResearch | 24 Jan, 2026 | No significant results found |
+| [[1150]](https://www.erdosproblems.com/1150) | Gemini DeepResearch | 4 Feb, 2026 | Claimed solution found |
 | [[1153]](https://www.erdosproblems.com/1153) | ChatGPT DeepResearch | 1 Feb, 2026 | No new significant results found |
 | [[1154]](https://www.erdosproblems.com/1154) | ChatGPT 5.2 Thinking | 24 Jan, 2026 | 🟡 Partial results found |
 | [[1161]](https://www.erdosproblems.com/1161) | ChatGPT 5.2 Thinking | 24 Jan, 2026 | 🟢 Full solution found |
