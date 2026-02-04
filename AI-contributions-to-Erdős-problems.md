@@ -145,7 +145,7 @@ The data in this section is organized into four subsections, depending on what r
 
 | Problem | Human collaborators | AI tools used | Date | Outcome | 
 | ------- | -------- | --- | -------------- | --- |
-| [[347]](https://www.erdosproblems.com/347) | ebarschkis, Wouter van Doorn, Bartosz Naskrecki, Terence Tao | GPT Codex, Aristotle | 25 Oct, 2025 - 21 Jan, 2026 | 🟢 Full solution (Lean)
+| [[347]](https://www.erdosproblems.com/347) | ebarschkis, Wouter van Doorn, jbbaehr22, Bartosz Naskrecki, Terence Tao | GPT, GPT Codex, Aristotle, Claude Opus | 25 Oct, 2025 - 4 Feb, 2026 | 🟢 Full solution (Lean)
 | [[367]](https://www.erdosproblems.com/367) | Boris Alexeev, Wouter van Doorn, Terence Tao | Gemini Deepthink, Aristotle | 20-22 Nov, 2025 | 🟡 Partial result
 | [[401]](https://www.erdosproblems.com/401) | Boris Alexeev, Kevin Barreto, Leeham, Nat Sothanaphan | Aristotle, ChatGPT-5.2 Pro | 10-11 Jan, 2026 | 🟢 Counterexample to alternate formulation; full solution to revised formulation (Lean)
 | [[460]](https://www.erdosproblems.com/460) | Przemek Chojecki | GPT 5.2 | 13 Jan, 2026 | 🟡 Reduction to a simpler problem
