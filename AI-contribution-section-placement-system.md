@@ -18,8 +18,11 @@ As per [Disclaimer 10](https://github.com/teorth/erdosproblems/wiki/Disclaimers-
 
 ## AI uses not recorded on these pages
 
-There are a number of uses of AI relating to an Erdős problem that will *not* be recorded on these pages.  These include:
+There are a number of minor uses of AI relating to an Erdős problem that will *not* be recorded on these pages.  These include using AI to
 
-* Use of AI to make minor writing improvements (such as spelling or grammar fixes).  
-* Using AI tools to verify the output of other AI-generated text is also not reported here.
-* Incomplete AI-generated solutions that are still a work in progress.
+* make minor writing improvements (such as spelling or grammar fixes). 
+* explain a relevant concept (without performing a detailed literature review, as per Section 2(a)).
+* verify the output of other AI-generated text.
+* generate a non-scientific image.
+* summarize a document or a prior discussion (without creating a broadly useful document at or close to professional writing standards, as per Section 2(d)).
+* generate incomplete solutions that are still a work in progress.
