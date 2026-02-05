@@ -22,4 +22,4 @@ There are a number of uses of AI relating to an Erdős problem that will *not* b
 
 * Use of AI to make minor writing improvements (such as spelling or grammar fixes).  
 * Using AI tools to verify the output of other AI-generated text is also not reported here.
-* Incomplete AI-generated solutions that are still works in progress.
+* Incomplete AI-generated solutions that are still a work in progress.
