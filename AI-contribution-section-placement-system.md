@@ -14,6 +14,12 @@ The precise placement algorithm of the subsections of Section 1 can be described
 * Finally, if no significant human input or guidance was involved beyond the initial prompt, and no relevant literature is known to exist, it is placed in Section 1(a). (But bear in mind that placement in this section may actually be an indication that this problem was both obscure and relatively easy to solve.)  
   * An exception is made for AI solutions that essentially consist of locating a paper solving (or nearly solving) the problem via pure literature review; these will be classified in Section 2(a) instead.  (But if an AI-generated solution involves both a literature review turning up a relevant prior result not previously known to the site, *and* utilizing that result in a nontrivial way to make further progress on the problem, it may be classified under *both* 1(a) and 2(a).)
 
-As per Disclaimer 10 above, it is possible that the section placement of an AI-generated proof may be updated shortly after it is first recorded, if new information comes to light that requires a reclassification.
+As per [Disclaimer 10](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats), it is possible that the section placement of an AI-generated proof may be updated shortly after it is first recorded, if new information comes to light that requires a reclassification.
 
-Minor or unverifiable uses of AI will usually not be reported on this site.  For instance, use of AI to make minor writing improvements (such as spelling or grammar fixes) are not reported.  The recent practice of using AI tools to verify the output of other AI-generated text is also not reported here.
+## AI uses not recorded on these pages
+
+There are a number of uses of AI relating to an Erdős problem that will *not* be recorded on these pages.  These include:
+
+* Use of AI to make minor writing improvements (such as spelling or grammar fixes).  
+* Using AI tools to verify the output of other AI-generated text is also not reported here.
+* Incomplete AI-generated solutions that are still works in progress.
