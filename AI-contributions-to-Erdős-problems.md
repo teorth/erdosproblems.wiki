@@ -230,6 +230,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[827]](https://www.erdosproblems.com/827) | GPT-5 | 14 Oct, 2025 | 🟡 Partial results found |
 | [[829]](https://www.erdosproblems.com/829) | GPT-5 | 13 Oct, 2025 | 🟡 Partial results found |
 | [[847]](https://www.erdosproblems.com/847) | GPT-5.2 Pro | 19 Jan, 2026 | 🟢 Full solution found |
+| [[851]](https://www.erdosproblems.com/851) | ChatGPT DeepResearch, Claude, Gemini DeepResearch | 5 Feb, 2026 | 🔴🔴 Misunderstood query; 🟡 Partial results found |
 | [[871]](https://www.erdosproblems.com/871) | ChatGPT DeepResearch | 6 Dec, 2025 | 🟡 Partial results found |
 | [[903]](https://www.erdosproblems.com/903) | GPT-5 | 14 Oct, 2025 | 🟢 Full solution found |
 | [[906]](https://www.erdosproblems.com/906) | ChatGPT DeepReseach, Gemini DeepResearch | 17 Oct, 2025 | No significant results found |
