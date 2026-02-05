@@ -269,7 +269,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[1154]](https://www.erdosproblems.com/1154) | ChatGPT 5.2 Thinking | 24 Jan, 2026 | 🟡 Partial results found |
 | [[1161]](https://www.erdosproblems.com/1161) | ChatGPT 5.2 Thinking | 24 Jan, 2026 | 🟢 Full solution found |
 
-**NOTE**: This category includes both (i) results of an AI explicitly being prompted to perform a literature review, and (ii) results of an AI that was not explicitly prompted to perform a literature review, but performed one anyway, and for which this review was an essential component of the final results.  
+**NOTE**: This category includes both (i) results of an AI explicitly being prompted to perform a literature review, and (ii) results of an AI that was not explicitly prompted to perform a literature review, but performed one anyway, and for which this review was an essential component of the final results.  Use of AI to explain standard concepts (that might be found in an encyclopaedic reference such as Wikipedia) are not recorded here.
 
 ## 2(b). Proofs that were formalized by AI
 
@@ -356,6 +356,8 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[114]](https://www.erdosproblems.com/114) | 🟡 Tao | 13 Dec, 2025 | Gemini, AlphaEvolve | Initial numerics, code and image generation
 | [[682]](https://www.erdosproblems.com/682) | 🟢 Gafni and Tao | 8 Aug, 2025 | ChatGPT | Initial code generation
 
+**NOTE**: Use of AI to generate non-scientific images for illustrative purposes are not recorded here.
+
 ## 2(d).  AI tools used to rewrite an existing argument
 
 | Problem | AI tools used | Date | Previous argument |
@@ -364,6 +366,8 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[543]](https://www.erdosproblems.com/543) | ChatGPT 5.2 | 23 Jan, 2026 | 🟢 Tang / GPT 5.2 Pro (2026)
 | [[728]](https://www.erdosproblems.com/728) | Aristotle, ChatGPT | 5-7 Jan, 2026 | 🟢 Barreto / ChatGPT / Aristotle (2026)
 | [[783]](https://www.erdosproblems.com/783) | ChatGPT 5.2 | 24 Jan, 2026 | 🟡 Chojecki / ChatGPT 5.2 (2026)
+
+**NOTE**: Uses of AI to perform minor edits, such as spelling or grammar fixes, or to summarize an existing document, are not recorded here.
 
 ## 2(e).  AI tools used to perform numerical exploration
 
