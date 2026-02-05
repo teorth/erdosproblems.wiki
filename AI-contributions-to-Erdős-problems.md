@@ -390,7 +390,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
-| None at present
+| [[851]](https://www.erdosproblems.com/851) | GPT-5.2 Pro | Feb 5, 2026 | Full solution claimed
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
 
