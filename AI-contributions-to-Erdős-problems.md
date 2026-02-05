@@ -368,7 +368,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[728]](https://www.erdosproblems.com/728) | Aristotle, ChatGPT | 5-7 Jan, 2026 | 🟢 Barreto / ChatGPT / Aristotle (2026)
 | [[783]](https://www.erdosproblems.com/783) | ChatGPT 5.2 | 24 Jan, 2026 | 🟡 Chojecki / ChatGPT 5.2 (2026)
 
-**NOTE**: Uses of AI to perform minor edits, such as spelling or grammar fixes, or to summarize an existing document, are not recorded here.
+**NOTE**: Uses of AI to perform minor edits (such as spelling or grammar fixes), translate from one language to another, extract or reformat data, or summarize an existing document, are not recorded here.
 
 ## 2(e).  AI tools used to perform numerical exploration
 
