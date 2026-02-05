@@ -22,6 +22,7 @@ There are a number of minor uses of AI relating to an Erdős problem that will *
 
 * make minor writing improvements (such as spelling or grammar fixes). 
 * explain a relevant concept (without performing a detailed literature review, as per Section 2(a)).
+* perform language translation, text extraction, or data reformatting.
 * verify or critique the output of other AI-generated text.
 * generate a non-scientific image (without performing accurate numerics, as per Section 2(c)).
 * summarize a document or a prior discussion (without creating a broadly useful document at or close to professional writing standards, as per Section 2(d)).
