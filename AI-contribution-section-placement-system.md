@@ -20,7 +20,7 @@ As per [Disclaimer 10](https://github.com/teorth/erdosproblems/wiki/Disclaimers-
 
 There are a number of minor uses of AI relating to an Erdős problem that will *not* be recorded on these pages.  These include using AI to
 
-* make minor writing improvements (such as spelling or grammar fixes). 
+* make minor writing improvements (such as spelling or grammar fixes), which revise a document rather than completely rewrite it (as per Section 2(d)). 
 * explain a relevant concept (without performing a detailed literature review, as per Section 2(a)).
 * perform language translation, text extraction, or data reformatting.
 * verify or critique the output of other AI-generated text.
