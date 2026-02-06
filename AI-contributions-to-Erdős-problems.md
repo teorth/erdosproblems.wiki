@@ -93,6 +93,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[635]](https://www.erdosproblems.com/635) | Aristotle, ChatGPT 5.2 Pro | 30 Jan, 2026 | 🟡 Solution to one part of problem (Lean) | 🟡 Elliott (1979) [reduces one part of a problem to a much simpler one] | 30 Jan, 2026 | Yes (for a large portion of the proof)
 | [[659]](https://www.erdosproblems.com/659) | Aletheia | 2 Feb, 2026 | 🟢 Full solution | 🟡 Sheffer and Lund (2014); 🟢 Grayzel (2026) | 2 Feb, 2026; 14 Jan, 2026 | Yes
 | [[728]](https://www.erdosproblems.com/728) | Aristotle, ChatGPT 5.2 Pro | 6 Jan, 2026 | 🟢 Full solution (Lean) | 🟡 Pomerance (2014) | 5-6 Jan, 2026 | Yes
+| [[851]](https://www.erdosproblems.com/851) | GPT-5.2 Pro | Feb 5, 2026 | 🟢 Full solution (building upon 🟡 Romanoff (1934)) | Matthews (1982), 🟢 Green and Sawhney (unpublished) | 6 Feb, 2026 | Yes
 | [[897]](https://www.erdosproblems.com/897) |  Aristotle, Archivara | 26 Dec, 2025 | 🟢 Full solution (Lean) | 🟢 Wirsing (1981) | 26 Dec, 2025 | Yes
 | [[935]](https://www.erdosproblems.com/935) | Aletheia | 1 Feb, 2026 | 🟡 Solution to one part of problem | 🟡 van Doorn (2025) [solution to one part of #367] | 2 Feb, 2026 | Yes
 | [[1026]](https://www.erdosproblems.com/1026)  | Aristotle | 7 Dec, 2025  | 🟢 Full solution (Lean) | 🟢 Tidor, Wang, and Yang (2016) | 8 Dec, 2025 | Only after applying an argument from Seidenberg (1959) 
@@ -284,6 +285,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[94]](https://www.erdosproblems.com/94) |  🟢 Lefmann and Thiele (1995) | ChatGPT 5.2 Thinking, Codex; SeedProver | 15 Jan, 2026 |
 | [[105]](https://www.erdosproblems.com/105) |  🟢 Xichuan (2025) | ChatGPT Pro, Aristotle | 17 Nov, 2025 |
 | [[106]](https://www.erdosproblems.com/106) | 🟡 Baek, Koizumi, and Ueoro (2024) | Aristotle | 10 Dec, 2025 |
+| [[154]](https://www.erdosproblems.com/154) | 🟢 Lindström (1998) | ChatGPT, Aristotle | 6 Feb, 2026 |
 | [[189]](https://www.erdosproblems.com/189) |  🟢 Kovač (2023) | Gemini 3 Pro, Aristotle | 17 Dec, 2025 |
 | [[198]](https://www.erdosproblems.com/198) |  🟢 Baumgartner (1975) | ChatGPT, Aristotle | 24 Nov, 2025 |
 | [[221]](https://www.erdosproblems.com/221) |  🟢 Ruzsa (1972) + van Doorn (2025) | Aristotle | 31 Jan, 2026 |
@@ -392,7 +394,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
-| [[851]](https://www.erdosproblems.com/851) | GPT-5.2 Pro | Feb 5, 2026 | Full solution claimed
+| None currently
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
 
