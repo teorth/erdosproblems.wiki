@@ -322,6 +322,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[613]](https://www.erdosproblems.com/613) | 🟢 Pikhurko (2001) | ChatGPT Pro | 4 Nov, 2025 | 
 | [[645]](https://www.erdosproblems.com/645) | 🟢 Brown and Landman (1999) | ChatGPT, Aristotle| 23 Nov, 2025 | 
 | [[648]](https://www.erdosproblems.com/648) | 🟢 Cambie (2025) | Aristotle | 4 Feb, 2026 | 
+| [[649]](https://www.erdosproblems.com/649) | 🟢 Tong; Sampaio | ChatGPT, Aristotle | 7 Feb, 2026 | 
 | [[659]](https://www.erdosproblems.com/659) | 🟢 Grayzel, Gemini (2026) | Aristotle| 14 Jan, 2025 | 
 | [[666]](https://www.erdosproblems.com/666) | 🟢 Chung (1992), Brouwer, Dejter, and Thomassen (1993) | Aristotle | 6 Feb, 2026 | 
 | [[678]](https://www.erdosproblems.com/678) | 🟢 Cambie (2025) | Aristotle| 7 Jan, 2026 | 
