@@ -316,12 +316,14 @@ The data in this section is organized into four subsections, depending on what r
 | [[499]](https://www.erdosproblems.com/499) | 🟢 Marcus and Minc (1962) | Aristotle | 29 Nov, 2025 | 
 | [[502]](https://www.erdosproblems.com/502) | 🟢 Petrov and Pohoata (2021) | Aristotle | 2 Feb, 2026 | 🟢 Bannai, Bannai, and Stanton (1983)
 | [[505]](https://www.erdosproblems.com/505) | 🟢 Kahn and Kalai (1993) | Aristotle | 2 Feb, 2026 | 
+| [[537]](https://www.erdosproblems.com/537) | 🟢 Ruzsa | Aristotle | 6 Feb, 2026 | 
 | [[541]](https://www.erdosproblems.com/541) | 🟢 Grynkiewicz (2011) | ChatGPT, Aristotle | 30 Dec, 2025 | 🟢 Gao, Hamidoune, and Wang (2010) 
 | [[582]](https://www.erdosproblems.com/582) | 🟢 Folkman (1970) | Aristotle | 5 Feb, 2026 | 
 | [[613]](https://www.erdosproblems.com/613) | 🟢 Pikhurko (2001) | ChatGPT Pro | 4 Nov, 2025 | 
 | [[645]](https://www.erdosproblems.com/645) | 🟢 Brown and Landman (1999) | ChatGPT, Aristotle| 23 Nov, 2025 | 
 | [[648]](https://www.erdosproblems.com/648) | 🟢 Cambie (2025) | Aristotle | 4 Feb, 2026 | 
 | [[659]](https://www.erdosproblems.com/659) | 🟢 Grayzel, Gemini (2026) | Aristotle| 14 Jan, 2025 | 
+| [[666]](https://www.erdosproblems.com/666) | 🟢 Chung (1992), Brouwer, Dejter, and Thomassen (1993) | Aristotle | 6 Feb, 2026 | 
 | [[678]](https://www.erdosproblems.com/678) | 🟢 Cambie (2025) | Aristotle| 7 Jan, 2026 | 
 | [[698]](https://www.erdosproblems.com/698) | 🟢 Bergman (2011) | Aristotle| 16 Jan, 2026 | 
 | [[707]](https://www.erdosproblems.com/707) | 🟢 Hall (1947) | ChatGPT | 23 Nov, 2025 | 🟢 Alexeev and Mixon (2025)
