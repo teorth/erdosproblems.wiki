@@ -332,6 +332,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[707]](https://www.erdosproblems.com/707) | 🟢 Hall (1947) | ChatGPT | 23 Nov, 2025 | 🟢 Alexeev and Mixon (2025)
 | [[728]](https://www.erdosproblems.com/728) | 🟢 Pomerance (2026) | Aristotle | 22 Jan, 2026 |
 | [[751]](https://www.erdosproblems.com/751) | 🟢 Bondy and Vince (1998) | ChatGPT 5.2 Thinking, GPT-5.2 Codex | 27 Jan, 2026 |
+| [[762]](https://www.erdosproblems.com/762) | 🟢 Steiner (2024) | Aristotle, ChatGPT | 8 Feb, 2026 |
 | [[788]](https://www.erdosproblems.com/788) | 🟡 GPT-5.2 Pro (2026) | Aristotle | 20 Jan, 2026 |
 | [[794]](https://www.erdosproblems.com/794) | 🟢 Harris (2025) | Aristotle | 5 Feb, 2026 |
 | [[835]](https://www.erdosproblems.com/835) | 🟡 Likely folklore | AlphaProof | 26 Dec, 2025 |
