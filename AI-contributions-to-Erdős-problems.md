@@ -309,6 +309,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[429]](https://www.erdosproblems.com/429) | 🟢 Weisenberg (2024) | Aristotle | 29 Jan, 2026 | 
 | [[435]](https://www.erdosproblems.com/435) | 🟢 Cambie (2025) | Aristotle | 4 Feb, 2026 | 🟢 Hwang and Song (2024), 🟢 Peake (2025)
 | [[443]](https://www.erdosproblems.com/443) | 🟢 Hegyvári (2025) | Aristotle | 4 Feb, 2026 |
+| [[447]](https://www.erdosproblems.com/447) | 🟢 Kleitman (1971) | Aristotle | 10 Feb, 2026 |
 | [[453]](https://www.erdosproblems.com/453) | 🟢 Pomerance (1979) | Aristotle | 31 Jan, 2026 | 
 | [[480]](https://www.erdosproblems.com/480) | 🟢 Chung and Graham (1984) | Aristotle | 28 Nov, 2025 | 
 | [[481]](https://www.erdosproblems.com/481) | 🟢 Barreto (2025) | Claude, Aristotle | 1 Dec, 2025 | 🟢 Klarner (1982) 
@@ -348,6 +349,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[1007]](https://www.erdosproblems.com/1007) | 🟢 House (2013) | Aristotle | 19 Jan, 2026 | 
 | [[1008]](https://www.erdosproblems.com/1008) | 🟢 Conlon, Fox and Sudakov (2014) | Aristotle | 17 Jan, 2026 | 
 | [[1022]](https://www.erdosproblems.com/1022) | 🟢 KoishiChan (2025) | Aristotle | 22 Jan, 2026 | 
+| [[1023]](https://www.erdosproblems.com/1023) | 🟢 Kleitman (1971) | Aristotle | 10 Feb, 2026 |
 | [[1028]](https://www.erdosproblems.com/1028) | 🟢 Erdős (1963); Erdős and Spencer (1971) | Aristotle | 19 Jan, 2026 | 
 | [[1034]](https://www.erdosproblems.com/1034) | 🟢 Ma-Tang (2025) | Aristotle | 4 Dec, 2025 | 
 | [[1036]](https://www.erdosproblems.com/1036) | 🟢 Shelah (1998) | Aristotle | 20 Jan, 2026 | 
