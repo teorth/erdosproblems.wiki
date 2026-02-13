@@ -370,6 +370,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | ------- | -------- | --- | -------------- | --- |
 | [[69]](https://www.erdosproblems.com/69), [[248]](https://www.erdosproblems.com/248), [[946]](https://www.erdosproblems.com/946) | 🟢🟢🟡 Tao and Teravainen | 1 Dec, 2025 | ChatGPT | Numerics and image generation
 | [[114]](https://www.erdosproblems.com/114) | 🟡 Tao | 13 Dec, 2025 | Gemini, AlphaEvolve | Initial numerics, code and image generation
+| [[513]](https://www.erdosproblems.com/513) | 🟡 He and Tang | 12 Feb, 2026 | ChatGPT 5.2 Pro | Code generation
 | [[682]](https://www.erdosproblems.com/682) | 🟢 Gafni and Tao | 8 Aug, 2025 | ChatGPT | Initial code generation
 
 **NOTE**: Use of AI to generate non-scientific images for illustrative purposes are not recorded here.
@@ -392,6 +393,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[42]](https://www.erdosproblems.com/42) | 20 Jan, 2026 | Grok | Computational verification and exploration
 | [[43]](https://www.erdosproblems.com/43) | 20 Jan, 2026 | Grok | Computational verification and exploration
 | [[271]](https://www.erdosproblems.com/271) | 11 Jan, 2026 | Unspecified | OEIS sequence generation
+| [[513]](https://www.erdosproblems.com/513) | 12 Feb, 2026 | ChatGPT 5.2 Pro | Computational exploration
 | [[684]](https://www.erdosproblems.com/684) | 20 Jan, 2026 | ChatGPT | Computational exploration
 | [[783]](https://www.erdosproblems.com/783) | 4 Feb, 2026 | AlphaEvolve | Computational exploration
 | [[860]](https://www.erdosproblems.com/860) | 16 Jan, 2026 | Claude Opus 4.5 | OEIS sequence location
