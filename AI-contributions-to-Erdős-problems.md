@@ -358,7 +358,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[1037]](https://www.erdosproblems.com/1037) | 🟢 Cambie, Chan, and Hunter (2025) | Aristotle | 19 Jan, 2026 | 
 | [[1048]](https://www.erdosproblems.com/1048) | 🟢 Pommerenke (1961) | Aristotle | 27 Jan, 2026 | 
 | [[1067]](https://www.erdosproblems.com/1067) | 🟢 Bowler and Pitz (2024) | Aristotle, Aleph Prover | 28 Jan, 2026 | 
-| [[1071]](https://www.erdosproblems.com/1071) | 🟡 Alexeev (2026) | Aristotle, Aleph Prover, ChatGPT | 29 Jan, 2026 |
+| [[1071]](https://www.erdosproblems.com/1071) | 🟢 Danzer; Alexeev (2026) | Aristotle, Aleph Prover, ChatGPT | Feb 12, 2026; 29 Jan, 2026 |
 | [[1080]](https://www.erdosproblems.com/1080) | 🟢 De Caen and Székely (1992) | Aristotle | 28 Dec, 2025 |
 
 
