@@ -285,6 +285,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[34]](https://www.erdosproblems.com/34) | 🟢 Konieczny (2015) | Aristotle | 5 Feb, 2026 | 🟢 Hegyvári (1986)
 | [[43]](https://www.erdosproblems.com/43) | 🟡 Barreto (2025) | Claude, Aristotle | 21 Dec, 2025 | 🟢 Ahlswede and Khachatrian (1995) |
 | [[56]](https://www.erdosproblems.com/56) | 🟢 Ahlswede-Khachatrian (1995) | ChatGPT, Aristotle | 25 Nov, 2025 |
+| [[93]](https://www.erdosproblems.com/93) |  🟢 Altman (1963) | Gemini 3.0 Flash/Pro, Claude Opus 4.5/4.6, Numina Lean Agent, Aristotle | 17 Feb, 2026 |
 | [[94]](https://www.erdosproblems.com/94) |  🟢 Lefmann and Thiele (1995) | ChatGPT 5.2 Thinking, Codex; SeedProver | 15 Jan, 2026 |
 | [[105]](https://www.erdosproblems.com/105) |  🟢 Xichuan (2025) | ChatGPT Pro, Aristotle | 17 Nov, 2025 |
 | [[106]](https://www.erdosproblems.com/106) | 🟡 Baek, Koizumi, and Ueoro (2024) | Aristotle | 10 Dec, 2025 |
