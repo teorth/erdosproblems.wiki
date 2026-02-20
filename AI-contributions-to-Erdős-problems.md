@@ -182,6 +182,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[188]](https://www.erdosproblems.com/188) | GPT-5 | 13 Oct, 2025 | 🟡 Partial results found |
 | [[203]](https://www.erdosproblems.com/203) | ChatGPT DeepResearch, Gemini DeepResearch | 19 Oct, 2025 | No significant results found |
 | [[205]](https://www.erdosproblems.com/205) | ChatGPT DeepResearch | 10 Jan, 2026 | No significant results found |
+| [[214]](https://www.erdosproblems.com/214) | ChatGPT DeepResearch, Gemini DeepResearch | 20 Feb, 2026 | 🟡 Partial results found |
 | [[223]](https://www.erdosproblems.com/223) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[248]](https://www.erdosproblems.com/248) | Gemini DeepResearch | 19 Oct, 2025 | No significant results found |
 | [[281]](https://www.erdosproblems.com/281) | ChatGPT DeepResearch, Gemini DeepResearch, Claude | 17 Jan, 2026 | 🔴 Failed to find the two literature results which, when combined, solve the problem |
