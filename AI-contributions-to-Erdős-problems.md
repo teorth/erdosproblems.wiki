@@ -1,9 +1,12 @@
 This page collects the various ways in which AI tools have contributed to the understanding of Erdős problems.  Note that a single problem may appear multiple times in these lists.  For further discussion of these contributions, see [this forum](https://www.erdosproblems.com/forum/thread/AI%20Contributions).
 
-## Legend
-* 🟢 : full solution to the problem
-* 🟡 : partial solution to the problem
-* 🔴 : failure to make progress on the problem
+## Color indicators
+* 🟢 : Full solution or otherwise complete and correct work
+* 🟡 : Partial solution or work that constitutes some progress
+* 🔴 : Failure to obtain definitive progress
+
+Note that 🔴 does not necessarily mean that the work has *no* progress at all, as there could be salvageable aspects.
+Sometimes the classification is unclear and we do not provide a color indicator.
 
 ## Disclaimers
 
