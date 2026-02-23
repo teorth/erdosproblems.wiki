@@ -385,7 +385,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 **NOTE**: Use of AI to generate non-scientific images for illustrative purposes are not recorded here.
 
-## 2(d).  AI tools used to rewrite an existing argument (either directly or via a critique)
+## 2(d).  AI tools used to rewrite an existing argument, either directly or via a critique
 
 | Problem | AI tools used | Date | Previous argument |
 | ------- | ------------- | ---- | ------ |
