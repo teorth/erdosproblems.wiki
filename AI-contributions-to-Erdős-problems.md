@@ -390,10 +390,10 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | Problem | AI tools used | Date | Previous argument |
 | ------- | ------------- | ---- | ------ |
 | [[281]](https://www.erdosproblems.com/281) | Gemini 3 Pro, ChatGPT 5.2 Pro| 17 Jan, 2026 | 🟢 Somani / GPT 5.2 Pro (2026)
-| [[358]](https://www.erdosproblems.com/358) | ChatGPT 5.2 Thinking | 21 Feb, 2026 | 🟡 Tao (2026)
 | [[543]](https://www.erdosproblems.com/543) | ChatGPT 5.2 | 23 Jan, 2026 | 🟢 Tang / GPT 5.2 Pro (2026)
 | [[728]](https://www.erdosproblems.com/728) | Aristotle, ChatGPT | 5-7 Jan, 2026 | 🟢 Barreto / ChatGPT / Aristotle (2026)
 | [[783]](https://www.erdosproblems.com/783) | ChatGPT 5.2 | 24 Jan, 2026 | 🟡 Chojecki / ChatGPT 5.2 (2026)
+| [[783]](https://www.erdosproblems.com/783) | ChatGPT 5.2 Thinking | 21 Feb, 2026 | 🟡 Tao (2026)
 
 **NOTE**: Uses of AI to perform minor edits (such as spelling or grammar fixes), translate from one language to another, extract or reformat data, or summarize an existing document, are not recorded here. The standard here is that the AI-generated revision or critique made substantive mathematical contributions to the argument, for instance by identifying gaps, simplifying proofs, or strengthening the results.
 
