@@ -385,7 +385,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 **NOTE**: Use of AI to generate non-scientific images for illustrative purposes are not recorded here.
 
-## 2(d).  AI tools used to rewrite or critique an existing argument
+## 2(d).  AI tools used to rewrite an existing argument (either directly or via a critique)
 
 | Problem | AI tools used | Date | Previous argument |
 | ------- | ------------- | ---- | ------ |
@@ -395,7 +395,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[783]](https://www.erdosproblems.com/783) | ChatGPT 5.2 | 24 Jan, 2026 | 🟡 Chojecki / ChatGPT 5.2 (2026)
 | [[783]](https://www.erdosproblems.com/783) | ChatGPT 5.2 Thinking | 21 Feb, 2026 | 🟡 Tao (2026)
 
-**NOTE**: Uses of AI to perform minor edits (such as spelling or grammar fixes), translate from one language to another, extract or reformat data, or summarize an existing document, are not recorded here. The standard here is that the AI-generated revision or critique made substantive mathematical contributions to the argument, for instance by identifying gaps, simplifying proofs, or strengthening the results.
+**NOTE**: Uses of AI to perform minor edits (such as spelling or grammar fixes), translate from one language to another, extract or reformat data, or summarize an existing document, are not recorded here. The standard here is that the AI-generated revision or critique generated substantive mathematical contributions to the argument, for instance by identifying gaps, simplifying proofs, or strengthening the results.
 
 ## 2(e).  AI tools used to perform numerical exploration
 
