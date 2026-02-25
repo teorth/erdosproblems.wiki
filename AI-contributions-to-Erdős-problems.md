@@ -421,7 +421,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
-| None currently
+| [[846]](https://www.erdosproblems.com/846) | DeepMind prover agent | 21 Feb, 2026 | 🟢 Full solution (Lean), literature unknown
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
 
