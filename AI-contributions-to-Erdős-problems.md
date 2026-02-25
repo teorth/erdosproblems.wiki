@@ -417,12 +417,11 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[1044]](https://www.erdosproblems.com/1044) | 5 Jan, 2026 | ChatGPT 5.2 Pro | Computational exploration
 
 
-
 # 3. Pending assessment
 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
-| None currently
+| [[125]](https://www.erdosproblems.com/125) | DeepMind prover agent | 21 Feb, 2026 | 🟡 Proof of variant problem (Lean) or 🟢 Full solution (Lean)
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
 
