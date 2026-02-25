@@ -288,6 +288,7 @@ The data in this section is organized into four subsections, depending on what r
 
 | Problem | Proof to be formalized by | AI tools used to formalize | Formalized on | Other known proofs |
 | ------- | -------------- | ------- | -----------| -------- |
+| [[16]](https://www.erdosproblems.com/16) | 🟢 Chen (2023) | Gemini 3.1 Pro, Antigravity | 25 Feb, 2026 |
 | [[26]](https://www.erdosproblems.com/26) | 🟢 Ruzsa | Aristotle | 28 Dec, 2025 |
 | [[31]](https://www.erdosproblems.com/31) | 🟢 Lorentz (1954), Wouter van Doorn (2025) | ChatGPT, Aristotle | 24 Nov, 2025 |
 | [[34]](https://www.erdosproblems.com/34) | 🟢 Konieczny (2015) | Aristotle | 5 Feb, 2026 | 🟢 Hegyvári (1986)
