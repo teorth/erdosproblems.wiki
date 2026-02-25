@@ -104,6 +104,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[935]](https://www.erdosproblems.com/935) | Aletheia | 1 Feb, 2026 | 🟡 Solution to one part of problem | 🟡 van Doorn (2025) [solution to one part of #367] | 2 Feb, 2026 | Yes
 | [[1026]](https://www.erdosproblems.com/1026)  | Aristotle | 7 Dec, 2025  | 🟢 Full solution (Lean) | 🟢 Tidor, Wang, and Yang (2016) | 8 Dec, 2025 | Only after applying an argument from Seidenberg (1959) 
 | [[1077]](https://www.erdosproblems.com/1077) | Aristotle | 24 Dec, 2025 | 🟡 Trivial counterexample to previous formulation of problem (Lean) | 🟢 Jiang and Longbrake (2025) | 28 Dec, 2025 | No
+| [[1082]](https://www.erdosproblems.com/1082) | DeepMind prover agent | 14 Feb, 2026 | 🟡 New proof found (Lean) | 🟡 Fishburn (2002) | Yes 
 | [[1089]](https://www.erdosproblems.com/1089) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found | 🟢 Bannai and Bannai (1981) | 1 Feb, 2026 | Yes
 
 
@@ -142,7 +143,6 @@ The data in this section is organized into four subsections, depending on what r
 | [[1043]](https://www.erdosproblems.com/1043) | ChatGPT | 30 Dec, 2025 |  🟢 Pommerenke (1961), Aristotle | 🟢 New proof found
 | [[1047]](https://www.erdosproblems.com/1047) | Aristotle | 21 Jan, 2026 |  🟢 Goodman (1966) | 🟢 New proof found (Lean)
 | [[1048]](https://www.erdosproblems.com/1048) | Aristotle | 28 Jan, 2026 |  🟢 Pommerenke (1961) | 🟢 Proof found (Lean), which is a specific case of Pommerenke
-| [[1082]](https://www.erdosproblems.com/1082) | DeepMind prover agent | 14 Feb, 2026 | 🟡 Xichuan (2025) | 🟡 New proof found (Lean)
 | [[1095]](https://www.erdosproblems.com/1095) | Aristotle | 30 Dec, 2025 |  🟡 Ecklund, Erdős, and Selfridge (1975) | 🟡 New proof of (slightly weaker) partial result found (Lean); 🔴 no progress on remaining open problems
 | [[1097]](https://www.erdosproblems.com/1097) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 |🟡 Lemm (2015) | 🟡 Slight improvement to past construction |
 
