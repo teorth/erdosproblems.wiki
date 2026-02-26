@@ -57,6 +57,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[64]](https://www.erdosproblems.com/64) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
 | [[75]](https://www.erdosproblems.com/75) | Aletheia | 1 Feb, 2026 | 🟡 Solution (using prior literature) to previous formulation of the problem |
 | [[124]](https://www.erdosproblems.com/124) | Aristotle | 29 Nov, 2025 | 🟡 Partial result (Lean) |
+| [[125]](https://www.erdosproblems.com/125) | DeepMind prover agent | 21 Feb, 2026 | 🟡 Proof of variant problem (Lean) |
 | [[205]](https://www.erdosproblems.com/205) | Aristotle, ChatGPT 5.2 Thinking | 10 Jan, 2026 | 🟢 Full solution (Lean) |
 | [[233]](https://www.erdosproblems.com/233) | ChatGPT 5.2 Pro | 18 Jan, 2026 | 🔴 Incorrect (conditional) proof found  |
 | [[358]](https://www.erdosproblems.com/358) | ChatGPT 5.2 Pro | 11 Feb, 2026 | 🔴 Argument with major gaps made |
@@ -138,7 +139,8 @@ The data in this section is organized into four subsections, depending on what r
 | [[942]](https://www.erdosproblems.com/942) | Gemini | 23 Nov, 2025 | 🟡 Erdős (unpublished, 1976) | 🟡 New proof found
 | [[951]](https://www.erdosproblems.com/951) | AlphaEvolve | 28 Jan, 2026 | 🟡 Barreto, GPT-5.2 Pro, Leeham (2026) + GPT-5.2 Thinking, Sothanaphan (2026) [solution to one formulation of problem] | 🟡 New solution to one formulation of problem
 | [[958]](https://www.erdosproblems.com/958) | Aristotle | 27 Dec, 2025 |  🟢 Clemen, Dumitrescu, and Liu (2025) | 🟢 New proof found (Lean)
-| [[1007]](https://www.erdosproblems.com/1007) | Aristotle | Jan 19, 2026 |  🟢 House (2013), 🟢 Chaffee and Noble (2016) | 🟢 New proof found (Lean)
+| [[966]](https://www.erdosproblems.com/966) | Aristotle | 25 Feb, 2026 | 🟢 Spencer (unpublished) | 🟢 Full solution (Lean)
+| [[1007]](https://www.erdosproblems.com/1007) | Aristotle | 19 Jan, 2026 |  🟢 House (2013), 🟢 Chaffee and Noble (2016) | 🟢 New proof found (Lean)
 | [[1043]](https://www.erdosproblems.com/1043) | Aristotle | 28 Dec, 2025 |  🟢 Pommerenke (1961) | 🟢 New proof found (Lean)
 | [[1043]](https://www.erdosproblems.com/1043) | ChatGPT | 30 Dec, 2025 |  🟢 Pommerenke (1961), Aristotle | 🟢 New proof found
 | [[1047]](https://www.erdosproblems.com/1047) | Aristotle | 21 Jan, 2026 |  🟢 Goodman (1966) | 🟢 New proof found (Lean)
@@ -424,9 +426,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
-| [[125]](https://www.erdosproblems.com/125) | DeepMind prover agent | 21 Feb, 2026 | 🟡 Proof of variant problem (Lean) or 🟢 Full solution (Lean)
-| [[966]](https://www.erdosproblems.com/966) | Aristotle | 25 Feb, 2026 | 🟢 Full solution (Lean), literature unknown
-
+| None currently
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
 
