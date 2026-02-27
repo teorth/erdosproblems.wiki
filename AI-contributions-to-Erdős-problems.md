@@ -417,11 +417,13 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[271]](https://www.erdosproblems.com/271) | 11 Jan, 2026 | Unspecified | OEIS sequence generation
 | [[513]](https://www.erdosproblems.com/513) | 12 Feb, 2026 | ChatGPT 5.2 Pro | Computational exploration
 | [[684]](https://www.erdosproblems.com/684) | 20 Jan, 2026 | ChatGPT | Computational exploration
+| [[757]](https://www.erdosproblems.com/757) | 26 Feb, 2026 | ChatGPT 5.2 Pro | Computational exploration
 | [[783]](https://www.erdosproblems.com/783) | 4 Feb, 2026 | AlphaEvolve | Computational exploration
 | [[860]](https://www.erdosproblems.com/860) | 16 Jan, 2026 | Claude Opus 4.5 | OEIS sequence location
 | [[872]](https://www.erdosproblems.com/872) | 11 Jan, 2026 | ChatGPT | OEIS sequence generation
 | [[1044]](https://www.erdosproblems.com/1044) | 5 Jan, 2026 | ChatGPT 5.2 Pro | Computational exploration
 
+**NOTE**: Only explorations which materially helped a research project on the problem in question are recorded in this table.
 
 # 3. Pending assessment
 
