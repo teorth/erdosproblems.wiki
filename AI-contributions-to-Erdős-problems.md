@@ -392,6 +392,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[114]](https://www.erdosproblems.com/114) | 🟡 Tao | 13 Dec, 2025 | Gemini, AlphaEvolve | Initial numerics, code and image generation
 | [[513]](https://www.erdosproblems.com/513) | 🟡 He and Tang | 12 Feb, 2026 | ChatGPT 5.2 Pro | Code generation
 | [[682]](https://www.erdosproblems.com/682) | 🟢 Gafni and Tao | 8 Aug, 2025 | ChatGPT | Initial code generation
+| [[1153]](https://www.erdosproblems.com/1153) | 🟢 Tao | 27 Feb, 2025 | Gemini | Initial code generation
 
 **NOTE**: Use of AI to generate non-scientific images for illustrative purposes are not recorded here.
 
