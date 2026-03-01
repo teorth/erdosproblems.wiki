@@ -130,6 +130,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[488]](https://www.erdosproblems.com/488) | Aristotle | 27 Nov, 2025 | 🟡 Cambie (2025) | 🟡 New disproof of alternate version (Lean)
 | [[493]](https://www.erdosproblems.com/493) | SeedProver, Aristotle, ChatGPT | 2025 | 🟢 Seamans (2025) | 🟢 New or existing proof found (Lean)
 | [[507]](https://www.erdosproblems.com/507) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Friedman (2015) | 🟡 Surpassed some past constructions |
+| [[513]](https://www.erdosproblems.com/513) | GPT-5.2 Thinking | 1 Mar, 2026 | 🟡 He and Tang (2026) | 🟡 Slight improvement to past construction |
 | [[524]](https://www.erdosproblems.com/524) | GPT 5.2, Gemini, Grok | 30 Jan, 2026 | 🟡 Sawhney (2025) | 🟡 Improved bound towards original problem (simultaneous with independent work)
 | [[679]](https://www.erdosproblems.com/679) | Aristotle| 12 Jan, 2026 | 🟡 DottedCalculator (2025) | 🟡 Improved proof by reducing dependence on prime number theorem
 | [[729]](https://www.erdosproblems.com/729) | Aristotle, ChatGPT 5.2 Pro | 8-10 Jan, 2026 | 🟡 Barreto, GPT 5.2-Pro, Aristotle (2026) [full solution to #728]| 🟢 Full solution (Lean)
