@@ -111,7 +111,7 @@ The data in this section is organized into four subsections, depending on what r
 
 **NOTE**: The process by which an AI arrives at an output text is a convoluted and opaque one.  In the situations listed in the above table, the prior literature on the problem was likely used as a (tiny) portion of the data set used to train the AI tool.  However, it is difficult to say with any degree of certainty whether the solution produced by the AI was genuinely influenced, either directly or indirectly, by this prior literature; in some cases the AI tool may well have independently arrived at a comparable (or superior) solution to that in the literature, despite the presence of that literature in the AI's training data.  Readers are invited to compare the AI-generated solution with the prior literature and draw their own tentative conclusions. 
 
-## 1(c). AI-generated tools applied to problems with previously known full or partial solutions
+## 1(c). AI tools applied to problems with previously known full or partial solutions
 
 | Problem | AI tools used | Date | Literature result | Outcome |  
 | ------- | -------- | -------------- | ----------------- | ---- |
