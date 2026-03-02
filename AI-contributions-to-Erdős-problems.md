@@ -435,7 +435,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | AI tools used | Date | Status |
 | ------- | ------------- | ---- | ------ |
-| None currently
+| [[457]](https://www.erdosproblems.com/457) | GPT-5.2 Pro | 2 Mar, 2026 | 🟢 Full solution or 🟡 Partial result, wait for literature
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
 
