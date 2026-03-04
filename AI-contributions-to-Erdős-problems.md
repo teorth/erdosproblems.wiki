@@ -183,107 +183,107 @@ The data in this section is organized into four subsections, depending on what r
 | [[35]](https://www.erdosproblems.com/35) | GPT-5 | 13 Oct, 2025 | 🟡 Partial results found |
 | [[66]](https://www.erdosproblems.com/66) | GPT-5 | 13 Oct, 2025 | 🟡 Partial results found |
 | [[94]](https://www.erdosproblems.com/94) | GPT-5 | 2 Nov, 2025 | 🟢 Full solution found |
-| [[96]](https://www.erdosproblems.com/96) | GPT DeepResearch | 12 Jan, 2026 | No new results found |
-| [[124]](https://www.erdosproblems.com/124) | GPT DeepResearch, Gemini DeepResearch | 30 Nov, 2025 | No significant results found |
+| [[96]](https://www.erdosproblems.com/96) | ChatGPT Deep research | 12 Jan, 2026 | No new results found |
+| [[124]](https://www.erdosproblems.com/124) | ChatGPT Deep research, Gemini DeepResearch | 30 Nov, 2025 | No significant results found |
 | [[167]](https://www.erdosproblems.com/167) | GPT-5 | 12 Oct, 2025 | 🟡 Partial results found |
 | [[188]](https://www.erdosproblems.com/188) | GPT-5 | 13 Oct, 2025 | 🟡 Partial results found |
-| [[203]](https://www.erdosproblems.com/203) | GPT DeepResearch, Gemini DeepResearch | 19 Oct, 2025 | No significant results found |
-| [[205]](https://www.erdosproblems.com/205) | GPT DeepResearch | 10 Jan, 2026 | No significant results found |
-| [[214]](https://www.erdosproblems.com/214) | GPT DeepResearch, Gemini DeepResearch | 20 Feb, 2026 | 🟡 Partial results found |
+| [[203]](https://www.erdosproblems.com/203) | ChatGPT Deep research, Gemini DeepResearch | 19 Oct, 2025 | No significant results found |
+| [[205]](https://www.erdosproblems.com/205) | ChatGPT Deep research | 10 Jan, 2026 | No significant results found |
+| [[214]](https://www.erdosproblems.com/214) | ChatGPT Deep research, Gemini DeepResearch | 20 Feb, 2026 | 🟡 Partial results found |
 | [[223]](https://www.erdosproblems.com/223) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[248]](https://www.erdosproblems.com/248) | Gemini DeepResearch | 19 Oct, 2025 | No significant results found |
-| [[281]](https://www.erdosproblems.com/281) | GPT DeepResearch, Gemini DeepResearch, Claude | 17 Jan, 2026 | 🔴 Failed to find the two literature results which, when combined, solve the problem |
+| [[281]](https://www.erdosproblems.com/281) | ChatGPT Deep research, Gemini DeepResearch, Claude | 17 Jan, 2026 | 🔴 Failed to find the two literature results which, when combined, solve the problem |
 | [[288]](https://www.erdosproblems.com/288) | Claude | 2 Feb, 2026 | No significant results found |
 | [[306]](https://www.erdosproblems.com/306) | GPT-5.2 Thinking | 25 Feb, 2026 | 🟡 Partial results found |
-| [[330]](https://www.erdosproblems.com/330) | GPT DeepResearch, Gemini DeepResearch, Claude | 19 Dec, 2025 | 🔴 Partial results found (with inaccuracies); did not find literature proof |
+| [[330]](https://www.erdosproblems.com/330) | ChatGPT Deep research, Gemini DeepResearch, Claude | 19 Dec, 2025 | 🔴 Partial results found (with inaccuracies); did not find literature proof |
 | [[333]](https://www.erdosproblems.com/333) | GPT-5.2 Pro | 25 Dec, 2025 | 🔴 Incorrect proof claimed; did not find literature proof |
 | [[333]](https://www.erdosproblems.com/333) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found
 | [[334]](https://www.erdosproblems.com/334) | Gemini DeepResearch | 19 Nov, 2025 | No significant results found |
 | [[339]](https://www.erdosproblems.com/339) | GPT-5 | 11 Oct, 2025 | 🟢 Full solution found |
-| [[347]](https://www.erdosproblems.com/347) | GPT DeepResearch | 25 Oct, 2025 | 🟡 Partial results found |
-| [[354]](https://www.erdosproblems.com/354) | GPT DeepResearch | 19 Oct, 2025 | 🟡 Partial results found |
-| [[367]](https://www.erdosproblems.com/367) | GPT DeepResearch, Gemini DeepResearch | 22 Nov, 2025 | 🔴 No significant results found; did not find Erdős problems community proof |
+| [[347]](https://www.erdosproblems.com/347) | ChatGPT Deep research | 25 Oct, 2025 | 🟡 Partial results found |
+| [[354]](https://www.erdosproblems.com/354) | ChatGPT Deep research | 19 Oct, 2025 | 🟡 Partial results found |
+| [[367]](https://www.erdosproblems.com/367) | ChatGPT Deep research, Gemini DeepResearch | 22 Nov, 2025 | 🔴 No significant results found; did not find Erdős problems community proof |
 | [[370]](https://www.erdosproblems.com/370) | GPT DeepReseach, Gemini, Gemini DeepResearch | 17 Oct, 2025 | 🟡 Problem found to be misstated; solutions to variants found |
-| [[387]](https://www.erdosproblems.com/387) | GPT DeepResearch | 1 Nov, 2025 | 🟡 Partial results found |
-| [[397]](https://www.erdosproblems.com/397) | GPT DeepResearch | 10 Jan, 2026 | 🟢 Full solution found  |
+| [[387]](https://www.erdosproblems.com/387) | ChatGPT Deep research | 1 Nov, 2025 | 🟡 Partial results found |
+| [[397]](https://www.erdosproblems.com/397) | ChatGPT Deep research | 10 Jan, 2026 | 🟢 Full solution found  |
 | [[401]](https://www.erdosproblems.com/401) | Claude | Jan 10, 2026 | No significant results found |
-| [[421]](https://www.erdosproblems.com/421) | GPT DeepResearch, Gemini DeepResearch | 18 Oct, 2025 | No significant results found |
+| [[421]](https://www.erdosproblems.com/421) | ChatGPT Deep research, Gemini DeepResearch | 18 Oct, 2025 | No significant results found |
 | [[434]](https://www.erdosproblems.com/434) | GPT-5 | 29 Oct, 2025 | 🔴 Literature proof not found |
-| [[481]](https://www.erdosproblems.com/481) | GPT DeepResearch, Gemini DeepResearch | 1 Dec, 2025 | 🟡 Unwittingly reproduced existing proof |
+| [[481]](https://www.erdosproblems.com/481) | ChatGPT Deep research, Gemini DeepResearch | 1 Dec, 2025 | 🟡 Unwittingly reproduced existing proof |
 | [[481]](https://www.erdosproblems.com/481) | GPT | 3 Dec, 2025 | 🟢 Full solution found |
 | [[494]](https://www.erdosproblems.com/494) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[515]](https://www.erdosproblems.com/515) | GPT-5 | 15 Oct, 2025 | 🟢 Full solution found |
-| [[516]](https://www.erdosproblems.com/516) | GPT DeepResearch, Claude, Gemini DeepResearch | 28 Dec, 2025 | 🟢 Problem found to be misstated; full solution to actual problem found  |
-| [[519]](https://www.erdosproblems.com/519) | GPT DeepResearch | 31 Jan, 2026 | No significant results found |
+| [[516]](https://www.erdosproblems.com/516) | ChatGPT Deep research, Claude, Gemini DeepResearch | 28 Dec, 2025 | 🟢 Problem found to be misstated; full solution to actual problem found  |
+| [[519]](https://www.erdosproblems.com/519) | ChatGPT Deep research | 31 Jan, 2026 | No significant results found |
 | [[524]](https://www.erdosproblems.com/524) | GPT-5.2 Pro | 27 Dec, 2025 | 🟡 Partial results found  |
 | [[533]](https://www.erdosproblems.com/533) | GPT | 26 Jan, 2026 | 🟢 Full solution found |
-| [[543]](https://www.erdosproblems.com/543) | GPT DeepResearch, Gemini DeepResearch, Claude | 21 Jan, 2026 | No significant results found
-| [[559]](https://www.erdosproblems.com/559) | GPT DeepResearch, Gemini DeepResearch | 26 Oct, 2025 | 🟡 Partial results found |
+| [[543]](https://www.erdosproblems.com/543) | ChatGPT Deep research, Gemini DeepResearch, Claude | 21 Jan, 2026 | No significant results found
+| [[559]](https://www.erdosproblems.com/559) | ChatGPT Deep research, Gemini DeepResearch | 26 Oct, 2025 | 🟡 Partial results found |
 | [[575]](https://www.erdosproblems.com/575) | GPT | 14 Jan, 2026 | 🟡 Paper identifying a misstatement to the problem found |
-| [[591]](https://www.erdosproblems.com/591) | GPT DeepResearch | 17 Jan, 2026 | 🟢 Full solution found |
+| [[591]](https://www.erdosproblems.com/591) | ChatGPT Deep research | 17 Jan, 2026 | 🟢 Full solution found |
 | [[591]](https://www.erdosproblems.com/591) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found
 | [[621]](https://www.erdosproblems.com/621) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[645]](https://www.erdosproblems.com/645) | GPT-5 | 20 Oct, 2025 | 🟢 Full solution found |
 | [[652]](https://www.erdosproblems.com/652) | GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Full solution by applying literature results |
-| [[652]](https://www.erdosproblems.com/652) | GPT DeepResearch | 17 Jan, 2026 | 🔴 Failed to find the literature result that essentially solves the problem |
+| [[652]](https://www.erdosproblems.com/652) | ChatGPT Deep research | 17 Jan, 2026 | 🔴 Failed to find the literature result that essentially solves the problem |
 | [[652]](https://www.erdosproblems.com/652) | Aletheia | 2 Feb, 2026 | 🟢 Full solution by applying literature results |
 | [[659]](https://www.erdosproblems.com/659) | Gemini DeepResearch | 13 Jan, 2026 | 🟡 Partial solution (upgradeable to full solution) found |
 | [[686]](https://www.erdosproblems.com/686) | GPT, Gemini DeepThink, Gemini DeepResearch | 18 Oct, 2025 | No significant results found  |
-| [[689]](https://www.erdosproblems.com/689) | GPT DeepResearch, Gemini DeepResearch | 29 Oct, 2025 | No significant results found |
+| [[689]](https://www.erdosproblems.com/689) | ChatGPT Deep research, Gemini DeepResearch | 29 Oct, 2025 | No significant results found |
 | [[672]](https://www.erdosproblems.com/672) | GPT | 7 Jan, 2025 | 🟡 Partial results found |
-| [[700]](https://www.erdosproblems.com/700) | GPT DeepResearch | 17 Dec, 2025 | No significant results found |
+| [[700]](https://www.erdosproblems.com/700) | ChatGPT Deep research | 17 Dec, 2025 | No significant results found |
 | [[705]](https://www.erdosproblems.com/705) | GPT | 26 Jan, 2026 | 🟢 Full solution found  |
 | [[705]](https://www.erdosproblems.com/705) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found
 | [[707]](https://www.erdosproblems.com/707) | GPT | 22 Oct, 2025 | 🔴 Literature proof not found |
-| [[728]](https://www.erdosproblems.com/728) | GPT DeepResearch | 15 Dec, 2025 | No significant results found |
-| [[729]](https://www.erdosproblems.com/729) | GPT DeepResearch | Jan 10, 2026 | 🟡 Related results found |
+| [[728]](https://www.erdosproblems.com/728) | ChatGPT Deep research | 15 Dec, 2025 | No significant results found |
+| [[729]](https://www.erdosproblems.com/729) | ChatGPT Deep research | Jan 10, 2026 | 🟡 Related results found |
 | [[737]](https://www.erdosproblems.com/737) | GPT-5 | 30 Sep, 2025 | 🟢 Full solution found |
 | [[750]](https://www.erdosproblems.com/750) | GPT-5 | 13 Oct, 2025 | 🟡 Partial results found |
-| [[786]](https://www.erdosproblems.com/786) | GPT DeepResearch, Gemini DeepResearch | 18 Oct, 2025 | No significant results found |
+| [[786]](https://www.erdosproblems.com/786) | ChatGPT Deep research, Gemini DeepResearch | 18 Oct, 2025 | No significant results found |
 | [[788]](https://www.erdosproblems.com/788) | GPT-5 | 14 Oct, 2025 | 🟡 Partial results found |
-| [[793]](https://www.erdosproblems.com/793) | GPT DeepResearch | 30 Nov, 2025 | 🟡 Partial results found |
+| [[793]](https://www.erdosproblems.com/793) | ChatGPT Deep research | 30 Nov, 2025 | 🟡 Partial results found |
 | [[811]](https://www.erdosproblems.com/811) | GPT-5 | 13 Oct, 2025 | 🟡 Partial results found |
 | [[822]](https://www.erdosproblems.com/822) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[827]](https://www.erdosproblems.com/827) | GPT-5 | 14 Oct, 2025 | 🟡 Partial results found |
 | [[829]](https://www.erdosproblems.com/829) | GPT-5 | 13 Oct, 2025 | 🟡 Partial results found |
 | [[847]](https://www.erdosproblems.com/847) | GPT-5.2 Pro | 19 Jan, 2026 | 🟢 Full solution found |
-| [[851]](https://www.erdosproblems.com/851) | GPT DeepResearch, Claude, Gemini DeepResearch | 5 Feb, 2026 | 🔴🔴 Confused with another problem; 🟡 Partial results found |
-| [[871]](https://www.erdosproblems.com/871) | GPT DeepResearch | 6 Dec, 2025 | 🟡 Partial results found |
+| [[851]](https://www.erdosproblems.com/851) | ChatGPT Deep research, Claude, Gemini DeepResearch | 5 Feb, 2026 | 🔴🔴 Confused with another problem; 🟡 Partial results found |
+| [[871]](https://www.erdosproblems.com/871) | ChatGPT Deep research | 6 Dec, 2025 | 🟡 Partial results found |
 | [[903]](https://www.erdosproblems.com/903) | GPT-5 | 14 Oct, 2025 | 🟢 Full solution found |
 | [[906]](https://www.erdosproblems.com/906) | GPT DeepReseach, Gemini DeepResearch | 17 Oct, 2025 | No significant results found |
-| [[915]](https://www.erdosproblems.com/915) | GPT DeepResearch | 26 Oct, 2025 | 🟡 Partial results found |
-| [[940]](https://www.erdosproblems.com/940) | GPT DeepResearch | 24 Oct, 2025 | No significant results found |
-| [[942]](https://www.erdosproblems.com/942) | GPT DeepResearch | 23 Nov, 2025 | 🟡 Partial results found |
+| [[915]](https://www.erdosproblems.com/915) | ChatGPT Deep research | 26 Oct, 2025 | 🟡 Partial results found |
+| [[940]](https://www.erdosproblems.com/940) | ChatGPT Deep research | 24 Oct, 2025 | No significant results found |
+| [[942]](https://www.erdosproblems.com/942) | ChatGPT Deep research | 23 Nov, 2025 | 🟡 Partial results found |
 | [[965]](https://www.erdosproblems.com/965) | GPT | 2 Jan, 2026 | 🟢 Full solution found |
 | [[967]](https://www.erdosproblems.com/967) | GPT-5 | 29 Oct, 2025 | No significant results found |
 | [[971]](https://www.erdosproblems.com/971) | Claude | 31 Jan, 2026 | 🟡 Partial results found |
-| [[990]](https://www.erdosproblems.com/990) | GPT DeepResearch, Gemini DeepResearch | 20 Oct, 2025 | 🟡 Partial results found |
+| [[990]](https://www.erdosproblems.com/990) | ChatGPT Deep research, Gemini DeepResearch | 20 Oct, 2025 | 🟡 Partial results found |
 | [[992]](https://www.erdosproblems.com/992) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found |
-| [[1002]](https://www.erdosproblems.com/1002) | GPT DeepResearch, Gemini DeepResearch | 3 Nov, 2025 | No significant results found |
+| [[1002]](https://www.erdosproblems.com/1002) | ChatGPT Deep research, Gemini DeepResearch | 3 Nov, 2025 | No significant results found |
 | [[1008]](https://www.erdosproblems.com/1008) | GPT-5 | 29 Sep, 2025 | 🟢 Full solution found |
 | [[1011]](https://www.erdosproblems.com/1011) | GPT-5 | 13 Oct, 2025 | 🟡 Partial results found |
-| [[1016]](https://www.erdosproblems.com/1016) | GPT DeepResearch, Gemini DeepResearch | 18 Oct, 2025 | 🟡 Partial results found |
-| [[1019]](https://www.erdosproblems.com/1019) | GPT DeepResearch, Gemini DeepResearch | 18 Oct, 2025 | 🟡 Solution claim found, but precise citation not found |
+| [[1016]](https://www.erdosproblems.com/1016) | ChatGPT Deep research, Gemini DeepResearch | 18 Oct, 2025 | 🟡 Partial results found |
+| [[1019]](https://www.erdosproblems.com/1019) | ChatGPT Deep research, Gemini DeepResearch | 18 Oct, 2025 | 🟡 Solution claim found, but precise citation not found |
 | [[1021]](https://www.erdosproblems.com/1021) | GPT | 21 Jan, 2026 | 🟢 Full solution (which was previously noted) found |
-| [[1022]](https://www.erdosproblems.com/1028) | GPT DeepResearch, Gemini DeepResearch | 4 Dec, 2025 | No significant results found |
+| [[1022]](https://www.erdosproblems.com/1028) | ChatGPT Deep research, Gemini DeepResearch | 4 Dec, 2025 | No significant results found |
 | [[1038]](https://www.erdosproblems.com/1038) | Gemini DeepResearch | 16 Nov, 2025 | No significant results found |
 | [[1041]](https://www.erdosproblems.com/1041) | GPT-5 | 16 Nov, 2025 | No significant results found |
 | [[1043]](https://www.erdosproblems.com/1043) | GPT-5 | 12 Oct, 2025 | 🟢 Full solution found |
-| [[1044]](https://www.erdosproblems.com/1044) | GPT DeepResearch | 14 Jan, 2026 | No new significant results found |
+| [[1044]](https://www.erdosproblems.com/1044) | ChatGPT Deep research | 14 Jan, 2026 | No new significant results found |
 | [[1079]](https://www.erdosproblems.com/1079) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[1084]](https://www.erdosproblems.com/1084) | GPT | 21 Jan, 2026 | 🟡 Partial results found |
-| [[1099]](https://www.erdosproblems.com/1099) | GPT DeepResearch, Gemini, Gemini DeepResearch | 19 Oct, 2025 | 🟢 Full solution found |
-| [[1105]](https://www.erdosproblems.com/1105) | GPT DeepResearch | 19 Jan, 2026 | 🟡 Partial results found |
+| [[1099]](https://www.erdosproblems.com/1099) | ChatGPT Deep research, Gemini, Gemini DeepResearch | 19 Oct, 2025 | 🟢 Full solution found |
+| [[1105]](https://www.erdosproblems.com/1105) | ChatGPT Deep research | 19 Jan, 2026 | 🟡 Partial results found |
 | [[1105]](https://www.erdosproblems.com/1105) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found; 🔴 Gave some wrong references |
 | [[1123]](https://www.erdosproblems.com/1123) | Gemini Deep Research | 31 Jan, 2026 | 🟢 Full solution found |
 | [[1124]](https://www.erdosproblems.com/1124) | GPT | 31 Dec, 2025 | 🟢 Full solution to proposed variant found |
 | [[1129]](https://www.erdosproblems.com/1129) | GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Full solution found |
 | [[1130]](https://www.erdosproblems.com/1130) | GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Full solution found |
-| [[1139]](https://www.erdosproblems.com/1139) | GPT DeepResearch | 24 Jan, 2026 | No significant results found |
+| [[1139]](https://www.erdosproblems.com/1139) | ChatGPT Deep research | 24 Jan, 2026 | No significant results found |
 | [[1147]](https://www.erdosproblems.com/1147) | GPT-5.2 Thinking | 26 Jan, 2026 | 🟢 Full solution found |
-| [[1148]](https://www.erdosproblems.com/1148) | GPT DeepResearch | 24 Jan, 2026 | No significant results found |
+| [[1148]](https://www.erdosproblems.com/1148) | ChatGPT Deep research | 24 Jan, 2026 | No significant results found |
 | [[1150]](https://www.erdosproblems.com/1150) | Gemini DeepResearch | 4 Feb, 2026 | Claimed solution found |
-| [[1153]](https://www.erdosproblems.com/1153) | GPT DeepResearch | 1 Feb, 2026 | No new significant results found |
+| [[1153]](https://www.erdosproblems.com/1153) | ChatGPT Deep research | 1 Feb, 2026 | No new significant results found |
 | [[1154]](https://www.erdosproblems.com/1154) | GPT-5.2 Thinking | 24 Jan, 2026 | 🟡 Partial results found |
 | [[1161]](https://www.erdosproblems.com/1161) | GPT-5.2 Thinking | 24 Jan, 2026 | 🟢 Full solution found |
 
