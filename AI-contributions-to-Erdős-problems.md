@@ -53,7 +53,7 @@ The data in this section is organized into four subsections, depending on what r
 | ------- | -------- | -------------- | ----| 
 | [[11]](https://www.erdosproblems.com/11) | GPT, Aristotle | 24 Jan, 2026 | 🔴 Incorrect claim made
 | [[42]](https://www.erdosproblems.com/42) | GPT-5.2, GPT-5.2 Pro, Codex | 19 Jan, 2026 | 🟡 Partial result (Lean)
-| [[51]](https://www.erdosproblems.com/51) | GPT (free version) | 11 Jan, 2026 | 🔴 Incorrect proof found |
+| [[51]](https://www.erdosproblems.com/51) | ChatGPT free version | 11 Jan, 2026 | 🔴 Incorrect proof found |
 | [[64]](https://www.erdosproblems.com/64) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
 | [[75]](https://www.erdosproblems.com/75) | Aletheia | 1 Feb, 2026 | 🟡 Solution (using prior literature) to previous formulation of the problem |
 | [[124]](https://www.erdosproblems.com/124) | Aristotle | 29 Nov, 2025 | 🟡 Partial result (Lean) |
@@ -61,21 +61,21 @@ The data in this section is organized into four subsections, depending on what r
 | [[205]](https://www.erdosproblems.com/205) | Aristotle, GPT-5.2 Thinking | 10 Jan, 2026 | 🟢 Full solution (Lean) |
 | [[233]](https://www.erdosproblems.com/233) | GPT-5.2 Pro | 18 Jan, 2026 | 🔴 Incorrect (conditional) proof found  |
 | [[358]](https://www.erdosproblems.com/358) | GPT-5.2 Pro | 11 Feb, 2026 | 🔴 Argument with major gaps made |
-| [[460]](https://www.erdosproblems.com/460) | GPT-5.2 Extended Thinking | 14 Jan, 2026 | 🟡 Cheap solution to previous formulation of the problem |
+| [[460]](https://www.erdosproblems.com/460) | GPT-5.2 Thinking | 14 Jan, 2026 | 🟡 Cheap solution to previous formulation of the problem |
 | [[477]](https://www.erdosproblems.com/477) | AlphaProof | 7 Jan, 2026 | 🟡 Proof of variant problem (Lean) |
 | [[486]](https://www.erdosproblems.com/486) | GPT-5.2 | 11 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of the problem |
 | [[493]](https://www.erdosproblems.com/493) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
 | [[514]](https://www.erdosproblems.com/514) | GPT-5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
 | [[563]](https://www.erdosproblems.com/563) | GPT-5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
-| [[616]](https://www.erdosproblems.com/616) | GPT-5.2 Pro, Gemini 3 Pro, Claude 4.5 Sonnet| 18 Jan, 2026 | 🔴 Incorrect proof found |
-| [[647]](https://www.erdosproblems.com/647) | ChatGPT Deep research, DeepSeek Deepthinking, Gemini Thinking  | 28 Jan, 2026 | 🔴 Incorrect proof found |
+| [[616]](https://www.erdosproblems.com/616) | GPT-5.2 Pro, Gemini 3 Pro, Claude Sonnet 4.5 | 18 Jan, 2026 | 🔴 Incorrect proof found |
+| [[647]](https://www.erdosproblems.com/647) | ChatGPT Deep research, DeepSeek Deepthinking, Gemini  | 28 Jan, 2026 | 🔴 Incorrect proof found |
 | [[654]](https://www.erdosproblems.com/654) | Aletheia | 1 Feb, 2026 | 🟡 Solution to one formulation of problem
 | [[665]](https://www.erdosproblems.com/665) | GPT-5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
 | [[783]](https://www.erdosproblems.com/783) | GPT-5.2 | 23 Jan, 2026 | 🟡 Partial result
 | [[850]](https://www.erdosproblems.com/850) | GPT-5.2 Pro | 19 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
 | [[868]](https://www.erdosproblems.com/868) | GPT-5.2 multi-agent system | 13 Jan, 2026 | 🔴 Did not find viable approach |
 | [[872]](https://www.erdosproblems.com/872) | GPT-5.2 Pro | 16 Feb, 2026 | 🟡 Partial result
-| [[888]](https://www.erdosproblems.com/888) | GPT-5.2 Thinking, Opus 4.5,  Gemini 3 Pro| 18 Jan, 2026 | 🔴 Incorrect proof found |
+| [[888]](https://www.erdosproblems.com/888) | GPT-5.2 Thinking, Claude Opus 4.5, Gemini 3 Pro | 18 Jan, 2026 | 🔴 Incorrect proof found |
 | [[949]](https://www.erdosproblems.com/949) | AlphaProof | 7 Jan, 2026 | 🟡 Proof of variant problem (Lean) |
 | [[951]](https://www.erdosproblems.com/951) | GPT-5.2 Pro | 27 Jan, 2026 | 🟡 Solution to one formulation of problem |
 | [[963]](https://www.erdosproblems.com/963) |  Gemini 3 Pro  | 22 Jan, 2026  | 🔴 Argument with major gaps made |
