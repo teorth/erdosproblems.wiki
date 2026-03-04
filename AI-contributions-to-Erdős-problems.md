@@ -404,7 +404,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | AI tools used | Date | Previous argument |
 | ------- | ------------- | ---- | ------ |
-| [[281]](https://www.erdosproblems.com/281) | Gemini 3 Pro, GPT-5.2 Pro| 17 Jan, 2026 | 🟢 Somani / GPT-5.2 Pro (2026)
+| [[281]](https://www.erdosproblems.com/281) | Gemini 3 Pro, GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Somani / GPT-5.2 Pro (2026)
 | [[392]](https://www.erdosproblems.com/392) | GPT-5.2 Thinking | 27 Feb, 2026 | 🟢 Tao (2026)
 | [[457]](https://www.erdosproblems.com/457) | GPT-5.2 Thinking | 3 Mar, 2026 | 🟢 Tao (2026) (extension of problem)
 | [[543]](https://www.erdosproblems.com/543) | GPT-5.2 | 23 Jan, 2026 | 🟢 Tang / GPT-5.2 Pro (2026)
