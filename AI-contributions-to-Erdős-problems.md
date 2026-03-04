@@ -203,7 +203,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[347]](https://www.erdosproblems.com/347) | ChatGPT Deep research | 25 Oct, 2025 | 🟡 Partial results found |
 | [[354]](https://www.erdosproblems.com/354) | ChatGPT Deep research | 19 Oct, 2025 | 🟡 Partial results found |
 | [[367]](https://www.erdosproblems.com/367) | ChatGPT Deep research, Gemini Deep Research | 22 Nov, 2025 | 🔴 No significant results found; did not find Erdős problems community proof |
-| [[370]](https://www.erdosproblems.com/370) | GPT DeepReseach, Gemini, Gemini Deep Research | 17 Oct, 2025 | 🟡 Problem found to be misstated; solutions to variants found |
+| [[370]](https://www.erdosproblems.com/370) | ChatGPT Deep research, Gemini, Gemini Deep Research | 17 Oct, 2025 | 🟡 Problem found to be misstated; solutions to variants found |
 | [[387]](https://www.erdosproblems.com/387) | ChatGPT Deep research | 1 Nov, 2025 | 🟡 Partial results found |
 | [[397]](https://www.erdosproblems.com/397) | ChatGPT Deep research | 10 Jan, 2026 | 🟢 Full solution found  |
 | [[401]](https://www.erdosproblems.com/401) | Claude | Jan 10, 2026 | No significant results found |
@@ -250,7 +250,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[851]](https://www.erdosproblems.com/851) | ChatGPT Deep research, Claude, Gemini Deep Research | 5 Feb, 2026 | 🔴🔴 Confused with another problem; 🟡 Partial results found |
 | [[871]](https://www.erdosproblems.com/871) | ChatGPT Deep research | 6 Dec, 2025 | 🟡 Partial results found |
 | [[903]](https://www.erdosproblems.com/903) | GPT-5 | 14 Oct, 2025 | 🟢 Full solution found |
-| [[906]](https://www.erdosproblems.com/906) | GPT DeepReseach, Gemini Deep Research | 17 Oct, 2025 | No significant results found |
+| [[906]](https://www.erdosproblems.com/906) | ChatGPT Deep research, Gemini Deep Research | 17 Oct, 2025 | No significant results found |
 | [[915]](https://www.erdosproblems.com/915) | ChatGPT Deep research | 26 Oct, 2025 | 🟡 Partial results found |
 | [[940]](https://www.erdosproblems.com/940) | ChatGPT Deep research | 24 Oct, 2025 | No significant results found |
 | [[942]](https://www.erdosproblems.com/942) | ChatGPT Deep research | 23 Nov, 2025 | 🟡 Partial results found |
