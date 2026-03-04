@@ -68,7 +68,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[514]](https://www.erdosproblems.com/514) | GPT-5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
 | [[563]](https://www.erdosproblems.com/563) | GPT-5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
 | [[616]](https://www.erdosproblems.com/616) | GPT-5.2 Pro, Gemini 3 Pro, Claude 4.5 Sonnet| 18 Jan, 2026 | 🔴 Incorrect proof found |
-| [[647]](https://www.erdosproblems.com/647) | GPT-5.2 DeepResearch, DeepSeek Deepthinking, Gemini Thinking  | 28 Jan, 2026 | 🔴 Incorrect proof found |
+| [[647]](https://www.erdosproblems.com/647) | ChatGPT Deep research, DeepSeek Deepthinking, Gemini Thinking  | 28 Jan, 2026 | 🔴 Incorrect proof found |
 | [[654]](https://www.erdosproblems.com/654) | Aletheia | 1 Feb, 2026 | 🟡 Solution to one formulation of problem
 | [[665]](https://www.erdosproblems.com/665) | GPT-5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
 | [[783]](https://www.erdosproblems.com/783) | GPT-5.2 | 23 Jan, 2026 | 🟡 Partial result
