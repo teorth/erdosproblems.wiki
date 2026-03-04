@@ -423,6 +423,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[42]](https://www.erdosproblems.com/42) | 20 Jan, 2026 | Grok | Computational verification and exploration
 | [[43]](https://www.erdosproblems.com/43) | 20 Jan, 2026 | Grok | Computational verification and exploration
 | [[271]](https://www.erdosproblems.com/271) | 11 Jan, 2026 | Unspecified | OEIS sequence generation
+| [[334]](https://www.erdosproblems.com/334) | 3 Mar, 2026 | Unspecified | OEIS sequence generation
 | [[513]](https://www.erdosproblems.com/513) | 12 Feb, 2026 | ChatGPT 5.2 Pro | Computational exploration
 | [[684]](https://www.erdosproblems.com/684) | 20 Jan, 2026 | ChatGPT | Computational exploration
 | [[757]](https://www.erdosproblems.com/757) | 26 Feb, 2026 | ChatGPT 5.2 Pro | Computational exploration
