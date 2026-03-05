@@ -61,6 +61,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[205]](https://www.erdosproblems.com/205) | Aristotle, GPT-5.2 Thinking | 10 Jan, 2026 | 🟢 Full solution (Lean) |
 | [[233]](https://www.erdosproblems.com/233) | GPT-5.2 Pro | 18 Jan, 2026 | 🔴 Incorrect (conditional) proof found  |
 | [[358]](https://www.erdosproblems.com/358) | GPT-5.2 Pro | 11 Feb, 2026 | 🔴 Argument with major gaps made |
+| [[457]](https://www.erdosproblems.com/457) | GPT-5.2 Pro, Aristotle | 2 Mar, 2026 | 🟢 Full solution (Lean) |
 | [[460]](https://www.erdosproblems.com/460) | GPT-5.2 Thinking | 14 Jan, 2026 | 🟡 Cheap solution to previous formulation of the problem |
 | [[477]](https://www.erdosproblems.com/477) | AlphaProof | 7 Jan, 2026 | 🟡 Proof of variant problem (Lean) |
 | [[486]](https://www.erdosproblems.com/486) | GPT-5.2 | 11 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of the problem |
@@ -436,6 +437,6 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | AI tools | Date | Status |
 | ------- | ------------- | ---- | ------ |
-| [[457]](https://www.erdosproblems.com/457) | GPT-5.2 Pro, Aristotle | 2 Mar, 2026 | 🟢 Full solution (Lean), wait for literature
+| None currently
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
