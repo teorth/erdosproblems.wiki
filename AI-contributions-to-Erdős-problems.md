@@ -134,7 +134,8 @@ The data in this section is organized into four subsections, depending on what r
 | [[524]](https://www.erdosproblems.com/524) | GPT-5.2, Gemini, Grok | 30 Jan, 2026 | 🟡 Sawhney (2025) | 🟡 Improved bound towards original problem (simultaneous with independent work)
 | [[679]](https://www.erdosproblems.com/679) | Aristotle | 12 Jan, 2026 | 🟡 DottedCalculator (2025) | 🟡 Improved proof by reducing dependence on prime number theorem
 | [[729]](https://www.erdosproblems.com/729) | Aristotle, GPT-5.2 Pro | 8-10 Jan, 2026 | 🟡 Barreto, GPT-5.2-Pro, Aristotle (2026) [full solution to #728]| 🟢 Full solution (Lean)
-| [[788]](https://www.erdosproblems.com/788) | GPT-5.2 Pro | 20 Jan, 2026 | 🟡 Hunter (2025) | 🟡 New partial result 
+| [[788]](https://www.erdosproblems.com/788) | GPT-5.2 Pro | 20 Jan, 2026 | 🟡 Hunter (2025) | 🟡 New partial result
+| [[848]](https://www.erdosproblems.com/848) | GPT-5.2 Thinking | 5 Mar, 2026 | 🟢 Sawhney (2025) | 🟢 Derived explicit bound
 | [[868]](https://www.erdosproblems.com/868) | GPT-5.2 multi-agent system | 13 Jan, 2026 | 🟡 Erdős and Nathanson (1989) | 🟡 New partial solution |
 | [[871]](https://www.erdosproblems.com/871) | Claude Opus 4.5, Gemini 3 Pro | 5 Jan, 2026 | 🟡 Erdős and Nathanson (1989) | 🟢 Existing partial result upgraded to full solution (Lean)
 | [[942]](https://www.erdosproblems.com/942) | Gemini | 23 Nov, 2025 | 🟡 Erdős (unpublished, 1976) | 🟡 New proof found
