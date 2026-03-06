@@ -257,7 +257,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[965]](https://www.erdosproblems.com/965) | GPT | 2 Jan, 2026 | 🟢 Full solution found |
 | [[967]](https://www.erdosproblems.com/967) | GPT-5 | 29 Oct, 2025 | No significant results found |
 | [[971]](https://www.erdosproblems.com/971) | Claude | 31 Jan, 2026 | 🟡 Partial results found |
-| [[985]](https://www.erdosproblems.com/985) | GPT 5.4 Thinking | 6 Mar, 2026 | 🟡 Partial results found |
+| [[985]](https://www.erdosproblems.com/985) | GPT-5.4 Thinking | 6 Mar, 2026 | 🟡 Partial results found |
 | [[990]](https://www.erdosproblems.com/990) | ChatGPT Deep research, Gemini Deep Research | 20 Oct, 2025 | 🟡 Partial results found |
 | [[992]](https://www.erdosproblems.com/992) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found |
 | [[1002]](https://www.erdosproblems.com/1002) | ChatGPT Deep research, Gemini Deep Research | 3 Nov, 2025 | No significant results found |
