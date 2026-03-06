@@ -440,6 +440,6 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | AI tools | Date | Status |
 | ------- | ------------- | ---- | ------ |
-| None currently
+| [[650]](https://www.erdosproblems.com/650) | GPT-5.4 Pro | 6 Mar, 2026 | .
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
