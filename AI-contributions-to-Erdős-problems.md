@@ -448,6 +448,6 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | AI tools | Date | Status |
 | ------- | ------------- | ---- | ------ |
-| [[1039]](https://www.erdosproblems.com/1039) | 6 Mar, 2026 | Claude Opus 4.6 | Partial result claimed
+| None currently
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
