@@ -224,7 +224,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[591]](https://www.erdosproblems.com/591) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found
 | [[621]](https://www.erdosproblems.com/621) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[645]](https://www.erdosproblems.com/645) | GPT-5 | 20 Oct, 2025 | 🟢 Full solution found |
-| [[650]](https://www.erdosproblems.com/650) | GPT Deep Research | 6 Mar, 2026 | 🟢 Full solution found |
+| [[650]](https://www.erdosproblems.com/650) | ChatGPT Deep research | 6 Mar, 2026 | 🟢 Full solution found |
 | [[652]](https://www.erdosproblems.com/652) | GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Full solution by applying literature results |
 | [[652]](https://www.erdosproblems.com/652) | ChatGPT Deep research | 17 Jan, 2026 | 🔴 Failed to find the literature result that essentially solves the problem |
 | [[652]](https://www.erdosproblems.com/652) | Aletheia | 2 Feb, 2026 | 🟢 Full solution by applying literature results |
