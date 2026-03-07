@@ -98,6 +98,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[397]](https://www.erdosproblems.com/397) | Aletheia | 2 Feb, 2026 | 🟢 Full solution (Lean) | 🟡 Elkies (2013); 🟢 China TST competition (2012) | 10 Jan, 2026; 14 Jan, 2026 | No (Elkies); Yes (TST)
 | [[543]](https://www.erdosproblems.com/543) | GPT-5.2 Pro | 21 Jan, 2026 | 🟢 Full solution | 🟡 Erdős and Hall (1977) | 26 Jan, 2026 | Yes
 | [[635]](https://www.erdosproblems.com/635) | Aristotle, GPT-5.2 Pro | 30 Jan, 2026 | 🟡 Solution to one part of problem (Lean) | 🟡 Elliott (1979) [reduces one part of a problem to a much simpler one] | 30 Jan, 2026 | Yes (for a large portion of the proof)
+| [[650]](https://www.erdosproblems.com/650) | GPT-5.4 Pro | 6 Mar, 2026 | 🟢 Full solution | 🟢 Erdos and Selfridge (1978) | 7 Mar, 2026 |
 | [[659]](https://www.erdosproblems.com/659) | Aletheia | 2 Feb, 2026 | 🟢 Full solution | 🟡 Sheffer and Lund (2014); 🟢 Grayzel (2026) | 2 Feb, 2026; 14 Jan, 2026 | Yes
 | [[728]](https://www.erdosproblems.com/728) | Aristotle, GPT-5.2 Pro | 6 Jan, 2026 | 🟢 Full solution (Lean) | 🟡 Pomerance (2014) | 5-6 Jan, 2026 | Yes
 | [[846]](https://www.erdosproblems.com/846) | DeepMind prover agent; OpenAI internal model (independently) | 21-25 Feb, 2026 | 🟢 Full solution (Lean); 🟢 Full solution | 🟡 Reiher, Rödl, and Sales (2024) | 25 Feb, 2026 | No
@@ -446,6 +447,6 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | AI tools | Date | Status |
 | ------- | ------------- | ---- | ------ |
-| [[650]](https://www.erdosproblems.com/650) | GPT-5.4 Pro | 6 Mar, 2026 | 🟢 Full solution, wait for literature
+| None currently
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
