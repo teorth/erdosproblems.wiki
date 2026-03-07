@@ -224,6 +224,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[591]](https://www.erdosproblems.com/591) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found
 | [[621]](https://www.erdosproblems.com/621) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[645]](https://www.erdosproblems.com/645) | GPT-5 | 20 Oct, 2025 | 🟢 Full solution found |
+| [[650]](https://www.erdosproblems.com/650) | GPT Deep Research | 6 Mar, 2026 | 🟢 Full solution found |
 | [[652]](https://www.erdosproblems.com/652) | GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Full solution by applying literature results |
 | [[652]](https://www.erdosproblems.com/652) | ChatGPT Deep research | 17 Jan, 2026 | 🔴 Failed to find the literature result that essentially solves the problem |
 | [[652]](https://www.erdosproblems.com/652) | Aletheia | 2 Feb, 2026 | 🟢 Full solution by applying literature results |
@@ -353,6 +354,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[646]](https://www.erdosproblems.com/646) | 🟢 Berend (1997) | Aristotle | 27 Feb, 2026 | 
 | [[648]](https://www.erdosproblems.com/648) | 🟢 Cambie (2025) | Aristotle | 4 Feb, 2026 | 
 | [[649]](https://www.erdosproblems.com/649) | 🟢 Tong; Sampaio | GPT, Aristotle | 7 Feb, 2026 | 
+| [[650]](https://www.erdosproblems.com/650) | 🟢 He, Li, Tong (2026) | Aristotle | 6 Mar, 2026 | 
 | [[659]](https://www.erdosproblems.com/659) | 🟢 Grayzel, Gemini (2026) | Aristotle | 14 Jan, 2025 | 
 | [[666]](https://www.erdosproblems.com/666) | 🟢 Chung (1992), Brouwer, Dejter, and Thomassen (1993) | Aristotle | 6 Feb, 2026 | 
 | [[678]](https://www.erdosproblems.com/678) | 🟢 Cambie (2025) | Aristotle | 7 Jan, 2026 | 
@@ -361,6 +363,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[728]](https://www.erdosproblems.com/728) | 🟢 Pomerance (2026) | Aristotle | 22 Jan, 2026 |
 | [[751]](https://www.erdosproblems.com/751) | 🟢 Bondy and Vince (1998) | GPT-5.2 Thinking, GPT-5.2 Codex | 27 Jan, 2026 |
 | [[762]](https://www.erdosproblems.com/762) | 🟢 Steiner (2024) | Aristotle, GPT | 8 Feb, 2026 |
+| [[785]](https://www.erdosproblems.com/785) | 🟡 Narkiewicz (1959/60) + 🟢 Ruzsa (2015) | Aristotle | 6 Mar, 2026 |
 | [[788]](https://www.erdosproblems.com/788) | 🟡 GPT-5.2 Pro (2026) | Aristotle | 20 Jan, 2026 |
 | [[794]](https://www.erdosproblems.com/794) | 🟢 Harris (2025) | Aristotle | 5 Feb, 2026 |
 | [[835]](https://www.erdosproblems.com/835) | 🟡 Likely folklore | AlphaProof | 26 Dec, 2025 |
