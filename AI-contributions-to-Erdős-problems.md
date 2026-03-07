@@ -328,6 +328,8 @@ The data in this section is organized into four subsections, depending on what r
 | [[367]](https://www.erdosproblems.com/367) | 🟡 van Doorn and Tao (2025) | Aristotle | 22 Nov, 2025 |
 | [[368]](https://www.erdosproblems.com/368) | 🟡 Pólya (1918) | Aristotle | 17 Feb, 2026 |
 | [[370]](https://www.erdosproblems.com/370) | 🟢 Steinerberger (2025) | GPT, Aristotle | 24 Nov, 2025 | 
+| [[392]](https://www.erdosproblems.com/392) | 🟢 Tao (2026) | Various | 6 Jan - 23 Feb, 2026| 
+| [[399]](https://www.erdosproblems.com/399) | 🟢 Barfield (2025) | Codex | Feb 2026| 
 | [[418]](https://www.erdosproblems.com/418) | 🟢 Browkin and Schinzel (1995) | GPT, Aristotle | 22 Nov, 2025 | 
 | [[419]](https://www.erdosproblems.com/419) | 🟢 Sawhney (2025) | Aristotle | 31 Jan, 2026 | 
 | [[429]](https://www.erdosproblems.com/429) | 🟢 Weisenberg (2024) | Aristotle | 29 Jan, 2026 |
@@ -337,6 +339,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[443]](https://www.erdosproblems.com/443) | 🟢 Hegyvári (2025) | Aristotle | 4 Feb, 2026 |
 | [[447]](https://www.erdosproblems.com/447) | 🟢 Kleitman (1971) | Aristotle | 10 Feb, 2026 |
 | [[453]](https://www.erdosproblems.com/453) | 🟢 Pomerance (1979) | Aristotle | 31 Jan, 2026 | 
+| [[476]](https://www.erdosproblems.com/476) | 🟢 Alon, Nathanson, and Ruzsa (1995) | Aristotle | 31 Dec, 2025 | 🟢 da Silva, Hamiduone (1994)
 | [[480]](https://www.erdosproblems.com/480) | 🟢 Chung and Graham (1984) | Aristotle | 28 Nov, 2025 | 
 | [[481]](https://www.erdosproblems.com/481) | 🟢 Barreto (2025) | Claude, Aristotle | 1 Dec, 2025 | 🟢 Klarner (1982) 
 | [[487]](https://www.erdosproblems.com/487) | 🟢 Kleitman (1971) | Aristotle | 16 Feb, 2026 | 
