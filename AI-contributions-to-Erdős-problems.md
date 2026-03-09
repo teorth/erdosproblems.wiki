@@ -197,7 +197,8 @@ The data in this section is organized into four subsections, depending on what r
 | [[281]](https://www.erdosproblems.com/281) | ChatGPT Deep research, Gemini Deep Research, Claude | 17 Jan, 2026 | 🔴 Failed to find the two literature results which, when combined, solve the problem |
 | [[288]](https://www.erdosproblems.com/288) | Claude | 2 Feb, 2026 | No significant results found |
 | [[306]](https://www.erdosproblems.com/306) | GPT-5.2 Thinking | 25 Feb, 2026 | 🟡 Partial results found |
-| [[330]](https://www.erdosproblems.com/330) | ChatGPT Deep research, Gemini Deep Research, Claude | 19 Dec, 2025 | 🔴 Partial results found (with inaccuracies); did not find literature proof |
+| [[325]](https://www.erdosproblems.com/325) | ChatGPT Deep research | 9 Mar, 2026 | 🟡 Partial results found |
+| [[330]](https://www.erdosproblems.com/330) | ChatGPT Deep research, Gemini Deep Research, Claude | 19 Dec, 2025 | 🔴 Partial results found (with inaccuracies; did not find literature proof) |
 | [[333]](https://www.erdosproblems.com/333) | GPT-5.2 Pro | 25 Dec, 2025 | 🔴 Incorrect proof claimed; did not find literature proof |
 | [[333]](https://www.erdosproblems.com/333) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found
 | [[334]](https://www.erdosproblems.com/334) | Gemini Deep Research | 19 Nov, 2025 | No significant results found |
