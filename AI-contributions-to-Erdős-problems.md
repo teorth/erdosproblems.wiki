@@ -329,6 +329,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[337]](https://www.erdosproblems.com/337) | 🟢 Ruzsa and Turjányi (1985) | Aristotle | 10 Dec, 2025 | 
 | [[350]](https://www.erdosproblems.com/350) | 🟢 Ryavec (1974) | GPT, Aristotle | 25 Nov, 2025 | 
 | [[355]](https://www.erdosproblems.com/355) | 🟢 van Doorn and Kovac (2025) (with simplified proof) | Gemini 3, Aristotle | 30 Jan, 2026 |
+| [[363]](https://www.erdosproblems.com/363) | 🟢 Ulas (2005) | Aristotle | 10 Mar, 2026 |
 | [[367]](https://www.erdosproblems.com/367) | 🟡 van Doorn and Tao (2025) | Aristotle | 22 Nov, 2025 |
 | [[368]](https://www.erdosproblems.com/368) | 🟡 Pólya (1918) | Aristotle | 17 Feb, 2026 |
 | [[370]](https://www.erdosproblems.com/370) | 🟢 Steinerberger (2025) | GPT, Aristotle | 24 Nov, 2025 | 
