@@ -449,6 +449,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[783]](https://www.erdosproblems.com/783) | 4 Feb, 2026 | AlphaEvolve | Computational exploration
 | [[860]](https://www.erdosproblems.com/860) | 16 Jan, 2026 | Claude Opus 4.5 | OEIS sequence location
 | [[872]](https://www.erdosproblems.com/872) | 11 Jan, 2026 | GPT | OEIS sequence generation
+| [[993]](https://www.erdosproblems.com/993) | 12 Mar, 2026 | Unspecified | Computational exploration
 | [[1044]](https://www.erdosproblems.com/1044) | 5 Jan, 2026 | GPT-5.2 Pro | Computational exploration
 
 **NOTE**: Only explorations which materially helped a research project on the problem in question are recorded in this table.
