@@ -376,7 +376,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[698]](https://www.erdosproblems.com/698) | 🟢 Bergman (2011) | Aristotle | 16 Jan, 2026 | 
 | [[707]](https://www.erdosproblems.com/707) | 🟢 Hall (1947) | GPT | 23 Nov, 2025 | 🟢 Alexeev and Mixon (2025)
 | [[728]](https://www.erdosproblems.com/728) | 🟢 Pomerance (2026) | Aristotle | 22 Jan, 2026 |
-| [[751]](https://www.erdosproblems.com/751) | 🟢 Bondy and Vince (1998) | GPT-5.2 Thinking, GPT-5.2 Codex | 27 Jan, 2026 |
+| [[751]](https://www.erdosproblems.com/751) | 🟢 Bondy and Vince (1998) | GPT-5.2 Thinking, GPT-5.2-Codex | 27 Jan, 2026 |
 | [[762]](https://www.erdosproblems.com/762) | 🟢 Steiner (2024) | Aristotle, GPT | 8 Feb, 2026 |
 | [[785]](https://www.erdosproblems.com/785) | 🟡 Narkiewicz (1959/60) + 🟢 Ruzsa (2015) | Aristotle | 6 Mar, 2026 | 🟢 Sárközy-Szemerédi (1994) and Chen-Fang (2015)
 | [[788]](https://www.erdosproblems.com/788) | 🟡 GPT-5.2 Pro (2026) | Aristotle | 20 Jan, 2026 |
@@ -451,7 +451,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[783]](https://www.erdosproblems.com/783) | 4 Feb, 2026 | AlphaEvolve | Computational exploration
 | [[860]](https://www.erdosproblems.com/860) | 16 Jan, 2026 | Claude Opus 4.5 | OEIS sequence location
 | [[872]](https://www.erdosproblems.com/872) | 11 Jan, 2026 | GPT | OEIS sequence generation
-| [[993]](https://www.erdosproblems.com/993) | 15 Feb-12 Mar, 2026 | Claude Opus 4.6, ChatGPT 5.2 Pro, Codex 5.3, Gemini 3 Pro | Exhaustive computational verification and exploration |
+| [[993]](https://www.erdosproblems.com/993) | 15 Feb-12 Mar, 2026 | Claude Opus 4.6, GPT-5.2 Pro, GPT-5.3-Codex, Gemini 3 Pro | Exhaustive computational verification and exploration |
 | [[1044]](https://www.erdosproblems.com/1044) | 5 Jan, 2026 | GPT-5.2 Pro | Computational exploration
 
 **NOTE**: Only explorations which materially helped a research project on the problem in question are recorded in this table.
