@@ -60,13 +60,13 @@ The data in this section is organized into four subsections, depending on what r
 | [[64]](https://www.erdosproblems.com/64) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
 | [[75]](https://www.erdosproblems.com/75) | Aletheia | 1 Feb, 2026 | 🟡 Solution (using prior literature) to previous formulation of the problem |
 | [[124]](https://www.erdosproblems.com/124) | Aristotle | 29 Nov, 2025 | 🟡 Partial result (Lean) |
-| [[125]](https://www.erdosproblems.com/125) | DeepMind prover agent | 21 Feb, 2026 | 🟡 Proof of variant problem (Lean) |
+| [[125]](https://www.erdosproblems.com/125) | DeepMind prover agent | 21 Feb, 2026 | 🟡 Solution to variant problem (Lean) |
 | [[205]](https://www.erdosproblems.com/205) | Aristotle, GPT-5.2 Thinking | 10 Jan, 2026 | 🟢 Full solution (Lean) |
 | [[233]](https://www.erdosproblems.com/233) | GPT-5.2 Pro | 18 Jan, 2026 | 🔴 Incorrect (conditional) proof found  |
 | [[358]](https://www.erdosproblems.com/358) | GPT-5.2 Pro | 11 Feb, 2026 | 🔴 Argument with major gaps made |
 | [[457]](https://www.erdosproblems.com/457) | GPT-5.2 Pro, Aristotle | 2 Mar, 2026 | 🟢 Full solution (Lean) |
 | [[460]](https://www.erdosproblems.com/460) | GPT-5.2 Thinking | 14 Jan, 2026 | 🟡 Cheap solution to previous formulation of the problem |
-| [[477]](https://www.erdosproblems.com/477) | AlphaProof | 7 Jan, 2026 | 🟡 Proof of variant problem (Lean) |
+| [[477]](https://www.erdosproblems.com/477) | AlphaProof | 7 Jan, 2026 | 🟡 Solution to variant problem (Lean) |
 | [[486]](https://www.erdosproblems.com/486) | GPT-5.2 | 11 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of the problem |
 | [[493]](https://www.erdosproblems.com/493) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
 | [[514]](https://www.erdosproblems.com/514) | GPT-5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
@@ -80,7 +80,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[868]](https://www.erdosproblems.com/868) | GPT-5.2 multi-agent system | 13 Jan, 2026 | 🔴 Did not find viable approach |
 | [[872]](https://www.erdosproblems.com/872) | GPT-5.2 Pro | 16 Feb, 2026 | 🟡 Partial result
 | [[888]](https://www.erdosproblems.com/888) | GPT-5.2 Thinking, Claude Opus 4.5, Gemini 3 Pro | 18 Jan, 2026 | 🔴 Incorrect proof found |
-| [[949]](https://www.erdosproblems.com/949) | AlphaProof | 7 Jan, 2026 | 🟡 Proof of variant problem (Lean) |
+| [[949]](https://www.erdosproblems.com/949) | AlphaProof | 7 Jan, 2026 | 🟡 Solution to variant problem (Lean) |
 | [[951]](https://www.erdosproblems.com/951) | GPT-5.2 Pro | 27 Jan, 2026 | 🟡 Solution to one formulation of problem |
 | [[963]](https://www.erdosproblems.com/963) |  Gemini 3 Pro  | 22 Jan, 2026  | 🔴 Argument with major gaps made |
 | [[1040]](https://www.erdosproblems.com/1040) | Aletheia | 1 Feb, 2026 | 🟡 Solution to one part of problem; 🔴 incorrect solution to other part |
@@ -212,7 +212,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[347]](https://www.erdosproblems.com/347) | ChatGPT Deep research | 25 Oct, 2025 | 🟡 Partial results found |
 | [[354]](https://www.erdosproblems.com/354) | ChatGPT Deep research | 19 Oct, 2025 | 🟡 Partial results found |
 | [[367]](https://www.erdosproblems.com/367) | ChatGPT Deep research, Gemini Deep Research | 22 Nov, 2025 | 🔴 No significant results found; did not find Erdős problems community proof |
-| [[370]](https://www.erdosproblems.com/370) | ChatGPT Deep research, Gemini, Gemini Deep Research | 17 Oct, 2025 | 🟡 Problem found to be misstated; solutions to variants found |
+| [[370]](https://www.erdosproblems.com/370) | ChatGPT Deep research, Gemini, Gemini Deep Research | 17 Oct, 2025 | 🟡 Problem found to be misstated; solutions to variant problems found |
 | [[387]](https://www.erdosproblems.com/387) | ChatGPT Deep research | 1 Nov, 2025 | 🟡 Partial results found |
 | [[397]](https://www.erdosproblems.com/397) | ChatGPT Deep research | 10 Jan, 2026 | 🟢 Full solution found  |
 | [[401]](https://www.erdosproblems.com/401) | Claude | Jan 10, 2026 | No significant results found |
@@ -287,7 +287,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[1105]](https://www.erdosproblems.com/1105) | ChatGPT Deep research | 19 Jan, 2026 | 🟡 Partial results found |
 | [[1105]](https://www.erdosproblems.com/1105) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found; 🔴 Gave some wrong references |
 | [[1123]](https://www.erdosproblems.com/1123) | Gemini Deep Research | 31 Jan, 2026 | 🟢 Full solution found |
-| [[1124]](https://www.erdosproblems.com/1124) | GPT | 31 Dec, 2025 | 🟢 Full solution to proposed variant found |
+| [[1124]](https://www.erdosproblems.com/1124) | GPT | 31 Dec, 2025 | 🟢 Solution to variant problem found |
 | [[1129]](https://www.erdosproblems.com/1129) | GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Full solution found |
 | [[1130]](https://www.erdosproblems.com/1130) | GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Full solution found |
 | [[1139]](https://www.erdosproblems.com/1139) | ChatGPT Deep research | 24 Jan, 2026 | No significant results found |
