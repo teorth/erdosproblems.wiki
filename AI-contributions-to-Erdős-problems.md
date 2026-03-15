@@ -321,6 +321,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[189]](https://www.erdosproblems.com/189) |  🟢 Kovač (2023) | Gemini 3 Pro, Aristotle | 17 Dec, 2025 |
 | [[198]](https://www.erdosproblems.com/198) |  🟢 Baumgartner (1975) | GPT, Aristotle | 24 Nov, 2025 |
 | [[199]](https://www.erdosproblems.com/199) |  🟢 Baumgartner (1975) | Aristotle | 24 Feb, 2026 |
+| [[204]](https://www.erdosproblems.com/204) |  🟢 Adenwalla (2025) | Aristotle | 15 Mar, 2026 |
 | [[214]](https://www.erdosproblems.com/214) |  🟢 Juhász (1979) | Aristotle | 2 Mar, 2026 |
 | [[221]](https://www.erdosproblems.com/221) |  🟢 Ruzsa (1972) + van Doorn (2025) | Aristotle | 31 Jan, 2026 |
 | [[226]](https://www.erdosproblems.com/226) |  🟢 Sato and Rankin (1974) | Aristotle | 29 Dec, 2025 | 🟢 Barth and Schneider (1970)
