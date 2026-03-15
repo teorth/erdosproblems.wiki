@@ -178,6 +178,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[1026]](https://www.erdosproblems.com/1026)  | Boris Alexeev, Stijn Cambie, Terence Tao, Lawrence Wu | GPT, Aristotle, AlphaEvolve, Gemini | 8 Dec, 2025  | 🟢 Full solution (Lean)
 | [[1038]](https://www.erdosproblems.com/1038) | Junnosuke Koizumi, jspier, Nat Sothanaphan, Terence Tao| GPT-5.2 Thinking, AlphaEvolve | 16 Dec, 2025-Present | 🟡 Partial result
 | [[1039]](https://www.erdosproblems.com/1039) | Houi | Claude Opus 4.6, Aristotle | 6-8 Mar, 2026 | 🟡 Partial result (Lean)
+| [[1095]](https://www.erdosproblems.com/1095) | shtuka | GPT-5.4 Pro, Claude Opus 4.6, Gemini 3.1 Pro | 13 Mar, 2026 | 🟡 Partial result
 | [[1141]](https://www.erdosproblems.com/1141) | Quanyu Tang | GPT-5.2 Thinking, GPT-5.2 Pro | 25 Jan, 2026  | 🟡 Partial result of variant problem |
 
 **NOTE**: It is expected that research projects involving significant human input will likely rely upon, or be directly or indirectly inspired by, previous literature on this or related problems; and during the course of literature review (or the refereeing process), it is also not uncommon that other relevant existing literature is brought to light.  In contrast to Sections 1(b) and 1(c), we do not report these (routine) linkages to the literature here, but refer the reader to the discussion pages for the indicated Erdős problem, as well as the writeup of these results, for such connections to the literature.
