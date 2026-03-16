@@ -163,7 +163,7 @@ The data in this section is organized into four subsections, depending on what r
 
 | Problem | Human collaborators | AI tools | Date | Outcome | 
 | ------- | -------- | --- | -------------- | --- |
-| [[347]](https://www.erdosproblems.com/347) | ebarschkis, Wouter van Doorn, jbbaehr22, Bartosz Naskrecki, Terence Tao | GPT, Codex, Aristotle, Claude Opus | 25 Oct, 2025 - 4 Feb, 2026 | 🟢 Full solution (Lean)
+| [[347]](https://www.erdosproblems.com/347) | ebarschkis, Wouter van Doorn, jbbaehr22, Bartosz Naskrecki, Terence Tao | GPT, Codex, Aristotle, Claude Opus | 25 Oct, 2025-4 Feb, 2026 | 🟢 Full solution (Lean)
 | [[358]](https://www.erdosproblems.com/358) | Nat Sothanaphan | GPT-5.2 Thinking | 13-20 Feb, 2026 | 🔴 Argument with major gaps made |
 | [[367]](https://www.erdosproblems.com/367) | Boris Alexeev, Wouter van Doorn, Terence Tao | Gemini Deep Think, Aristotle | 20-22 Nov, 2025 | 🟡 Partial result
 | [[388]](https://www.erdosproblems.com/388) | MalekZ | GPT-5.4, Gemini, Claude | 12-15 Mar, 2026 | 🔴 Incorrect proof found
@@ -467,6 +467,6 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | AI tools | Date | Status |
 | ------- | ------------- | ---- | ------ |
-| None currently
+| [[1148]](https://www.erdosproblems.com/1148) | Ingo Althöfer, Przemek Chojecki, Wouter van Doorn | GPT-5.2 Thinking, GPT-5.2 Pro, GPT-5.4 Pro, Gemini 3 Pro, Gemini 3.1 Pro | 24 Jan, 2026-16 Mar, 2026 | 🟢 Full solution
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
