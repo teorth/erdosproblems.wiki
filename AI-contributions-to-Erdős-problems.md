@@ -175,6 +175,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[684]](https://www.erdosproblems.com/684) | Quanyu Tang | GPT-5.2 Thinking | 19 Jan, 2026 | 🟡 New partial result |
 | [[686]](https://www.erdosproblems.com/686) | Adenwalla, Stijn Cambie, Wouter van Doorn, Vjeko Kovac, MalekZ, Miklos, Nat Sothanaphan, Quanyu Tang, Terence Tao, vilc | AlphaProof, Seed 2.0 Pro, GPT-5.2 Thinking, GPT-5.4 Thinking, Claude, Gemini Deep Think | 9 Aug, 2025-15 Mar, 2026 | 🟡 Various partial results |
 | [[776]](https://www.erdosproblems.com/776) | Yixin He, Quanyu Tang | GPT-5.2 Thinking | 11 Feb, 2026 | 🟡 Partial result |
+| [[848]](https://www.erdosproblems.com/848) | MalekZ | GPT-5.4, Claude Opus 4.6 | 12-15 Mar, 2026 | 🔴 Incorrect proof found
 | [[848]](https://www.erdosproblems.com/848) | Mehtaab Sawhney, Mark Sellke | GPT-5 | 12 Oct-20 Nov, 2025 | 🟢 Full solution
 | [[931]](https://www.erdosproblems.com/931) | MalekZ | GPT-5.4, Claude | 12-15 Mar, 2026 | 🟡 Partial result
 | [[951]](https://www.erdosproblems.com/951) | Nat Sothanaphan | GPT-5.2 Thinking | 28 Jan, 2026 | 🟡 New solution to one formulation of problem
