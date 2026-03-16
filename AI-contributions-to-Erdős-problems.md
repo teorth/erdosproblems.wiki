@@ -345,7 +345,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[367]](https://www.erdosproblems.com/367) | 🟡 van Doorn and Tao (2025) | Aristotle | 22 Nov, 2025 |
 | [[368]](https://www.erdosproblems.com/368) | 🟡 Pólya (1918) | Aristotle | 17 Feb, 2026 |
 | [[370]](https://www.erdosproblems.com/370) | 🟢 Steinerberger (2025) | GPT, Aristotle | 24 Nov, 2025 | 
-| [[392]](https://www.erdosproblems.com/392) | 🟢 Tao (2026) | Various | 6 Jan - 23 Feb, 2026| 
+| [[392]](https://www.erdosproblems.com/392) | 🟢 Tao (2026) | Various | 6 Jan-23 Feb, 2026| 
 | [[399]](https://www.erdosproblems.com/399) | 🟢 Barfield (2025) | Codex | Feb 2026| 
 | [[418]](https://www.erdosproblems.com/418) | 🟢 Browkin and Schinzel (1995) | GPT, Aristotle | 22 Nov, 2025 | 
 | [[419]](https://www.erdosproblems.com/419) | 🟢 Sawhney (2025) | Aristotle | 31 Jan, 2026 | 
