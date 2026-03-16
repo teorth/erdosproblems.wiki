@@ -465,8 +465,8 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 # 3. Pending assessment
 
-| Problem | Placeholder 1 | Placeholder 2 | Placeholder 3 | Placeholder 4 | Placeholder 5 | Placeholder 6 |
-| ------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Problem | A | B | C | D | E | F |
+| ------- | - | - | - | - | - | - |
 | [[1148]](https://www.erdosproblems.com/1148) | Ingo Althöfer, Przemek Chojecki, Wouter van Doorn | GPT-5.2 Thinking, GPT-5.2 Pro, GPT-5.4 Pro, Gemini 3 Pro, Gemini 3.1 Pro | 24 Jan, 2026-16 Mar, 2026 | 🟢 Full solution
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
