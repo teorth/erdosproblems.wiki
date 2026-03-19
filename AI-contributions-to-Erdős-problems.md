@@ -54,8 +54,8 @@ The data in this section is organized into four subsections, depending on what r
 
 | Problem | AI tools | Date | Outcome | 
 | ------- | -------- | ---- | ------- | 
-| [[11]](https://www.erdosproblems.com/11) | GPT, Aristotle | 24 Jan, 2026 | 🔴 Incorrect claim made
-| [[42]](https://www.erdosproblems.com/42) | GPT-5.2, GPT-5.2 Pro, Codex | 19 Jan, 2026 | 🟡 Partial result (Lean)
+| [[11]](https://www.erdosproblems.com/11) | Aristotle, GPT | 24 Jan, 2026 | 🔴 Incorrect claim made
+| [[42]](https://www.erdosproblems.com/42) | Codex, GPT-5.2, GPT-5.2 Pro | 19 Jan, 2026 | 🟡 Partial result (Lean)
 | [[51]](https://www.erdosproblems.com/51) | ChatGPT free version | 11 Jan, 2026 | 🔴 Incorrect proof found |
 | [[64]](https://www.erdosproblems.com/64) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
 | [[75]](https://www.erdosproblems.com/75) | Aletheia | 1 Feb, 2026 | 🟡 Solution (using prior literature) to previous formulation of the problem |
@@ -64,14 +64,14 @@ The data in this section is organized into four subsections, depending on what r
 | [[205]](https://www.erdosproblems.com/205) | Aristotle, GPT-5.2 Thinking | 10 Jan, 2026 | 🟢 Full solution (Lean) |
 | [[233]](https://www.erdosproblems.com/233) | GPT-5.2 Pro | 18 Jan, 2026 | 🔴 Incorrect (conditional) proof found  |
 | [[358]](https://www.erdosproblems.com/358) | GPT-5.2 Pro | 11 Feb, 2026 | 🔴 Argument with major gaps made |
-| [[457]](https://www.erdosproblems.com/457) | GPT-5.2 Pro, Aristotle | 2 Mar, 2026 | 🟢 Full solution (Lean) |
+| [[457]](https://www.erdosproblems.com/457) | Aristotle, GPT-5.2 Pro | 2 Mar, 2026 | 🟢 Full solution (Lean) |
 | [[460]](https://www.erdosproblems.com/460) | GPT-5.2 Thinking | 14 Jan, 2026 | 🟡 Cheap solution to previous formulation of the problem |
 | [[477]](https://www.erdosproblems.com/477) | AlphaProof | 7 Jan, 2026 | 🟡 Solution to variant problem (Lean) |
 | [[486]](https://www.erdosproblems.com/486) | GPT-5.2 | 11 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of the problem |
 | [[493]](https://www.erdosproblems.com/493) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | No counterexample found |
 | [[514]](https://www.erdosproblems.com/514) | GPT-5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
 | [[563]](https://www.erdosproblems.com/563) | GPT-5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
-| [[616]](https://www.erdosproblems.com/616) | GPT-5.2 Pro, Gemini 3 Pro, Claude Sonnet 4.5 | 18 Jan, 2026 | 🔴 Incorrect proof found |
+| [[616]](https://www.erdosproblems.com/616) | Claude Sonnet 4.5, Gemini 3 Pro, GPT-5.2 Pro | 18 Jan, 2026 | 🔴 Incorrect proof found |
 | [[647]](https://www.erdosproblems.com/647) | ChatGPT Deep research, DeepSeek Deepthinking, Gemini  | 28 Jan, 2026 | 🔴 Incorrect proof found |
 | [[654]](https://www.erdosproblems.com/654) | Aletheia | 1 Feb, 2026 | 🟡 Solution to one formulation of problem
 | [[665]](https://www.erdosproblems.com/665) | GPT-5.2 Pro | 17 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
@@ -79,10 +79,10 @@ The data in this section is organized into four subsections, depending on what r
 | [[850]](https://www.erdosproblems.com/850) | GPT-5.2 Pro | 19 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem |
 | [[868]](https://www.erdosproblems.com/868) | GPT-5.2 multi-agent system | 13 Jan, 2026 | 🔴 Did not find viable approach |
 | [[872]](https://www.erdosproblems.com/872) | GPT-5.2 Pro | 16 Feb, 2026 | 🟡 Partial result
-| [[888]](https://www.erdosproblems.com/888) | GPT-5.2 Thinking, Claude Opus 4.5, Gemini 3 Pro | 18 Jan, 2026 | 🔴 Incorrect proof found |
+| [[888]](https://www.erdosproblems.com/888) | Claude Opus 4.5, Gemini 3 Pro, GPT-5.2 Thinking | 18 Jan, 2026 | 🔴 Incorrect proof found |
 | [[949]](https://www.erdosproblems.com/949) | AlphaProof | 7 Jan, 2026 | 🟡 Solution to variant problem (Lean) |
 | [[951]](https://www.erdosproblems.com/951) | GPT-5.2 Pro | 27 Jan, 2026 | 🟡 Solution to one formulation of problem |
-| [[963]](https://www.erdosproblems.com/963) |  Gemini 3 Pro  | 22 Jan, 2026  | 🔴 Argument with major gaps made |
+| [[963]](https://www.erdosproblems.com/963) | Gemini 3 Pro | 22 Jan, 2026  | 🔴 Argument with major gaps made |
 | [[1040]](https://www.erdosproblems.com/1040) | Aletheia | 1 Feb, 2026 | 🟡 Solution to one part of problem; 🔴 incorrect solution to other part |
 | [[1044]](https://www.erdosproblems.com/1044) | GPT-5.2 Pro | 5 Jan, 2026  | 🔴 Incorrect claim made |
 | [[1051]](https://www.erdosproblems.com/1051) | Aletheia | 29 Jan, 2026 | 🟢 Full solution (Lean)
@@ -97,7 +97,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[120]](https://www.erdosproblems.com/120) | DeepMind prover agent | 14 Mar, 2026 | 🟡 Solution to variant problem (Lean) | 🟡 de Reyna (1983) | 14 Mar, 2026 | No
 | [[218]](https://www.erdosproblems.com/218) | GPT | 28 Jan, 2026 | 🟡 Conditional solution | 🟡 Banks (2023) | 28 Jan, 2026 | Yes
 | [[281]](https://www.erdosproblems.com/281) | GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Full solution | 🟢 Davenport and Erdős (1936) + Rogers (in Halberstam-Roth (1966)) | 18 Jan, 2026 | No
-| [[333]](https://www.erdosproblems.com/333) | GPT-5.2 Pro, Claude Opus 4.5 | 25 Dec, 2025 | 🟢 Full solution (Lean) | 🟢 Erdős and Newman (1977) | 25 Dec, 2025 | Yes
+| [[333]](https://www.erdosproblems.com/333) | Claude Opus 4.5, GPT-5.2 Pro | 25 Dec, 2025 | 🟢 Full solution (Lean) | 🟢 Erdős and Newman (1977) | 25 Dec, 2025 | Yes
 | [[397]](https://www.erdosproblems.com/397) | Aristotle, GPT-5.2 Pro | 10 Jan, 2026 | 🟢 Full solution (Lean) | 🟡 Elkies (2013); 🟢 China TST competition (2012) | 10 Jan, 2026; 14 Jan, 2026 | No (Elkies); Yes (TST)
 | [[397]](https://www.erdosproblems.com/397) | Aletheia | 2 Feb, 2026 | 🟢 Full solution (Lean) | 🟡 Elkies (2013); 🟢 China TST competition (2012) | 10 Jan, 2026; 14 Jan, 2026 | No (Elkies); Yes (TST)
 | [[543]](https://www.erdosproblems.com/543) | GPT-5.2 Pro | 21 Jan, 2026 | 🟢 Full solution | 🟡 Erdős and Hall (1977) | 26 Jan, 2026 | Yes
@@ -107,9 +107,9 @@ The data in this section is organized into four subsections, depending on what r
 | [[728]](https://www.erdosproblems.com/728) | Aristotle, GPT-5.2 Pro | 6 Jan, 2026 | 🟢 Full solution (Lean) | 🟡 Pomerance (2014) | 5-6 Jan, 2026 | Yes
 | [[846]](https://www.erdosproblems.com/846) | DeepMind prover agent; OpenAI internal model (independently) | 21-25 Feb, 2026 | 🟢 Full solution (Lean); 🟢 Full solution | 🟡 Reiher, Rödl, and Sales (2024) | 25 Feb, 2026 | No
 | [[851]](https://www.erdosproblems.com/851) | GPT-5.2 Pro | Feb 5, 2026 | 🟢 Full solution (building upon 🟡 Romanoff (1934)) | Matthews (1982); 🟢 Green and Sawhney (unpublished) | 6 Feb, 2026 | Yes
-| [[897]](https://www.erdosproblems.com/897) |  Aristotle, Archivara | 26 Dec, 2025 | 🟢 Full solution (Lean) | 🟢 Wirsing (1981) | 26 Dec, 2025 | Yes
+| [[897]](https://www.erdosproblems.com/897) | Archivara, Aristotle | 26 Dec, 2025 | 🟢 Full solution (Lean) | 🟢 Wirsing (1981) | 26 Dec, 2025 | Yes
 | [[935]](https://www.erdosproblems.com/935) | Aletheia | 1 Feb, 2026 | 🟡 Solution to one part of problem | 🟡 van Doorn (2025) [solution to one part of #367] | 2 Feb, 2026 | Yes
-| [[1026]](https://www.erdosproblems.com/1026)  | Aristotle | 7 Dec, 2025  | 🟢 Full solution (Lean) | 🟢 Tidor, Wang, and Yang (2016) | 8 Dec, 2025 | Only after applying an argument from Seidenberg (1959) 
+| [[1026]](https://www.erdosproblems.com/1026) | Aristotle | 7 Dec, 2025  | 🟢 Full solution (Lean) | 🟢 Tidor, Wang, and Yang (2016) | 8 Dec, 2025 | Only after applying an argument from Seidenberg (1959) 
 | [[1077]](https://www.erdosproblems.com/1077) | Aristotle | 24 Dec, 2025 | 🟡 Trivial counterexample to previous formulation of problem (Lean) | 🟢 Jiang and Longbrake (2025) | 28 Dec, 2025 | No
 | [[1082]](https://www.erdosproblems.com/1082) | DeepMind prover agent | 14 Feb, 2026 | 🟡 Counterexample to one part (Lean) | 🟡 Fishburn (2002) | 25 Feb, 2026 | Yes 
 | [[1089]](https://www.erdosproblems.com/1089) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found | 🟢 Bannai and Bannai (1981) | 1 Feb, 2026 | Yes
@@ -127,21 +127,21 @@ The data in this section is organized into four subsections, depending on what r
 | [[106]](https://www.erdosproblems.com/106) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Halász (1984) |Matched past construction |
 | [[124]](https://www.erdosproblems.com/124) | Gemini Deep Think | 30 Nov, 2025 | 🟡 Aristotle (2025) | 🔴 Did not reproduce a known partial result despite hints 
 | [[198]](https://www.erdosproblems.com/198) | AlphaProof | 2025 |  🟢 Baumgartner (1975) | 🟢 New proof found
-| [[224]](https://www.erdosproblems.com/224) | GPT-5.2 Thinking, Codex | 14 Jan, 2026 | 🟢 Danzer and Grünbaum (1962) | 🟢 New proof found (Lean)
+| [[224]](https://www.erdosproblems.com/224) | Codex, GPT-5.2 Thinking | 14 Jan, 2026 | 🟢 Danzer and Grünbaum (1962) | 🟢 New proof found (Lean)
 | [[264]](https://www.erdosproblems.com/264) | Aristotle | 18 Dec, 2025 | 🟡 Kovač and Tao (2024) | 🟡 New proof of partial result (Lean); 🔴 no progress on remaining open problems
 | [[349]](https://www.erdosproblems.com/349) | GPT-5.2 Thinking | 9 Mar, 2026 | 🟡 van Doorn (2026) | 🟡 Improved partial result
 | [[379]](https://www.erdosproblems.com/379) | Seed Prover 1.5 | 21 Dec, 2025 | 🟢 Cambie, Kovač and Tao (2025) | 🟢 New proof found
 | [[391]](https://www.erdosproblems.com/391) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟢 Alexeev, Conway, Rosenfeld, Sutherland, Tao, Uhr, and Ventello (2025) | 🔴 Did not match past constructions |
-| [[392]](https://www.erdosproblems.com/392) | GPT-5.2 Pro, Aristotle | 31 Dec, 2025 |  🟡 Erdős and Graham (unpublished, 1980) + Cambie (2025) | Unable to reconstruct unpublished proof (which is now believed to be incomplete)
+| [[392]](https://www.erdosproblems.com/392) | Aristotle, GPT-5.2 Pro | 31 Dec, 2025 |  🟡 Erdős and Graham (unpublished, 1980) + Cambie (2025) | Unable to reconstruct unpublished proof (which is now believed to be incomplete)
 | [[488]](https://www.erdosproblems.com/488) | Aristotle | 27 Nov, 2025 | 🟡 Cambie (2025) | 🟡 New disproof of alternate version (Lean)
-| [[493]](https://www.erdosproblems.com/493) | Seed Prover, Aristotle, GPT | 2025 | 🟢 Seamans (2025) | 🟢 New or existing proof found (Lean)
+| [[493]](https://www.erdosproblems.com/493) | Aristotle, GPT, Seed Prover | 2025 | 🟢 Seamans (2025) | 🟢 New or existing proof found (Lean)
 | [[507]](https://www.erdosproblems.com/507) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Friedman (2015) | 🟡 Surpassed some past constructions |
 | [[513]](https://www.erdosproblems.com/513) | GPT-5.2 Thinking | 1 Mar, 2026 | 🟡 He and Tang (2026) | 🟡 Slight improvement to past construction |
-| [[524]](https://www.erdosproblems.com/524) | GPT-5.2, Gemini, Grok | 30 Jan, 2026 | 🟡 Sawhney (2025) | 🟡 Improved bound towards original problem (simultaneous with independent work)
+| [[524]](https://www.erdosproblems.com/524) | Gemini, GPT-5.2, Grok | 30 Jan, 2026 | 🟡 Sawhney (2025) | 🟡 Improved bound towards original problem (simultaneous with independent work)
 | [[679]](https://www.erdosproblems.com/679) | Aristotle | 12 Jan, 2026 | 🟡 DottedCalculator (2025) | 🟡 Improved proof by reducing dependence on prime number theorem
 | [[729]](https://www.erdosproblems.com/729) | Aristotle, GPT-5.2 Pro | 8-10 Jan, 2026 | 🟡 Barreto, GPT-5.2-Pro, Aristotle (2026) [full solution to #728]| 🟢 Full solution (Lean)
 | [[788]](https://www.erdosproblems.com/788) | GPT-5.2 Pro | 20 Jan, 2026 | 🟡 Hunter (2025) | 🟡 New partial result
-| [[848]](https://www.erdosproblems.com/848) | GPT-5.2 Thinking, GPT-5.4 Thinking, Gemini 3.1 Pro | 5-10 Mar, 2026 | 🟢 Sawhney (2025) | 🟢 Derived explicit bound; 🟡 Partial result of variant problem
+| [[848]](https://www.erdosproblems.com/848) | Gemini 3.1 Pro, GPT-5.2 Thinking, GPT-5.4 Thinking | 5-10 Mar, 2026 | 🟢 Sawhney (2025) | 🟢 Derived explicit bound; 🟡 Partial result of variant problem
 | [[868]](https://www.erdosproblems.com/868) | GPT-5.2 multi-agent system | 13 Jan, 2026 | 🟡 Erdős and Nathanson (1989) | 🟡 New partial solution |
 | [[871]](https://www.erdosproblems.com/871) | Claude Opus 4.5, Gemini 3 Pro | 5 Jan, 2026 | 🟡 Erdős and Nathanson (1989) | 🟢 Existing partial result upgraded to full solution (Lean)
 | [[942]](https://www.erdosproblems.com/942) | Gemini | 23 Nov, 2025 | 🟡 Erdős (unpublished, 1976) | 🟡 New proof found
@@ -163,29 +163,29 @@ The data in this section is organized into four subsections, depending on what r
 
 | Problem | Human collaborators | AI tools | Date | Outcome | 
 | ------- | ------------------- | -------- | ---- | ------- |
-| [[347]](https://www.erdosproblems.com/347) | ebarschkis, Wouter van Doorn, jbbaehr22, Bartosz Naskrecki, Terence Tao | GPT, Codex, Aristotle, Claude Opus | 25 Oct, 2025-4 Feb, 2026 | 🟢 Full solution (Lean)
+| [[347]](https://www.erdosproblems.com/347) | ebarschkis, Wouter van Doorn, jbbaehr22, Bartosz Naskrecki, Terence Tao | Aristotle, Claude Opus, Codex, GPT | 25 Oct, 2025-4 Feb, 2026 | 🟢 Full solution (Lean)
 | [[358]](https://www.erdosproblems.com/358) | Nat Sothanaphan | GPT-5.2 Thinking | 13-20 Feb, 2026 | 🔴 Argument with major gaps made |
-| [[367]](https://www.erdosproblems.com/367) | Boris Alexeev, Wouter van Doorn, Terence Tao | Gemini Deep Think, Aristotle | 20-22 Nov, 2025 | 🟡 Partial result
-| [[388]](https://www.erdosproblems.com/388) | MalekZ | GPT-5.4, Gemini, Claude | 12-15 Mar, 2026 | 🔴 Incorrect proof found
-| [[396]](https://www.erdosproblems.com/396) | MalekZ | GPT, Claude, Codex | 15 Mar, 2026 | 🟡 Partial result
+| [[367]](https://www.erdosproblems.com/367) | Boris Alexeev, Wouter van Doorn, Terence Tao | Aristotle, Gemini Deep Think | 20-22 Nov, 2025 | 🟡 Partial result
+| [[388]](https://www.erdosproblems.com/388) | MalekZ | Claude, Gemini, GPT-5.4 | 12-15 Mar, 2026 | 🔴 Incorrect proof found
+| [[396]](https://www.erdosproblems.com/396) | MalekZ | Claude, Codex, GPT | 15 Mar, 2026 | 🟡 Partial result
 | [[401]](https://www.erdosproblems.com/401) | Boris Alexeev, Kevin Barreto, Leeham, Nat Sothanaphan | Aristotle, GPT-5.2 Pro | 10-11 Jan, 2026 | 🟢 Counterexample to alternate formulation; full solution to revised formulation (Lean)
 | [[423]](https://www.erdosproblems.com/423) | Quanyu Tang, Nat Sothanaphan | GPT-5.2 Thinking, GPT-5.4 Thinking | 11-12 Mar, 2026 | 🟡 Partial result
 | [[460]](https://www.erdosproblems.com/460) | Przemek Chojecki | GPT-5.2 | 13 Jan, 2026 | 🟡 Reduction to a simpler problem
 | [[659]](https://www.erdosproblems.com/659) | Benjamin Grayzel | Gemini 3 | 13 Jan, 2026 | 🟢 Full solution (Lean)
 | [[684]](https://www.erdosproblems.com/684) | Quanyu Tang | GPT-5.2 Thinking | 19 Jan, 2026 | 🟡 New partial result |
-| [[686]](https://www.erdosproblems.com/686) | Adenwalla, Stijn Cambie, Wouter van Doorn, Vjeko Kovac, MalekZ, Miklos, Nat Sothanaphan, Quanyu Tang, Terence Tao, vilc | AlphaProof, Seed 2.0 Pro, GPT-5.2 Thinking, GPT-5.4 Thinking, Claude, Gemini Deep Think | 9 Aug, 2025-15 Mar, 2026 | 🟡 Various partial results |
+| [[686]](https://www.erdosproblems.com/686) | Adenwalla, Stijn Cambie, Wouter van Doorn, Vjeko Kovac, MalekZ, Miklos, Nat Sothanaphan, Quanyu Tang, Terence Tao, vilc | AlphaProof, Claude, Gemini Deep Think, GPT-5.2 Thinking, GPT-5.4 Thinking, Seed 2.0 Pro | 9 Aug, 2025-15 Mar, 2026 | 🟡 Various partial results |
 | [[776]](https://www.erdosproblems.com/776) | Yixin He, Quanyu Tang | GPT-5.2 Thinking | 11 Feb, 2026 | 🟡 Partial result |
-| [[848]](https://www.erdosproblems.com/848) | MalekZ | GPT-5.4, Claude Opus 4.6 | 12-15 Mar, 2026 | 🔴 Incorrect proof found
+| [[848]](https://www.erdosproblems.com/848) | MalekZ | Claude Opus 4.6, GPT-5.4 | 12-15 Mar, 2026 | 🔴 Incorrect proof found
 | [[848]](https://www.erdosproblems.com/848) | Mehtaab Sawhney, Mark Sellke | GPT-5 | 12 Oct-20 Nov, 2025 | 🟢 Full solution
-| [[931]](https://www.erdosproblems.com/931) | MalekZ | GPT-5.4, Claude | 12-15 Mar, 2026 | 🟡 Partial result
+| [[931]](https://www.erdosproblems.com/931) | MalekZ | Claude, GPT-5.4 | 12-15 Mar, 2026 | 🟡 Partial result
 | [[943]](https://www.erdosproblems.com/943) | Przemek Chojecki | GPT-5.4 Pro | 3 Feb-18 Mar, 2026 | 🟡 Partial result
 | [[951]](https://www.erdosproblems.com/951) | Nat Sothanaphan | GPT-5.2 Thinking | 28 Jan, 2026 | 🟡 New solution to one formulation of problem
-| [[1026]](https://www.erdosproblems.com/1026)  | Boris Alexeev, Stijn Cambie, Terence Tao, Lawrence Wu | GPT, Aristotle, AlphaEvolve, Gemini | 8 Dec, 2025  | 🟢 Full solution (Lean)
-| [[1038]](https://www.erdosproblems.com/1038) | Junnosuke Koizumi, jspier, Nat Sothanaphan, Terence Tao| GPT-5.2 Thinking, AlphaEvolve | 16 Dec, 2025-Present | 🟡 Partial result
-| [[1039]](https://www.erdosproblems.com/1039) | Houi | Claude Opus 4.6, Aristotle | 6-8 Mar, 2026 | 🟡 Partial result (Lean)
-| [[1095]](https://www.erdosproblems.com/1095) | shtuka | GPT-5.4 Pro, Claude Opus 4.6, Gemini 3.1 Pro | 13 Mar, 2026 | 🟡 Partial result
-| [[1141]](https://www.erdosproblems.com/1141) | Quanyu Tang | GPT-5.2 Thinking, GPT-5.2 Pro | 25 Jan, 2026  | 🟡 Partial result of variant problem |
-| [[1148]](https://www.erdosproblems.com/1148) | Ingo Althöfer, Przemek Chojecki, Wouter van Doorn | GPT-5.2 Thinking, GPT-5.2 Pro, GPT-5.4 Pro, Gemini 3 Pro, Gemini 3.1 Pro | 24 Jan, 2026-16 Mar, 2026 | 🟢 Full solution
+| [[1026]](https://www.erdosproblems.com/1026) | Boris Alexeev, Stijn Cambie, Terence Tao, Lawrence Wu | AlphaEvolve, Aristotle, Gemini, GPT | 8 Dec, 2025  | 🟢 Full solution (Lean)
+| [[1038]](https://www.erdosproblems.com/1038) | jspier, Junnosuke Koizumi, Nat Sothanaphan, Terence Tao | AlphaEvolve, GPT-5.2 Thinking, GPT-5.4 Thinking | 16 Dec, 2025-Present | 🟡 Partial result
+| [[1039]](https://www.erdosproblems.com/1039) | Houi | Aristotle, Claude Opus 4.6 | 6-8 Mar, 2026 | 🟡 Partial result (Lean)
+| [[1095]](https://www.erdosproblems.com/1095) | shtuka | Claude Opus 4.6, Gemini 3.1 Pro, GPT-5.4 Pro | 13 Mar, 2026 | 🟡 Partial result
+| [[1141]](https://www.erdosproblems.com/1141) | Quanyu Tang | GPT-5.2 Pro, GPT-5.2 Thinking | 25 Jan, 2026 | 🟡 Partial result of variant problem |
+| [[1148]](https://www.erdosproblems.com/1148) | Ingo Althöfer, Przemek Chojecki, Wouter van Doorn | Gemini 3 Pro, Gemini 3.1 Pro, GPT-5.2 Pro, GPT-5.2 Thinking, GPT-5.4 Pro | 24 Jan, 2026-16 Mar, 2026 | 🟢 Full solution
 | [[1183]](https://www.erdosproblems.com/1183) | Przemek Chojecki, Quanyu Tang | GPT-5.4 Pro | 18 Mar, 2026  | 🟡 Partial result |
 
 **NOTE**: It is expected that research projects involving significant human input will likely rely upon, or be directly or indirectly inspired by, previous literature on this or related problems; and during the course of literature review (or the refereeing process), it is also not uncommon that other relevant existing literature is brought to light.  In contrast to Sections 1(b) and 1(c), we do not report these (routine) linkages to the literature here, but refer the reader to the discussion pages for the indicated Erdős problem, as well as the writeup of these results, for such connections to the literature.
@@ -209,11 +209,11 @@ The data in this section is organized into four subsections, depending on what r
 | [[214]](https://www.erdosproblems.com/214) | ChatGPT Deep research, Gemini Deep Research | 20 Feb, 2026 | 🟡 Partial results found |
 | [[223]](https://www.erdosproblems.com/223) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[248]](https://www.erdosproblems.com/248) | Gemini Deep Research | 19 Oct, 2025 | No significant results found |
-| [[281]](https://www.erdosproblems.com/281) | ChatGPT Deep research, Gemini Deep Research, Claude | 17 Jan, 2026 | 🔴 Failed to find the two literature results which, when combined, solve the problem |
+| [[281]](https://www.erdosproblems.com/281) | ChatGPT Deep research, Claude, Gemini Deep Research | 17 Jan, 2026 | 🔴 Failed to find the two literature results which, when combined, solve the problem |
 | [[288]](https://www.erdosproblems.com/288) | Claude | 2 Feb, 2026 | No significant results found |
 | [[306]](https://www.erdosproblems.com/306) | GPT-5.2 Thinking | 25 Feb, 2026 | 🟡 Partial results found |
 | [[325]](https://www.erdosproblems.com/325) | ChatGPT Deep research | 9 Mar, 2026 | 🟡 Partial results found |
-| [[330]](https://www.erdosproblems.com/330) | ChatGPT Deep research, Gemini Deep Research, Claude | 19 Dec, 2025 | 🔴 Partial results found (with inaccuracies; did not find literature proof) |
+| [[330]](https://www.erdosproblems.com/330) | ChatGPT Deep research, Claude, Gemini Deep Research | 19 Dec, 2025 | 🔴 Partial results found (with inaccuracies; did not find literature proof) |
 | [[333]](https://www.erdosproblems.com/333) | GPT-5.2 Pro | 25 Dec, 2025 | 🔴 Incorrect proof claimed; did not find literature proof |
 | [[333]](https://www.erdosproblems.com/333) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found
 | [[334]](https://www.erdosproblems.com/334) | Gemini Deep Research | 19 Nov, 2025 | No significant results found |
@@ -235,7 +235,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[519]](https://www.erdosproblems.com/519) | ChatGPT Deep research | 31 Jan, 2026 | No significant results found |
 | [[524]](https://www.erdosproblems.com/524) | GPT-5.2 Pro | 27 Dec, 2025 | 🟡 Partial results found  |
 | [[533]](https://www.erdosproblems.com/533) | GPT | 26 Jan, 2026 | 🟢 Full solution found |
-| [[543]](https://www.erdosproblems.com/543) | ChatGPT Deep research, Gemini Deep Research, Claude | 21 Jan, 2026 | No significant results found
+| [[543]](https://www.erdosproblems.com/543) | ChatGPT Deep research, Claude, Gemini Deep Research | 21 Jan, 2026 | No significant results found
 | [[559]](https://www.erdosproblems.com/559) | ChatGPT Deep research, Gemini Deep Research | 26 Oct, 2025 | 🟡 Partial results found |
 | [[575]](https://www.erdosproblems.com/575) | GPT | 14 Jan, 2026 | 🟡 Paper identifying a misstatement to the problem found |
 | [[591]](https://www.erdosproblems.com/591) | ChatGPT Deep research | 17 Jan, 2026 | 🟢 Full solution found |
@@ -247,7 +247,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[652]](https://www.erdosproblems.com/652) | ChatGPT Deep research | 17 Jan, 2026 | 🔴 Failed to find the literature result that essentially solves the problem |
 | [[652]](https://www.erdosproblems.com/652) | Aletheia | 2 Feb, 2026 | 🟢 Full solution by applying literature results |
 | [[659]](https://www.erdosproblems.com/659) | Gemini Deep Research | 13 Jan, 2026 | 🟡 Partial solution (upgradeable to full solution) found |
-| [[686]](https://www.erdosproblems.com/686) | GPT, Gemini Deep Think, Gemini Deep Research | 18 Oct, 2025 | No significant results found  |
+| [[686]](https://www.erdosproblems.com/686) | Gemini Deep Research, Gemini Deep Think, GPT | 18 Oct, 2025 | No significant results found  |
 | [[689]](https://www.erdosproblems.com/689) | ChatGPT Deep research, Gemini Deep Research | 29 Oct, 2025 | No significant results found |
 | [[672]](https://www.erdosproblems.com/672) | GPT | 7 Jan, 2025 | 🟡 Partial results found |
 | [[700]](https://www.erdosproblems.com/700) | ChatGPT Deep research | 17 Dec, 2025 | No significant results found |
@@ -313,21 +313,21 @@ The data in this section is organized into four subsections, depending on what r
 
 | Problem | Proof to be formalized by | AI tools | Date | Other known proofs |
 | ------- | ------------------------- | -------- | -----| ------------------ |
-| [[16]](https://www.erdosproblems.com/16) | 🟢 Chen (2023) | Gemini 3.1 Pro, Antigravity | 25 Feb, 2026 |
+| [[16]](https://www.erdosproblems.com/16) | 🟢 Chen (2023) | Antigravity, Gemini 3.1 Pro | 25 Feb, 2026 |
 | [[26]](https://www.erdosproblems.com/26) | 🟢 Ruzsa | Aristotle | 28 Dec, 2025 |
-| [[31]](https://www.erdosproblems.com/31) | 🟢 Lorentz (1954), Wouter van Doorn (2025) | GPT, Aristotle | 24 Nov, 2025 |
+| [[31]](https://www.erdosproblems.com/31) | 🟢 Lorentz (1954), Wouter van Doorn (2025) | Aristotle, GPT | 24 Nov, 2025 |
 | [[34]](https://www.erdosproblems.com/34) | 🟢 Konieczny (2015) | Aristotle | 5 Feb, 2026 | 🟢 Hegyvári (1986)
-| [[43]](https://www.erdosproblems.com/43) | 🟡 Barreto (2025) | Claude, Aristotle | 21 Dec, 2025 | 🟢 Ahlswede and Khachatrian (1995) |
-| [[56]](https://www.erdosproblems.com/56) | 🟢 Ahlswede-Khachatrian (1995) | GPT, Aristotle | 25 Nov, 2025 |
-| [[93]](https://www.erdosproblems.com/93) |  🟢 Altman (1963) | Gemini 3 Flash, Gemini 3 Pro, Claude Opus 4.5, Claude Opus 4.6, Numina Lean Agent, Aristotle | 17 Feb, 2026 |
-| [[94]](https://www.erdosproblems.com/94) |  🟢 Lefmann and Thiele (1995) | GPT-5.2 Thinking, Codex; Seed Prover | 15 Jan, 2026 |
-| [[105]](https://www.erdosproblems.com/105) |  🟢 Xichuan (2025) | GPT Pro, Aristotle | 17 Nov, 2025 |
+| [[43]](https://www.erdosproblems.com/43) | 🟡 Barreto (2025) | Aristotle, Claude | 21 Dec, 2025 | 🟢 Ahlswede and Khachatrian (1995) |
+| [[56]](https://www.erdosproblems.com/56) | 🟢 Ahlswede-Khachatrian (1995) | Aristotle, GPT | 25 Nov, 2025 |
+| [[93]](https://www.erdosproblems.com/93) |  🟢 Altman (1963) | Aristotle, Claude Opus 4.5, Claude Opus 4.6, Gemini 3 Flash, Gemini 3 Pro, Numina Lean Agent | 17 Feb, 2026 |
+| [[94]](https://www.erdosproblems.com/94) |  🟢 Lefmann and Thiele (1995) | Codex, GPT-5.2 Thinking; Seed Prover | 15 Jan, 2026 |
+| [[105]](https://www.erdosproblems.com/105) |  🟢 Xichuan (2025) | Aristotle, GPT Pro | 17 Nov, 2025 |
 | [[106]](https://www.erdosproblems.com/106) | 🟡 Baek, Koizumi, and Ueoro (2024) | Aristotle | 10 Dec, 2025 |
-| [[115]](https://www.erdosproblems.com/115) | 🟢 Eremenko and Lempert (1994) | Gemini 3 Flash, Gemini 3.1 Pro, Claude Sonnet 4.6, Claude Opus 4.6, Aristotle, ulam.ai scaffold with Gemini 3 Flash and Gemini 3.1 Pro | 3 Mar, 2026 |
+| [[115]](https://www.erdosproblems.com/115) | 🟢 Eremenko and Lempert (1994) | Aristotle, Claude Opus 4.6, Claude Sonnet 4.6, Gemini 3 Flash, Gemini 3.1 Pro, ulam.ai scaffold with Gemini 3 Flash and Gemini 3.1 Pro | 3 Mar, 2026 |
 | [[134]](https://www.erdosproblems.com/134) | 🟢 Alon | Aristotle | 7 Feb, 2026 |
-| [[154]](https://www.erdosproblems.com/154) | 🟢 Lindström (1998) | GPT, Aristotle | 6 Feb, 2026 |
-| [[189]](https://www.erdosproblems.com/189) |  🟢 Kovač (2023) | Gemini 3 Pro, Aristotle | 17 Dec, 2025 |
-| [[198]](https://www.erdosproblems.com/198) |  🟢 Baumgartner (1975) | GPT, Aristotle | 24 Nov, 2025 |
+| [[154]](https://www.erdosproblems.com/154) | 🟢 Lindström (1998) | Aristotle, GPT | 6 Feb, 2026 |
+| [[189]](https://www.erdosproblems.com/189) |  🟢 Kovač (2023) | Aristotle, Gemini 3 Pro | 17 Dec, 2025 |
+| [[198]](https://www.erdosproblems.com/198) |  🟢 Baumgartner (1975) | Aristotle, GPT | 24 Nov, 2025 |
 | [[199]](https://www.erdosproblems.com/199) |  🟢 Baumgartner (1975) | Aristotle | 24 Feb, 2026 |
 | [[204]](https://www.erdosproblems.com/204) |  🟢 Adenwalla (2025) | Aristotle | 15 Mar, 2026 |
 | [[214]](https://www.erdosproblems.com/214) |  🟢 Juhász (1979) | Aristotle | 2 Mar, 2026 |
@@ -342,18 +342,18 @@ The data in this section is organized into four subsections, depending on what r
 | [[315]](https://www.erdosproblems.com/315) | 🟢 Kamio (2025) | Aristotle | 31 Jan, 2026 | 🟢 Li and Tang (2025)
 | [[331]](https://www.erdosproblems.com/331) | 🟢 Ruzsa | Aristotle | 31 Jan, 2026 | 
 | [[337]](https://www.erdosproblems.com/337) | 🟢 Ruzsa and Turjányi (1985) | Aristotle | 10 Dec, 2025 | 
-| [[350]](https://www.erdosproblems.com/350) | 🟢 Ryavec (1974) | GPT, Aristotle | 25 Nov, 2025 | 
-| [[355]](https://www.erdosproblems.com/355) | 🟢 van Doorn and Kovac (2025) (almost the entirety) | Gemini 3, Aristotle | 30 Jan-13 Mar, 2026 |
+| [[350]](https://www.erdosproblems.com/350) | 🟢 Ryavec (1974) | Aristotle, GPT | 25 Nov, 2025 | 
+| [[355]](https://www.erdosproblems.com/355) | 🟢 van Doorn and Kovac (2025) (almost the entirety) | Aristotle, Gemini 3 | 30 Jan-13 Mar, 2026 |
 | [[363]](https://www.erdosproblems.com/363) | 🟢 Ulas (2005) | Aristotle | 10 Mar, 2026 |
 | [[367]](https://www.erdosproblems.com/367) | 🟡 van Doorn and Tao (2025) | Aristotle | 22 Nov, 2025 |
 | [[368]](https://www.erdosproblems.com/368) | 🟡 Pólya (1918) | Aristotle | 17 Feb, 2026 |
-| [[370]](https://www.erdosproblems.com/370) | 🟢 Steinerberger (2025) | GPT, Aristotle | 24 Nov, 2025 | 
+| [[370]](https://www.erdosproblems.com/370) | 🟢 Steinerberger (2025) | Aristotle, GPT | 24 Nov, 2025 | 
 | [[392]](https://www.erdosproblems.com/392) | 🟢 Tao (2026) | Various | 6 Jan-23 Feb, 2026| 
 | [[399]](https://www.erdosproblems.com/399) | 🟢 Barfield (2025) | Codex | Feb 2026| 
-| [[418]](https://www.erdosproblems.com/418) | 🟢 Browkin and Schinzel (1995) | GPT, Aristotle | 22 Nov, 2025 | 
+| [[418]](https://www.erdosproblems.com/418) | 🟢 Browkin and Schinzel (1995) | Aristotle, GPT | 22 Nov, 2025 | 
 | [[419]](https://www.erdosproblems.com/419) | 🟢 Sawhney (2025) | Aristotle | 31 Jan, 2026 | 
 | [[429]](https://www.erdosproblems.com/429) | 🟢 Weisenberg (2024) | Aristotle | 29 Jan, 2026 |
-| [[433]](https://www.erdosproblems.com/433) | 🟢 Dixmier (1990) | Gemini 3.1 Pro, Gemini 3 Flash, Claude Sonnet 4.6, Project Numina, Aristotle | 24 Feb, 2026 |
+| [[433]](https://www.erdosproblems.com/433) | 🟢 Dixmier (1990) | Aristotle, Claude Sonnet 4.6, Gemini 3 Flash, Gemini 3.1 Pro, Project Numina, | 24 Feb, 2026 |
 | [[434]](https://www.erdosproblems.com/434) | Continued from [433] formalization | Aristotle | 24 Feb, 2026 | 🟢 Kiss (2002)
 | [[435]](https://www.erdosproblems.com/435) | 🟢 Cambie (2025) | Aristotle | 4 Feb, 2026 | 🟢 Hwang and Song (2024), 🟢 Peake (2025)
 | [[443]](https://www.erdosproblems.com/443) | 🟢 Hegyvári (2025) | Aristotle | 4 Feb, 2026 |
@@ -362,22 +362,22 @@ The data in this section is organized into four subsections, depending on what r
 | [[459]](https://www.erdosproblems.com/459) | 🟢 Cambie (2026) | Aristotle | 11 Mar, 2026 | 
 | [[476]](https://www.erdosproblems.com/476) | 🟢 Alon, Nathanson, and Ruzsa (1995) | Aristotle | 31 Dec, 2025 | 🟢 da Silva, Hamiduone (1994)
 | [[480]](https://www.erdosproblems.com/480) | 🟢 Chung and Graham (1984) | Aristotle | 28 Nov, 2025 | 
-| [[481]](https://www.erdosproblems.com/481) | 🟢 Barreto (2025) | Claude, Aristotle | 1 Dec, 2025 | 🟢 Klarner (1982) 
+| [[481]](https://www.erdosproblems.com/481) | 🟢 Barreto (2025) | Aristotle, Claude | 1 Dec, 2025 | 🟢 Klarner (1982) 
 | [[487]](https://www.erdosproblems.com/487) | 🟢 Kleitman (1971) | Aristotle | 16 Feb, 2026 | 
 | [[497]](https://www.erdosproblems.com/497) | 🟢 Kleitman (1969) | Aristotle | 4 Feb, 2026 | 
-| [[498]](https://www.erdosproblems.com/498) | 🟢 Kleitman (1965) | Gemini Flash, Gemini Pro, Claude Opus, Aristotle | Jan 27, 2026 | 
+| [[498]](https://www.erdosproblems.com/498) | 🟢 Kleitman (1965) | Aristotle, Claude Opus, Gemini Flash, Gemini Pro | Jan 27, 2026 | 
 | [[499]](https://www.erdosproblems.com/499) | 🟢 Marcus and Minc (1962) | Aristotle | 29 Nov, 2025 | 
 | [[502]](https://www.erdosproblems.com/502) | 🟢 Petrov and Pohoata (2021) | Aristotle | 2 Feb, 2026 | 🟢 Bannai, Bannai, and Stanton (1983)
 | [[505]](https://www.erdosproblems.com/505) | 🟢 Kahn and Kalai (1993) | Aristotle | 2 Feb, 2026 | 
 | [[537]](https://www.erdosproblems.com/537) | 🟢 Ruzsa | Aristotle | 6 Feb, 2026 | 
-| [[541]](https://www.erdosproblems.com/541) | 🟢 Grynkiewicz (2011) | GPT, Aristotle | 30 Dec, 2025 | 🟢 Gao, Hamidoune, and Wang (2010) 
+| [[541]](https://www.erdosproblems.com/541) | 🟢 Grynkiewicz (2011) | Aristotle, GPT | 30 Dec, 2025 | 🟢 Gao, Hamidoune, and Wang (2010) 
 | [[582]](https://www.erdosproblems.com/582) | 🟢 Folkman (1970) | Aristotle | 5 Feb, 2026 | 
 | [[613]](https://www.erdosproblems.com/613) | 🟢 Pikhurko (2001) | GPT Pro | 4 Nov, 2025 | 
 | [[618]](https://www.erdosproblems.com/618) | 🟢 Alon | Aristotle | 8 Feb, 2026 | 
-| [[645]](https://www.erdosproblems.com/645) | 🟢 Brown and Landman (1999) | GPT, Aristotle | 23 Nov, 2025 |
+| [[645]](https://www.erdosproblems.com/645) | 🟢 Brown and Landman (1999) | Aristotle, GPT | 23 Nov, 2025 |
 | [[646]](https://www.erdosproblems.com/646) | 🟢 Berend (1997) | Aristotle | 27 Feb, 2026 | 
 | [[648]](https://www.erdosproblems.com/648) | 🟢 Cambie (2025) | Aristotle | 4 Feb, 2026 | 
-| [[649]](https://www.erdosproblems.com/649) | 🟢 Tong; Sampaio | GPT, Aristotle | 7 Feb, 2026 | 
+| [[649]](https://www.erdosproblems.com/649) | 🟢 Tong; Sampaio | Aristotle, GPT | 7 Feb, 2026 | 
 | [[650]](https://www.erdosproblems.com/650) | 🟢 He, Li and Tang (2026) | Aristotle | 6-8 Mar, 2026 | 
 | [[659]](https://www.erdosproblems.com/659) | 🟢 Grayzel, Gemini (2026) | Aristotle | 14 Jan, 2025 | 
 | [[666]](https://www.erdosproblems.com/666) | 🟢 Chung (1992), Brouwer, Dejter, and Thomassen (1993) | Aristotle | 6 Feb, 2026 | 
@@ -385,7 +385,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[698]](https://www.erdosproblems.com/698) | 🟢 Bergman (2011) | Aristotle | 16 Jan, 2026 | 
 | [[707]](https://www.erdosproblems.com/707) | 🟢 Hall (1947) | GPT | 23 Nov, 2025 | 🟢 Alexeev and Mixon (2025)
 | [[728]](https://www.erdosproblems.com/728) | 🟢 Pomerance (2026) | Aristotle | 22 Jan, 2026 |
-| [[751]](https://www.erdosproblems.com/751) | 🟢 Bondy and Vince (1998) | GPT-5.2 Thinking, GPT-5.2-Codex | 27 Jan, 2026 |
+| [[751]](https://www.erdosproblems.com/751) | 🟢 Bondy and Vince (1998) | GPT-5.2-Codex, GPT-5.2 Thinking | 27 Jan, 2026 |
 | [[756]](https://www.erdosproblems.com/756) | 🟢 Bhowmick (2024) | Aristotle | 15 Mar, 2026 |
 | [[762]](https://www.erdosproblems.com/762) | 🟢 Steiner (2024) | Aristotle, GPT | 8 Feb, 2026 |
 | [[785]](https://www.erdosproblems.com/785) | 🟡 Narkiewicz (1959/60) + 🟢 Ruzsa (2015) | Aristotle | 6 Mar, 2026 | 🟢 Sárközy-Szemerédi (1994) and Chen-Fang (2015)
@@ -393,15 +393,15 @@ The data in this section is organized into four subsections, depending on what r
 | [[794]](https://www.erdosproblems.com/794) | 🟢 Harris (2025) | Aristotle | 5 Feb, 2026 |
 | [[835]](https://www.erdosproblems.com/835) | 🟡 Likely folklore | AlphaProof | 26 Dec, 2025 |
 | [[845]](https://www.erdosproblems.com/845) | 🟢 van Doorn and Everts (2025) | Aristotle | 8 Jan, 2026 (one form of result), 21 Jan, 2026 (second form) |
-| [[848]](https://www.erdosproblems.com/848) | 🟢 Sawhney (2025) | Claude, GPT-5.2, Aristotle | 28 Jan, 2026 |
+| [[848]](https://www.erdosproblems.com/848) | 🟢 Sawhney (2025) | Aristotle, Claude, GPT-5.2 | 28 Jan, 2026 |
 | [[862]](https://www.erdosproblems.com/862) | 🟢 Saxton and Thomason (2015) | Aristotle | 21 Jan, 2026 |
 | [[897]](https://www.erdosproblems.com/897) | 🟢 Erdős and Wirsing (1975) | Aristotle | 27 Nov, 2025 | 
-| [[898]](https://www.erdosproblems.com/898) | 🟢 Barrow and Mordell (1937) | Gemini 3 Flash, Aristotle | 28 Jan, 2026 | 
+| [[898]](https://www.erdosproblems.com/898) | 🟢 Barrow and Mordell (1937) | Aristotle, Gemini 3 Flash | 28 Jan, 2026 | 
 | [[947]](https://www.erdosproblems.com/947) | 🟢 Mirsky and Newman + Davenport and Rado | Aristotle, GPT | 2 Feb, 2026 |
 | [[958]](https://www.erdosproblems.com/958) | 🟢 Clemen, Dumitrescu, and Liu (2025) | Bytedance Seed AI4Math | 2025 | 
-| [[964]](https://www.erdosproblems.com/964) | 🟢 Eberhard (2025) | Aristotle, Gemini, Antigravity | 14 Feb, 2026 | 
+| [[964]](https://www.erdosproblems.com/964) | 🟢 Eberhard (2025) | Antigravity, Aristotle, Gemini | 14 Feb, 2026 | 
 | [[967]](https://www.erdosproblems.com/967) | 🟢 Yip (2025) | Aristotle | 19 Dec, 2025 | 
-| [[1000]](https://www.erdosproblems.com/1000) | 🟢 Haight | GPT, Aristotle | 28 Dec, 2025 | 
+| [[1000]](https://www.erdosproblems.com/1000) | 🟢 Haight | Aristotle, GPT | 28 Dec, 2025 | 
 | [[1007]](https://www.erdosproblems.com/1007) | 🟢 House (2013) | Aristotle | 19 Jan, 2026 | 
 | [[1008]](https://www.erdosproblems.com/1008) | 🟢 Conlon, Fox and Sudakov (2014) | Aristotle | 17 Jan, 2026 | 
 | [[1022]](https://www.erdosproblems.com/1022) | 🟢 KoishiChan (2025) | Aristotle | 22 Jan, 2026 | 
@@ -411,12 +411,12 @@ The data in this section is organized into four subsections, depending on what r
 | [[1036]](https://www.erdosproblems.com/1036) | 🟢 Shelah (1998) | Aristotle | 20 Jan, 2026 | 
 | [[1037]](https://www.erdosproblems.com/1037) | 🟢 Cambie, Chan, and Hunter (2025) | Aristotle | 19 Jan, 2026 | 
 | [[1048]](https://www.erdosproblems.com/1048) | 🟢 Pommerenke (1961) | Aristotle | 27 Jan, 2026 | 
-| [[1067]](https://www.erdosproblems.com/1067) | 🟢 Bowler and Pitz (2024) | Aristotle, Aleph Prover | 28 Jan, 2026 | 
-| [[1071]](https://www.erdosproblems.com/1071) | 🟢 Danzer; Alexeev (2026) | Aristotle, Aleph Prover, GPT | Feb 12, 2026; 29 Jan, 2026 |
+| [[1067]](https://www.erdosproblems.com/1067) | 🟢 Bowler and Pitz (2024) | Aleph Prover, Aristotle | 28 Jan, 2026 | 
+| [[1071]](https://www.erdosproblems.com/1071) | 🟢 Danzer; Alexeev (2026) | Aleph Prover, Aristotle, GPT | Feb 12, 2026; 29 Jan, 2026 |
 | [[1080]](https://www.erdosproblems.com/1080) | 🟢 De Caen and Székely (1992) | Aristotle | 28 Dec, 2025 |
 | [[1102]](https://www.erdosproblems.com/1102) | 🟢 van Doorn and Tao (2025) | Aristotle | 23 Feb, 2026 |
 | [[1126]](https://www.erdosproblems.com/1126) | 🟢 de Bruijn (1966) | Aristotle | 27 Feb, 2026 |
-| [[1148]](https://www.erdosproblems.com/1148) | 🟢 Chojecki (2026) | GPT-5.4, Gemini 3.1, Claude Opus 4.6, UlamAI Prover | 17 Mar, 2026 |
+| [[1148]](https://www.erdosproblems.com/1148) | 🟢 Chojecki (2026) | Claude Opus 4.6, Gemini 3.1, GPT-5.4, UlamAI Prover | 17 Mar, 2026 |
 
 For a general discussion of how such problems have been formalized by AI tools, see [this blog post of Boris Alexeev](https://xenaproject.wordpress.com/2025/12/05/formalization-of-erdos-problems/) from 5 December, 2025.
 
@@ -425,7 +425,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | Problem | Result | Date | AI tools | Nature of tool use | 
 | ------- | ------ | ---- | -------- | ------------------ |
 | [[69]](https://www.erdosproblems.com/69), [[248]](https://www.erdosproblems.com/248), [[946]](https://www.erdosproblems.com/946) | 🟢🟢🟡 Tao and Teravainen | 1 Dec, 2025 | GPT | Numerics and image generation
-| [[114]](https://www.erdosproblems.com/114) | 🟡 Tao | 13 Dec, 2025 | Gemini, AlphaEvolve | Initial numerics, code and image generation
+| [[114]](https://www.erdosproblems.com/114) | 🟡 Tao | 13 Dec, 2025 | AlphaEvolve, Gemini | Initial numerics, code and image generation
 | [[513]](https://www.erdosproblems.com/513) | 🟡 He and Tang | 12 Feb, 2026 | GPT-5.2 Pro | Code generation
 | [[682]](https://www.erdosproblems.com/682) | 🟢 Gafni and Tao | 8 Aug, 2025 | GPT | Initial code generation
 | [[1153]](https://www.erdosproblems.com/1153) | 🟢 Tao | 27 Feb, 2026 | Gemini | Initial code generation
@@ -462,7 +462,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[783]](https://www.erdosproblems.com/783) | 4 Feb, 2026 | AlphaEvolve | Computational exploration
 | [[860]](https://www.erdosproblems.com/860) | 16 Jan, 2026 | Claude Opus 4.5 | OEIS sequence location
 | [[872]](https://www.erdosproblems.com/872) | 11 Jan, 2026 | GPT | OEIS sequence generation
-| [[993]](https://www.erdosproblems.com/993) | 15 Feb-12 Mar, 2026 | Claude Opus 4.6, GPT-5.2 Pro, GPT-5.3-Codex, Gemini 3 Pro | Exhaustive computational verification and exploration |
+| [[993]](https://www.erdosproblems.com/993) | 15 Feb-12 Mar, 2026 | Claude Opus 4.6, Gemini 3 Pro, GPT-5.2 Pro, GPT-5.3-Codex | Exhaustive computational verification and exploration |
 | [[1044]](https://www.erdosproblems.com/1044) | 5 Jan, 2026 | GPT-5.2 Pro | Computational exploration
 
 **NOTE**: Only explorations which materially helped a research project on the problem in question are recorded in this table.
