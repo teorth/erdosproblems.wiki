@@ -458,6 +458,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[43]](https://www.erdosproblems.com/43) | 20 Jan, 2026 | Grok | Computational verification and exploration
 | [[271]](https://www.erdosproblems.com/271) | 11 Jan, 2026 | Unspecified | OEIS sequence generation
 | [[334]](https://www.erdosproblems.com/334) | 3 Mar, 2026 | Unspecified | OEIS sequence generation
+| [[396]](https://www.erdosproblems.com/396) | 23 Mar, 2026 | Claude Opus 4.6, Gemini 3.1 Deep Think, GPT-5.4 Pro | OEIS sequence generation
 | [[513]](https://www.erdosproblems.com/513) | 12 Feb, 2026 | GPT-5.2 Pro | Computational exploration
 | [[650]](https://www.erdosproblems.com/650) | 7 Mar, 2026 | AlphaEvolve | Optimal construction found numerically
 | [[684]](https://www.erdosproblems.com/684) | 20 Jan, 2026 | GPT | Computational exploration
