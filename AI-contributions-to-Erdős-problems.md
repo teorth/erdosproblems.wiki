@@ -450,7 +450,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 **NOTE**: Uses of AI to perform minor edits (such as spelling or grammar fixes), translate from one language to another, extract or reformat data, or summarize an existing document, are not recorded here. The standard here is that the AI-generated revision or critique generated substantive mathematical contributions to the argument, for instance by identifying gaps, simplifying proofs, or strengthening the results.
 
-## 2(e).  AI tools used to perform numerical exploration
+## 2(e).  AI tools used to perform numerical computation
 
 | Problem | Date | AI tools | Nature of tool use | 
 | ------- | --- | --------- | ------------------ |
@@ -469,7 +469,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[993]](https://www.erdosproblems.com/993) | 15 Feb-12 Mar, 2026 | Claude Opus 4.6, Gemini 3 Pro, GPT-5.2 Pro, GPT-5.3-Codex | Exhaustive computational verification and exploration |
 | [[1044]](https://www.erdosproblems.com/1044) | 5 Jan, 2026 | GPT-5.2 Pro | Computational exploration
 
-**NOTE**: Only explorations which materially helped a research project on the problem in question are recorded in this table.
+**NOTE**: Only computation which materially helped a research project on the problem in question are recorded in this table.
 
 # 3. Pending assessment
 
