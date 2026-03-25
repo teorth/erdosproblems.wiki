@@ -477,6 +477,6 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | A | B | C | D | E | F |
 | ------- | - | - | - | - | - | - |
-| [[1041]](https://www.erdosproblems.com/1041) | shtuka | Claude Opus 4.6, Gemini 3.1 Pro, GPT-5.4 | 17-24 Mar, 2026 | 🟢 Full solution, waiting for others to assess
+| [[1041]](https://www.erdosproblems.com/1041) | shtuka | Claude Opus 4.6, Gemini 3.1 Pro, GPT-5.4 | 17-24 Mar, 2026 | Major gaps?
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
