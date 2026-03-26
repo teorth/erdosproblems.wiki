@@ -186,6 +186,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[1026]](https://www.erdosproblems.com/1026) | Boris Alexeev, Stijn Cambie, Terence Tao, Lawrence Wu | AlphaEvolve, Aristotle, Gemini, GPT | 8 Dec, 2025  | 🟢 Full solution (Lean)
 | [[1038]](https://www.erdosproblems.com/1038) | jspier, Junnosuke Koizumi, Nat Sothanaphan, Terence Tao | AlphaEvolve, GPT-5.2 Thinking, GPT-5.4 Thinking | 16 Dec, 2025-19 Mar, 2026 | 🟡 Partial result
 | [[1039]](https://www.erdosproblems.com/1039) | Houi | Aristotle, Claude Opus 4.6 | 6-8 Mar, 2026 | 🟡 Partial result (Lean)
+| [[1041]](https://www.erdosproblems.com/1041) | shtuka | Claude Opus 4.6, Gemini 3.1 Pro, GPT-5.4 | 17-24 Mar, 2026 | 🔴 Argument with major gaps made
 | [[1095]](https://www.erdosproblems.com/1095) | shtuka | Claude Opus 4.6, Gemini 3.1 Pro, GPT-5.4 Pro | 13 Mar, 2026 | 🟡 Partial result
 | [[1132]](https://www.erdosproblems.com/1132) | Terence Tao | AlphaEvolve, Claude, Gemini Pro, GPT-5.4 Pro | 2 Feb-24 Mar, 2026 | 🟡 Partial result
 | [[1141]](https://www.erdosproblems.com/1141) | Quanyu Tang | GPT-5.2 Pro, GPT-5.2 Thinking | 25 Jan, 2026 | 🟡 Partial result of variant problem |
@@ -477,6 +478,6 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | A | B | C | D | E | F |
 | ------- | - | - | - | - | - | - |
-| [[1041]](https://www.erdosproblems.com/1041) | shtuka | Claude Opus 4.6, Gemini 3.1 Pro, GPT-5.4 | 17-24 Mar, 2026 | 🔴 Argument with major gaps made, unless later fixed
+| None
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
