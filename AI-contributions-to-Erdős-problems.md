@@ -478,6 +478,6 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | A | B | C | D | E | F |
 | ------- | - | - | - | - | - | - |
-| None
+| [[369]](https://www.erdosproblems.com/369) | Sky Yang | GPT | 26 Mar, 2026 | 🟡 Partial result?
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
