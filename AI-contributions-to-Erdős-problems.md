@@ -168,6 +168,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[347]](https://www.erdosproblems.com/347) | ebarschkis, Wouter van Doorn, jbbaehr22, Bartosz Naskrecki, Terence Tao | Aristotle, Claude Opus, Codex, GPT | 25 Oct, 2025-4 Feb, 2026 | 🟢 Full solution (Lean)
 | [[358]](https://www.erdosproblems.com/358) | Nat Sothanaphan | GPT-5.2 Thinking | 13-20 Feb, 2026 | 🔴 Argument with major gaps made |
 | [[367]](https://www.erdosproblems.com/367) | Boris Alexeev, Wouter van Doorn, Terence Tao | Aristotle, Gemini Deep Think | 20-22 Nov, 2025 | 🟡 Partial result
+| [[369]](https://www.erdosproblems.com/369) | Sky Yang | GPT | 26 Mar, 2026 | 🟢 Full solution (Lean)
 | [[388]](https://www.erdosproblems.com/388) | MalekZ | Claude, Gemini, GPT-5.4 | 12-15 Mar, 2026 | 🔴 Incorrect proof found
 | [[396]](https://www.erdosproblems.com/396) | MalekZ | Claude, Codex, GPT | 15 Mar, 2026 | 🟡 Partial result
 | [[401]](https://www.erdosproblems.com/401) | Boris Alexeev, Kevin Barreto, Leeham, Nat Sothanaphan | Aristotle, GPT-5.2 Pro | 10-11 Jan, 2026 | 🟢 Counterexample to alternate formulation; full solution to revised formulation (Lean)
@@ -353,6 +354,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[363]](https://www.erdosproblems.com/363) | 🟢 Ulas (2005) | Aristotle | 10 Mar, 2026 |
 | [[367]](https://www.erdosproblems.com/367) | 🟡 van Doorn and Tao (2025) | Aristotle | 22 Nov, 2025 |
 | [[368]](https://www.erdosproblems.com/368) | 🟡 Pólya (1918) | Aristotle | 17 Feb, 2026 |
+| [[369]](https://www.erdosproblems.com/369) | 🟢 Yang and GPT (2026) | Aristotle | 27 Mar, 2026 |
 | [[370]](https://www.erdosproblems.com/370) | 🟢 Steinerberger (2025) | Aristotle, GPT | 24 Nov, 2025 | 
 | [[392]](https://www.erdosproblems.com/392) | 🟢 Tao (2026) | Various | 6 Jan-23 Feb, 2026| 
 | [[399]](https://www.erdosproblems.com/399) | 🟢 Barfield (2025) | Codex | Feb 2026| 
@@ -478,6 +480,6 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | A | B | C | D | E | F |
 | ------- | - | - | - | - | - | - |
-| [[369]](https://www.erdosproblems.com/369) | Sky Yang | GPT | 26 Mar, 2026 | 🟡 Partial result?
+| None
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
