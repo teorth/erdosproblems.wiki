@@ -244,6 +244,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[533]](https://www.erdosproblems.com/533) | GPT | 26 Jan, 2026 | 🟢 Full solution found |
 | [[543]](https://www.erdosproblems.com/543) | ChatGPT Deep research, Claude, Gemini Deep Research | 21 Jan, 2026 | No significant results found
 | [[559]](https://www.erdosproblems.com/559) | ChatGPT Deep research, Gemini Deep Research | 26 Oct, 2025 | 🟡 Partial results found |
+| [[574]](https://www.erdosproblems.com/574) | GPT-5.4 Pro | 28 Mar, 2026 | 🟢 Full solution found |
 | [[575]](https://www.erdosproblems.com/575) | GPT | 14 Jan, 2026 | 🟡 Paper identifying a misstatement to the problem found |
 | [[591]](https://www.erdosproblems.com/591) | ChatGPT Deep research | 17 Jan, 2026 | 🟢 Full solution found |
 | [[591]](https://www.erdosproblems.com/591) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found
