@@ -334,6 +334,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[106]](https://www.erdosproblems.com/106) | 🟡 Baek, Koizumi, and Ueoro (2024) | Aristotle | 10 Dec, 2025 |
 | [[115]](https://www.erdosproblems.com/115) | 🟢 Eremenko and Lempert (1994) | Aristotle, Claude Opus 4.6, Claude Sonnet 4.6, Gemini 3 Flash, Gemini 3.1 Pro, ulam.ai scaffold with Gemini 3 Flash and Gemini 3.1 Pro | 3 Mar, 2026 |
 | [[134]](https://www.erdosproblems.com/134) | 🟢 Alon | Aristotle | 7 Feb, 2026 |
+| [[150]](https://www.erdosproblems.com/150) | 🟢 Bradač (2024) | Aristotle | 31 Mar, 2026 |
 | [[154]](https://www.erdosproblems.com/154) | 🟢 Lindström (1998) | Aristotle, GPT | 6 Feb, 2026 |
 | [[189]](https://www.erdosproblems.com/189) |  🟢 Kovač (2023) | Aristotle, Gemini 3 Pro | 17 Dec, 2025 |
 | [[198]](https://www.erdosproblems.com/198) |  🟢 Baumgartner (1975) | Aristotle, GPT | 24 Nov, 2025 |
