@@ -417,7 +417,8 @@ The data in this section is organized into four subsections, depending on what r
 | [[947]](https://www.erdosproblems.com/947) | 🟢 Mirsky and Newman + Davenport and Rado | Aristotle, GPT | 2 Feb, 2026 |
 | [[958]](https://www.erdosproblems.com/958) | 🟢 Clemen, Dumitrescu, and Liu (2025) | Bytedance Seed AI4Math | 2025 | 
 | [[964]](https://www.erdosproblems.com/964) | 🟢 Eberhard (2025) | Antigravity, Aristotle, Gemini | 14 Feb, 2026 | 
-| [[967]](https://www.erdosproblems.com/967) | 🟢 Yip (2025) | Aristotle | 19 Dec, 2025 | 
+| [[967]](https://www.erdosproblems.com/967) | 🟢 Yip (2025) | Aristotle | 19 Dec, 2025 |
+| [[997]](https://www.erdosproblems.com/997) | 🟢 OpenAI internal model (2026) | Aristotle | 1 Apr, 2026 |
 | [[1000]](https://www.erdosproblems.com/1000) | 🟢 Haight | Aristotle, GPT | 28 Dec, 2025 | 
 | [[1007]](https://www.erdosproblems.com/1007) | 🟢 House (2013) | Aristotle | 19 Jan, 2026 | 
 | [[1008]](https://www.erdosproblems.com/1008) | 🟢 Conlon, Fox and Sudakov (2014) | Aristotle | 17 Jan, 2026 | 
