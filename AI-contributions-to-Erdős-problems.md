@@ -355,6 +355,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[283]](https://www.erdosproblems.com/283) | 🟡 van Doorn (2025) | Aristotle | 28 Mar, 2026 |
 | [[290]](https://www.erdosproblems.com/290) |  🟢 van Doorn (2024) | Aristotle | 14 Jan, 2026 |
 | [[303]](https://www.erdosproblems.com/303) |  🟢 Brown and Rödl (1991) | Seed Prover | 21 Dec, 2025 |
+| [[314]](https://www.erdosproblems.com/314) | 🟢 Lim and Steinerberger (2024) | Aristotle | 1 Apr, 2026 |
 | [[315]](https://www.erdosproblems.com/315) | 🟢 Kamio (2025) | Aristotle | 31 Jan, 2026 | 🟢 Li and Tang (2025)
 | [[331]](https://www.erdosproblems.com/331) | 🟢 Ruzsa | Aristotle | 31 Jan, 2026 | 
 | [[337]](https://www.erdosproblems.com/337) | 🟢 Ruzsa and Turjányi (1985) | Aristotle | 10 Dec, 2025 | 
