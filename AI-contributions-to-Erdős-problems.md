@@ -487,6 +487,6 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 | Problem | A | B | C | D | E | F |
 | ------- | - | - | - | - | - | - |
-| None
+| [[997]](https://www.erdosproblems.com/997) | OpenAI internal model | 31 Mar, 2026 | 🟢 Full solution, wait for literature
 
 **NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
