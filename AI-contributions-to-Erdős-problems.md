@@ -400,7 +400,8 @@ The data in this section is organized into four subsections, depending on what r
 | [[650]](https://www.erdosproblems.com/650) | 🟢 He, Li and Tang (2026) | Aristotle | 6-8 Mar, 2026 | 
 | [[659]](https://www.erdosproblems.com/659) | 🟢 Grayzel, Gemini (2026) | Aristotle | 14 Jan, 2025 | 
 | [[666]](https://www.erdosproblems.com/666) | 🟢 Chung (1992), Brouwer, Dejter, and Thomassen (1993) | Aristotle | 6 Feb, 2026 | 
-| [[678]](https://www.erdosproblems.com/678) | 🟢 Cambie (2025) | Aristotle | 7 Jan, 2026 | 
+| [[678]](https://www.erdosproblems.com/678) | 🟢 Cambie (2025) | Aristotle | 7 Jan, 2026 |
+| [[692]](https://www.erdosproblems.com/692) | 🟢 Cambie (2025) | Aristotle | 2 Apr, 2026 |
 | [[698]](https://www.erdosproblems.com/698) | 🟢 Bergman (2011) | Aristotle | 16 Jan, 2026 | 
 | [[707]](https://www.erdosproblems.com/707) | 🟢 Hall (1947) | GPT | 23 Nov, 2025 | 🟢 Alexeev and Mixon (2025)
 | [[728]](https://www.erdosproblems.com/728) | 🟢 Pomerance (2026) | Aristotle | 22 Jan, 2026 |
