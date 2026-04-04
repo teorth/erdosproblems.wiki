@@ -106,6 +106,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[397]](https://www.erdosproblems.com/397) | Aristotle, GPT-5.2 Pro | 10 Jan, 2026 | 🟢 Full solution (Lean) | 🟡 Elkies (2013); 🟢 China TST competition (2012) | 10 Jan, 2026; 14 Jan, 2026 | No (Elkies); Yes (TST)
 | [[397]](https://www.erdosproblems.com/397) | Aletheia | 2 Feb, 2026 | 🟢 Full solution (Lean) | 🟡 Elkies (2013); 🟢 China TST competition (2012) | 10 Jan, 2026; 14 Jan, 2026 | No (Elkies); Yes (TST)
 | [[543]](https://www.erdosproblems.com/543) | GPT-5.2 Pro | 21 Jan, 2026 | 🟢 Full solution | 🟡 Erdős and Hall (1977) | 26 Jan, 2026 | Yes
+| [[629]](https://www.erdosproblems.com/629) | Gemini 3.1 Pro, GPT-5.4 Thinking | 4 Apr, 2026 | 🟡 Partial result | 🟡 Erdős (1964) + Erdős, Rubin, and Taylor (1980) | 4 Apr, 2026 | Yes
 | [[635]](https://www.erdosproblems.com/635) | Aristotle, GPT-5.2 Pro | 30 Jan, 2026 | 🟡 Solution to one part of problem (Lean) | 🟡 Elliott (1979) [reduces one part of a problem to a much simpler one] | 30 Jan, 2026 | Yes (for a large portion of the proof)
 | [[650]](https://www.erdosproblems.com/650) | GPT-5.4 Pro | 6-7 Mar, 2026 | 🟢 Full solution (stronger than literature) | 🟢 Erdős and Selfridge (1978) | 7 Mar, 2026 | No
 | [[659]](https://www.erdosproblems.com/659) | Aletheia | 2 Feb, 2026 | 🟢 Full solution | 🟡 Sheffer and Lund (2014); 🟢 Grayzel (2026) | 2 Feb, 2026; 14 Jan, 2026 | Yes
@@ -130,7 +131,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[43]](https://www.erdosproblems.com/43) | Aristotle | 4 Dec, 2025 |  🟡 Barreto (2025) | 🟡 New proof of partial result (Lean)
 | [[52]](https://www.erdosproblems.com/52) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Bloom (2025) | 🔴 Did not match past constructions |
 | [[67]](https://www.erdosproblems.com/67) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Konev and Lisitsa (2015) | 🔴 Did not match past constructions |
-| [[106]](https://www.erdosproblems.com/106) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Halász (1984) |Matched past construction |
+| [[106]](https://www.erdosproblems.com/106) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Halász (1984) | Matched past construction |
 | [[124]](https://www.erdosproblems.com/124) | Gemini Deep Think | 30 Nov, 2025 | 🟡 Aristotle (2025) | 🔴 Did not reproduce a known partial result despite hints 
 | [[198]](https://www.erdosproblems.com/198) | AlphaProof | 2025 |  🟢 Baumgartner (1975) | 🟢 New proof found
 | [[224]](https://www.erdosproblems.com/224) | Codex, GPT-5.2 Thinking | 14 Jan, 2026 | 🟢 Danzer and Grünbaum (1962) | 🟢 New proof found (Lean)
