@@ -354,6 +354,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[221]](https://www.erdosproblems.com/221) |  🟢 Ruzsa (1972) + van Doorn (2025) | Aristotle | 31 Jan, 2026 |
 | [[226]](https://www.erdosproblems.com/226) |  🟢 Sato and Rankin (1974) | Aristotle | 29 Dec, 2025 | 🟢 Barth and Schneider (1970)
 | [[229]](https://www.erdosproblems.com/229) |  🟢 Barth and Schneider (1972) | Aristotle | 28 Dec, 2025 |
+| [[237]](https://www.erdosproblems.com/237) |  🟢 Chen and Ding (2022) | Aristotle | 4 Apr, 2026 |
 | [[246]](https://www.erdosproblems.com/246) |  🟢 Birch (1959) | Aristotle | 28 Dec, 2025 |
 | [[275]](https://www.erdosproblems.com/275) |  🟢 Balister, Bollobas, Morris, Sahasrabudhe, and Tiba (2020) | Aristotle | 20 Jan, 2026 |
 | [[281]](https://www.erdosproblems.com/281) |  🟢 GPT-5.2 Pro (2026) | Aristotle, Gemini 3 Flash | 19 Jan, 2026 |
