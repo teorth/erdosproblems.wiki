@@ -127,7 +127,7 @@ The data in this section is organized into four subsections, depending on what r
 
 | Problem | AI tools | Date | Literature result | Outcome |  
 | ------- | -------- | ---- | ----------------- | ------- |
-| [[26]](https://www.erdosproblems.com/26) | DeepMind prover agent | 6 Apr, 2026 | 🟢 Ruzsa | 🟢 Proof of stronger result found
+| [[26]](https://www.erdosproblems.com/26) | DeepMind prover agent | 6 Apr, 2026 | 🟢 Ruzsa | 🟢 Solution to stronger problem
 | [[36]](https://www.erdosproblems.com/36) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Haugland (2016) | 🟡 Slight improvement to past construction |
 | [[43]](https://www.erdosproblems.com/43) | Aristotle | 4 Dec, 2025 |  🟡 Barreto (2025) | 🟡 New proof of partial result (Lean)
 | [[52]](https://www.erdosproblems.com/52) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Bloom (2025) | 🔴 Did not match past constructions |
@@ -141,7 +141,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[379]](https://www.erdosproblems.com/379) | Seed Prover 1.5 | 21 Dec, 2025 | 🟢 Cambie, Kovač and Tao (2025) | 🟢 New proof found
 | [[391]](https://www.erdosproblems.com/391) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟢 Alexeev, Conway, Rosenfeld, Sutherland, Tao, Uhr, and Ventello (2025) | 🔴 Did not match past constructions |
 | [[392]](https://www.erdosproblems.com/392) | Aristotle, GPT-5.2 Pro | 31 Dec, 2025 |  🟡 Erdős and Graham (unpublished, 1980) + Cambie (2025) | Unable to reconstruct unpublished proof (which is now believed to be incomplete)
-| [[488]](https://www.erdosproblems.com/488) | Aristotle | 27 Nov, 2025 | 🟡 Cambie (2025) | 🟡 New disproof of alternate version (Lean)
+| [[488]](https://www.erdosproblems.com/488) | Aristotle | 27 Nov, 2025 | 🟡 Cambie (2025) | 🟡 New solution to variant problem (Lean)
 | [[493]](https://www.erdosproblems.com/493) | Aristotle, GPT, Seed Prover | 2025 | 🟢 Seamans (2025) | 🟢 New or existing proof found (Lean)
 | [[507]](https://www.erdosproblems.com/507) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Friedman (2015) | 🟡 Surpassed some past constructions |
 | [[513]](https://www.erdosproblems.com/513) | GPT-5.2 Thinking | 1 Mar, 2026 | 🟡 He and Tang (2026) | 🟡 Slight improvement to past construction |
@@ -162,7 +162,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[1047]](https://www.erdosproblems.com/1047) | Aristotle | 21 Jan, 2026 |  🟢 Goodman (1966) | 🟢 New proof found (Lean)
 | [[1048]](https://www.erdosproblems.com/1048) | Aristotle | 28 Jan, 2026 |  🟢 Pommerenke (1961) | 🟢 Proof found (Lean), which is a specific case of Pommerenke
 | [[1090]](https://www.erdosproblems.com/1090) | Aristotle, Gemini 3 Flash | 27 Feb, 2026 |  🟢 Graham and Selfridge (unpublished, ~1975) | 🟢 Proof found (Lean)
-| [[1095]](https://www.erdosproblems.com/1095) | Aristotle | 30 Dec, 2025 |  🟡 Ecklund, Erdős, and Selfridge (1975) | 🟡 New proof of (slightly weaker) partial result found (Lean); 🔴 no progress on remaining open problems
+| [[1095]](https://www.erdosproblems.com/1095) | Aristotle | 30 Dec, 2025 |  🟡 Ecklund, Erdős, and Selfridge (1975) | 🟡 New proof of (slightly weaker) partial result (Lean); 🔴 no progress on remaining open problems
 | [[1097]](https://www.erdosproblems.com/1097) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 |🟡 Lemm (2015) | 🟡 Slight improvement to past construction |
 
 **NOTE**: For the problems in this section, an existing result in the literature may have been provided as input to an autonomous AI tool, which in some (though not all) cases was able to obtain alternate proofs or improved results.  As indicated in the table, the existing result that was inputted could be either human-generated, AI-generated, or some combination of both.  In some cases, the prior literature was not explicitly given to the tool, but (as in Section 1(b)) it is possible that this literature was included its training data. The exact nature of the interaction with the prior literature varies from problem to problem, and readers are encouraged to visit the problem page on the Erdős problem web site to find out more details about each such instance.
