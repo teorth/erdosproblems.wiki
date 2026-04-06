@@ -127,6 +127,7 @@ The data in this section is organized into four subsections, depending on what r
 
 | Problem | AI tools | Date | Literature result | Outcome |  
 | ------- | -------- | ---- | ----------------- | ------- |
+| [[26]](https://www.erdosproblems.com/26) | DeepMind prover agent | 6 Apr, 2026 | 🟢 Ruzsa | 🟢 Proof of stronger result found
 | [[36]](https://www.erdosproblems.com/36) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Haugland (2016) | 🟡 Slight improvement to past construction |
 | [[43]](https://www.erdosproblems.com/43) | Aristotle | 4 Dec, 2025 |  🟡 Barreto (2025) | 🟡 New proof of partial result (Lean)
 | [[52]](https://www.erdosproblems.com/52) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Bloom (2025) | 🔴 Did not match past constructions |
