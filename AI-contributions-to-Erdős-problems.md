@@ -423,6 +423,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[845]](https://www.erdosproblems.com/845) | 🟢 van Doorn and Everts (2025) | Aristotle | 8 Jan, 2026 (one form of result), 21 Jan, 2026 (second form) |
 | [[848]](https://www.erdosproblems.com/848) | 🟢 Sawhney (2025) | Aristotle, Claude, GPT-5.2 | 28 Jan, 2026 |
 | [[862]](https://www.erdosproblems.com/862) | 🟢 Saxton and Thomason (2015) | Aristotle | 21 Jan, 2026 |
+| [[867]](https://www.erdosproblems.com/867) | 🟢 Freud (1993) | Aristotle | 7 Apr, 2026 |
 | [[897]](https://www.erdosproblems.com/897) | 🟢 Erdős and Wirsing (1975) | Aristotle | 27 Nov, 2025 | 
 | [[898]](https://www.erdosproblems.com/898) | 🟢 Barrow and Mordell (1937) | Aristotle, Gemini 3 Flash | 28 Jan, 2026 |
 | [[905]](https://www.erdosproblems.com/905) | 🟢 Khadžiivanov and Nikiforov (1979) | Aristotle, GPT-5.4 | 7 Apr, 2026 |
