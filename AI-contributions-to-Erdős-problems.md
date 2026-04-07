@@ -424,7 +424,8 @@ The data in this section is organized into four subsections, depending on what r
 | [[848]](https://www.erdosproblems.com/848) | 🟢 Sawhney (2025) | Aristotle, Claude, GPT-5.2 | 28 Jan, 2026 |
 | [[862]](https://www.erdosproblems.com/862) | 🟢 Saxton and Thomason (2015) | Aristotle | 21 Jan, 2026 |
 | [[897]](https://www.erdosproblems.com/897) | 🟢 Erdős and Wirsing (1975) | Aristotle | 27 Nov, 2025 | 
-| [[898]](https://www.erdosproblems.com/898) | 🟢 Barrow and Mordell (1937) | Aristotle, Gemini 3 Flash | 28 Jan, 2026 | 
+| [[898]](https://www.erdosproblems.com/898) | 🟢 Barrow and Mordell (1937) | Aristotle, Gemini 3 Flash | 28 Jan, 2026 |
+| [[905]](https://www.erdosproblems.com/905) | 🟢 Khadžiivanov and Nikiforov (1979) | Aristotle, GPT-5.4 | 7 Apr, 2026 |
 | [[947]](https://www.erdosproblems.com/947) | 🟢 Mirsky and Newman + Davenport and Rado | Aristotle, GPT | 2 Feb, 2026 |
 | [[958]](https://www.erdosproblems.com/958) | 🟢 Clemen, Dumitrescu, and Liu (2025) | Bytedance Seed AI4Math | 2025 | 
 | [[964]](https://www.erdosproblems.com/964) | 🟢 Eberhard (2025) | Antigravity, Aristotle, Gemini | 14 Feb, 2026 | 
