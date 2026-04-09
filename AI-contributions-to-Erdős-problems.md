@@ -91,6 +91,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[1044]](https://www.erdosproblems.com/1044) | GPT-5.2 Pro | 5 Jan, 2026  | 🔴 Incorrect claim made |
 | [[1051]](https://www.erdosproblems.com/1051) | Aletheia | 29 Jan, 2026 | 🟢 Full solution (Lean)
 | [[1139]](https://www.erdosproblems.com/1139) | GPT-5.2 | 26 Jan, 2026  | Initial exploration |
+| [[1141]](https://www.erdosproblems.com/1141) | OpenAI internal model | 9 Apr, 2026 | 🟢 Full solution
 
 **IMPORTANT NOTE:** The results in this section in particular are particularly prone to a strong reporting bias: an application of an autonomous AI tool to an open Erdős problem that does not result in significant progress will most likely fail to be reported on the site.  As such, there are a large number of 🔴 failures to solve such problems that are absent from the above table; indeed, it may be safe to assume that for any widely available AI tool capable of mathematical reasoning, that the tool has already been quietly applied at least once to a significant fraction of the currently open Erdős problems, without notable success.  **One should keep this reporting bias in mind when trying to assess the success rates of these tools**. (See [this web page](https://mehmetmars7.github.io/Erdosproblems-llm-hunter/erdos.html) for one example of a more comprehensive reporting of AI-generated solutions to Erdos problems, that has a more complete reporting of negative results.)
 
