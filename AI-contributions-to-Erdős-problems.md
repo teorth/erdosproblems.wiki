@@ -340,6 +340,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[1154]](https://www.erdosproblems.com/1154) | GPT-5.2 Thinking | 24 Jan, 2026 | 🟡 Partial results found |
 | [[1161]](https://www.erdosproblems.com/1161) | GPT-5.2 Thinking | 24 Jan, 2026 | 🟢 Full solution found |
 | [[1216]](https://www.erdosproblems.com/1216) | ChatGPT Deep research | 10 Mar, 2026 | 🟢 Solution stronger than problem found |
+| [[1216]](https://www.erdosproblems.com/1216) | GPT-5.4 Thinking | 12 Apr, 2026 | 🟡 Related results found |
 
 **NOTE**: This category includes both (i) results of an AI explicitly being prompted to perform a literature review, and (ii) results of an AI that was not explicitly prompted to perform a literature review, but performed one anyway, and for which this review was an essential component of the final results.  Use of AI to explain standard concepts (that might be found in an encyclopaedic reference such as Wikipedia) are not recorded here.
 
