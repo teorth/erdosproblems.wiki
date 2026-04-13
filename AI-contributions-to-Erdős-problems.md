@@ -536,6 +536,6 @@ The data in this section is organized into four subsections, depending on what r
 
 | Problem | A | B | C | D | E | F |
 | ------- | - | - | - | - | - | - |
-| None
+| [[1196]](https://www.erdosproblems.com/1196) | GPT-5.4 Pro | 13 Apr, 2026 |
 
 **NOTE**: Works in progress are not included in this section until there is consensus that the solutions have stabilized into completed forms suitable for review.
