@@ -180,6 +180,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[1090]](https://www.erdosproblems.com/1090) | Aristotle, Gemini 3 Flash | 27 Feb, 2026 |  🟢 Graham and Selfridge (unpublished, ~1975) | 🟢 Proof found (Lean)
 | [[1095]](https://www.erdosproblems.com/1095) | Aristotle | 30 Dec, 2025 |  🟡 Ecklund, Erdős, and Selfridge (1975) | 🟡 New proof of (slightly weaker) partial result (Lean); no progress on remaining open problems
 | [[1097]](https://www.erdosproblems.com/1097) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Lemm (2015) | 🟡 Slight improvement to past construction |
+| [[1197]](https://www.erdosproblems.com/1197) | Aristotle, GPT-5.4 Pro | 13 Apr, 2026 | 🟡 Buczolich and Mauldin (1999) | 🟢 Full solution (Lean)
 
 **NOTE**: For the problems in this section, an existing result in the literature may have been provided as input to an autonomous AI system, which in some cases was able to obtain alternate proofs or improved results. As indicated in the table, the existing result that was inputted could be generated either by human, AI, or some combination of both. In some cases, the prior literature was not explicitly given to the system, but, as in section 1(b), this literature might be included in its training data. The exact nature of the interaction with the prior literature varies from problem to problem, and readers are encouraged to visit the problem page on the Erdős problem web site to find out more details about each such instance.
 
