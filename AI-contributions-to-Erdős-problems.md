@@ -1,27 +1,29 @@
-This page collects the various ways in which AI tools have contributed to the understanding of Erdős problems.  Note that a single problem may appear multiple times in these lists.  For further discussion of these contributions, see [this forum](https://www.erdosproblems.com/forum/thread/AI%20Contributions).
+This page collects the various ways in which AI systems have contributed to the understanding of Erdős problems. Note that a single problem may appear multiple times in these lists. For further discussion of these contributions, see [this forum](https://www.erdosproblems.com/forum/thread/AI%20Contributions).
 
 ## Color indicators
-* 🟢 : Full solution or otherwise complete and correct work
-* 🟡 : Partial solution or work that constitutes some progress
-* 🔴 : Failure to obtain definitive progress
 
-Note that 🔴 does not necessarily mean that the work has *no* progress at all, as there could be salvageable aspects.
-Sometimes the classification is unclear and we do not provide a color indicator.
+* 🟢: Full solution.
+* 🟡: Partial solution.
+* 🔴: Incorrect solution.
+
+Note that 🔴 refers to work that the human interacting with the AI system initially understood to be correct but was later found to be incorrect. An occasional mistake by the AI does not automatically count. The purpose of 🔴 is to caution against errors when working with AI, not to record all instances of mistakes. Also, even when the work is incorrect, there could very well be salvageable aspects.
+
+Sometimes the entry may not fit these colors and we do not provide a color indicator there.
 
 ## Disclaimers
 
-The evaluation of AI contributions to these problems is incredibly complex and nuanced, and cannot be reduced to a simple leaderboard or a numerical metric.
+The evaluation of AI contributions to these problems is complex and nuanced and cannot be reduced to simple leaderboards or numerical metrics.
 
 One should interpret the contributions listed here with the following caveats in mind:
-1. [One should not view this page as representing any sort of finely calibrated benchmark](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#1-one-should-not-view-this-page-as-representing-any-sort-of-finely-calibrated-benchmark).  
-2. [Many of the problems on the site currently lack a thorough literature review](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#2-many-of-the-problems-on-the-site-currently-lack-a-thorough-literature-review). 
-3. [One should keep selection bias in mind before drawing any conclusions about the success rate of these tools](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#3-one-should-keep-selection-bias-in-mind-before-drawing-any-conclusions-about-the-success-rate-of-these-tools).  
-4. [In a few cases, Erdős (or the problem web site) stated the problem incorrectly](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#4-in-a-few-cases-erd%C5%91s-or-the-problem-web-site-stated-the-problem-incorrectly).  
-5. [Absence of any past progress may be a reflection of the obscurity of the problem rather than of its difficulty](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#5-absence-of-any-past-progress-may-be-a-reflection-of-the-obscurity-of-the-problem-rather-than-of-its-difficulty). 
-6. [Contributions to Erdős problems should be evaluated holistically](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#6-contributions-to-erd%C5%91s-problems-should-be-evaluated-holistically).  
-7. [Not every solution to an open Erdős problem would automatically qualify as a publishable paper in a reputable math journal](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#7-not-every-solution-to-an-open-erd%C5%91s-problem-would-automatically-qualify-as-a-publishable-paper-in-a-reputable-math-journal).  
-8. [It is considered good practice to formalize AI-generated proofs in a proof assistant language such as Lean](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#8-it-is-considered-good-practice-to-formalize-ai-generated-proofs-in-a-proof-assistant-language-such-as-lean).  
-9. [One should view this wiki as reference to allow one to begin the complex process of assessing the full ramifications of an AI-assisted contribution, rather than a definitive verdict on that assessment](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#9-one-should-view-this-wiki-as-reference-to-allow-one-to-begin-the-complex-process-of-assessing-the-full-ramifications-of-an-ai-assisted-contribution-rather-than-a-definitive-verdict-on-that-assessment). 
+1. [One should not view this page as representing any sort of finely calibrated benchmark](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#1-one-should-not-view-this-page-as-representing-any-sort-of-finely-calibrated-benchmark).
+2. [Many of the problems on the site currently lack a thorough literature review](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#2-many-of-the-problems-on-the-site-currently-lack-a-thorough-literature-review).
+3. [One should keep selection bias in mind before drawing any conclusions about the success rate of these tools](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#3-one-should-keep-selection-bias-in-mind-before-drawing-any-conclusions-about-the-success-rate-of-these-tools).
+4. [In a few cases, Erdős (or the problem web site) stated the problem incorrectly](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#4-in-a-few-cases-erd%C5%91s-or-the-problem-web-site-stated-the-problem-incorrectly).
+5. [Absence of any past progress may be a reflection of the obscurity of the problem rather than of its difficulty](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#5-absence-of-any-past-progress-may-be-a-reflection-of-the-obscurity-of-the-problem-rather-than-of-its-difficulty).
+6. [Contributions to Erdős problems should be evaluated holistically](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#6-contributions-to-erd%C5%91s-problems-should-be-evaluated-holistically).
+7. [Not every solution to an open Erdős problem would automatically qualify as a publishable paper in a reputable math journal](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#7-not-every-solution-to-an-open-erd%C5%91s-problem-would-automatically-qualify-as-a-publishable-paper-in-a-reputable-math-journal).
+8. [It is considered good practice to formalize AI-generated proofs in a proof assistant language such as Lean](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#8-it-is-considered-good-practice-to-formalize-ai-generated-proofs-in-a-proof-assistant-language-such-as-lean).
+9. [One should view this wiki as reference to allow one to begin the complex process of assessing the full ramifications of an AI-assisted contribution, rather than a definitive verdict on that assessment](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#9-one-should-view-this-wiki-as-reference-to-allow-one-to-begin-the-complex-process-of-assessing-the-full-ramifications-of-an-ai-assisted-contribution-rather-than-a-definitive-verdict-on-that-assessment).
 10. [If the result was only obtained in the last few days, the information provided on this site should be regarded as fluid and provisional, rather than definitive and final](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#10-if-the-result-was-only-obtained-in-the-last-few-days-the-information-provided-on-this-site-should-be-regarded-as-fluid-and-provisional-rather-than-definitive-and-final).   
 11. [Problem-solving is only one component of the mathematical research process](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#11-problem-solving-is-only-one-component-of-the-mathematical-research-process).
 
@@ -39,21 +41,22 @@ See also [the FAQ for the Erdős problem web site](https://www.erdosproblems.com
 
 (Sorted by author's last name alphabetically.)
 
-- [Webpage](https://agentic-erdos.vercel.app/) by Przemek Chojecki collecting some AI attempts to solve Erdős problems.
-- [Webpage](https://mehmetmars7.github.io/Erdosproblems-llm-hunter/erdos.html) by Mehmet Mars Seven collecting some AI attempts to solve Erdős problems.
-- [Webpage](https://www.ocf.berkeley.edu/~neel/erdos.html) by Neel Somani collecting some AI attempts to solve Erdős problems.
-- [Blog post "Is AI solving open Erdős problems?"](https://zeyu-zheng.github.io/blog/erd%C5%91sConjectures.html) by Zeyu Zheng discussing some AI-generated solutions to Erdős problems (last updated, Jan 7, 2026).
+- [Blog post "Formalization of Erdős problems"](https://xenaproject.wordpress.com/2025/12/05/formalization-of-erdos-problems/) by Boris Alexeev, on 5 Dec, 2025.
+- [Webpage](https://agentic-erdos.vercel.app/) by Przemek Chojecki, collecting some AI attempts to solve Erdős problems.
+- [Webpage](https://mehmetmars7.github.io/Erdosproblems-llm-hunter/erdos.html) by Mehmet Mars Seven, collecting some AI attempts to solve Erdős problems.
+- [Webpage](https://www.ocf.berkeley.edu/~neel/erdos.html) by Neel Somani, collecting some AI attempts to solve Erdős problems.
+- [Blog post "Is AI solving open Erdős problems?"](https://zeyu-zheng.github.io/blog/erd%C5%91sConjectures.html) by Zeyu Zheng, on Jan 7, 2026.
 
-# 1. Solutions to Erdős problems where AI tools played a primary role
+# 1. Solutions to Erdős problems where AI systems played a primary role
 
-### Big note: sections 1(a)-1(d) are equally important. We do not intend section 1(a) to be more important than other sections.
+### Notice. Sections 1(a)-1(d) are equally important. We do not intend section 1(a) to be more important than other sections.
 
-The data in this section is organized into four subsections, depending on what relevant context about the contribution needs to be supplied as metadata.  See [this page](https://github.com/teorth/erdosproblems/wiki/AI-contribution-section-placement-system) for a more detailed explanation of the placement system.
+The data in this section is organized into four subsections, depending on what relevant context about the contribution needs to be supplied as metadata. See [this page](https://github.com/teorth/erdosproblems/wiki/AI-contribution-section-placement-system) for a more detailed explanation of the placement system.
 
-## 1(a). Fully AI-generated solutions, partial solutions, or negative results for previously open problems, for which literature review did not reveal any further relevant prior partial or full solutions.
+## 1(a). Full solutions, partial solutions, or negative results generated by AI for previously open problems, for which literature review did not reveal any further prior full or partial solutions
 
-| Problem | AI tools | Date | Outcome | 
-| ------- | -------- | ---- | ------- | 
+| Problem | AI systems | Date | Outcome | 
+| ------- | ---------- | ---- | ------- | 
 | [[11]](https://www.erdosproblems.com/11) | Aristotle, GPT | 24 Jan, 2026 | 🔴 Incorrect claim made
 | [[42]](https://www.erdosproblems.com/42) | Codex, GPT-5.2, GPT-5.2 Pro | 19 Jan, 2026 | 🟡 Partial result (Lean)
 | [[51]](https://www.erdosproblems.com/51) | ChatGPT free version | 11 Jan, 2026 | 🔴 Incorrect proof found
@@ -82,7 +85,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[741]](https://www.erdosproblems.com/741) | OpenAI internal model | 31 Mar, 2026 | 🟡 Partial result (solution to second part)
 | [[783]](https://www.erdosproblems.com/783) | GPT-5.2 | 23 Jan, 2026 | 🟡 Partial result
 | [[850]](https://www.erdosproblems.com/850) | GPT-5.2 Pro | 19 Jan, 2026 | 🟡 Cheap counterexample to previous formulation of problem
-| [[868]](https://www.erdosproblems.com/868) | GPT-5.2 multi-agent system | 13 Jan, 2026 | 🔴 Did not find viable approach
+| [[868]](https://www.erdosproblems.com/868) | GPT-5.2 multi-agent system | 13 Jan, 2026 | Did not find viable approach
 | [[872]](https://www.erdosproblems.com/872) | GPT-5.2 Pro | 16 Feb, 2026 | 🟡 Partial result
 | [[888]](https://www.erdosproblems.com/888) | Claude Opus 4.5, Gemini 3 Pro, GPT-5.2 Thinking | 18 Jan, 2026 | 🔴 Incorrect proof found
 | [[949]](https://www.erdosproblems.com/949) | AlphaProof | 7 Jan, 2026 | 🟡 Solution to variant problem (Lean)
@@ -99,12 +102,12 @@ The data in this section is organized into four subsections, depending on what r
 | [[1141]](https://www.erdosproblems.com/1141) | OpenAI internal model | 9 Apr, 2026 | 🟢 Full solution
 | [[1202]](https://www.erdosproblems.com/1202) | GPT-5.4 Pro | 1 Apr, 2026 | 🟢 Full solution
 
-**IMPORTANT NOTE:** The results in this section in particular are particularly prone to a strong reporting bias: an application of an autonomous AI tool to an open Erdős problem that does not result in significant progress will most likely fail to be reported on the site.  As such, there are a large number of 🔴 failures to solve such problems that are absent from the above table; indeed, it may be safe to assume that for any widely available AI tool capable of mathematical reasoning, that the tool has already been quietly applied at least once to a significant fraction of the currently open Erdős problems, without notable success.  **One should keep this reporting bias in mind when trying to assess the success rates of these tools**. (See [this web page](https://mehmetmars7.github.io/Erdosproblems-llm-hunter/erdos.html) for one example of a more comprehensive reporting of AI-generated solutions to Erdos problems, that has a more complete reporting of negative results.)
+**IMPORTANT NOTE:** The results in this section in particular are particularly prone to a strong reporting bias: an application of an autonomous AI system to an open Erdős problem that does not result in significant progress will likely fail to be reported on the site. As such, there are a large number of failures to solve such problems that are absent from the above table; indeed, it may be assumed that any widely available frontier AI system has already been quietly applied at least once to some fraction of the currently open Erdős problems. **One should keep this reporting bias in mind when assessing the success rates of these systems**.
 
-## 1(b). Fully AI-generated solutions to problems, for which subsequent (or independent) literature review found full or partial solutions
+## 1(b). Solutions generated by AI to problems, for which subsequent or independent literature review found full or partial solutions
 
-| Problem | AI tools | Date | Outcome | Literature result | Literature result found on | Similar proofs? |
-| ------- | -------- | ---- | ------- | ----------------- | -------------------------- | --------------- |
+| Problem | AI systems | Date | Outcome | Literature | Literature found on | Similar proofs? |
+| ------- | ---------- | ---- | ------- | ---------- | ------------------- | --------------- |
 | [[120]](https://www.erdosproblems.com/120) | DeepMind prover agent | 14 Mar, 2026 | 🟡 Solution to variant problem (Lean) | 🟡 de Reyna (1983) | 14 Mar, 2026 | No
 | [[152]](https://www.erdosproblems.com/152) | DeepMind prover agent | 3 Apr, 2026 | 🟢 Full solution (Lean) | 🟡 Erdős, Sárközy, and Sós (1994) | 3 Apr, 2026 | Yes
 | [[218]](https://www.erdosproblems.com/218) | GPT | 28 Jan, 2026 | 🟡 Conditional solution | 🟡 Banks (2023) | 28 Jan, 2026 | Yes
@@ -128,27 +131,27 @@ The data in this section is organized into four subsections, depending on what r
 | [[1082]](https://www.erdosproblems.com/1082) | DeepMind prover agent | 14 Feb, 2026 | 🟡 Counterexample to one part (Lean) | 🟡 Fishburn (2002) | 25 Feb, 2026 | Yes 
 | [[1089]](https://www.erdosproblems.com/1089) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found | 🟢 Bannai and Bannai (1981) | 1 Feb, 2026 | Yes
 
-**NOTE**: The process by which an AI arrives at an output text is a convoluted and opaque one.  In the situations listed in the above table, the prior literature on the problem was likely used as a (tiny) portion of the data set used to train the AI tool.  However, it is difficult to say with any degree of certainty whether the solution produced by the AI was genuinely influenced, either directly or indirectly, by this prior literature; in some cases the AI tool may well have independently arrived at a comparable (or superior) solution to that in the literature, despite the presence of that literature in the AI's training data.  Readers are invited to compare the AI-generated solution with the prior literature and draw their own tentative conclusions. 
+**NOTE**: The process by which an AI arrives at an output text is convoluted and opaque. In the situations listed in the above table, the prior literature on the problem was likely used as a portion of the data set used to train the AI system. However, it is difficult to say whether the solution produced by the AI was influenced, either directly or indirectly, by this prior literature; in some cases the AI system may have independently arrived at a comparable solution to that in the literature, despite the presence of that literature in the AI's training data. Readers are invited to compare the AI solution with the prior literature and draw their own tentative conclusions.
 
-## 1(c). AI tools applied to problems with previously known full or partial solutions
+## 1(c). AI systems applied to problems with previously known full or partial solutions
 
-| Problem | AI tools | Date | Literature result | Outcome |  
-| ------- | -------- | ---- | ----------------- | ------- |
+| Problem | AI systems | Date | Literature | Outcome |  
+| ------- | ---------- | ---- | ---------- | ------- |
 | [[12]](https://www.erdosproblems.com/12) | DeepMind prover agent | 7 Apr, 2026 | 🟡 Erdős and Sárközy (1970) | 🟡 Partial result (Lean) (solutions to first part and second part)
 | [[26]](https://www.erdosproblems.com/26) | DeepMind prover agent | 6 Apr, 2026 | 🟢 Ruzsa | 🟢 Solution to stronger problem
 | [[36]](https://www.erdosproblems.com/36) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Haugland (2016) | 🟡 Slight improvement to past construction |
 | [[43]](https://www.erdosproblems.com/43) | Aristotle | 4 Dec, 2025 | 🟡 Barreto (2025) | 🟡 New proof of partial result (Lean)
-| [[52]](https://www.erdosproblems.com/52) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Bloom (2025) | 🔴 Did not match past constructions |
-| [[67]](https://www.erdosproblems.com/67) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Konev and Lisitsa (2015) | 🔴 Did not match past constructions |
+| [[52]](https://www.erdosproblems.com/52) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Bloom (2025) | Did not match past constructions |
+| [[67]](https://www.erdosproblems.com/67) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Konev and Lisitsa (2015) | Did not match past constructions |
 | [[75]](https://www.erdosproblems.com/75) | GPT-5.4 Pro | 12 Apr, 2026 | 🟡 Erdős, Hajnal, and Szemerédi (1982) | 🟡 Partial result |
 | [[106]](https://www.erdosproblems.com/106) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Halász (1984) | Matched past construction |
-| [[124]](https://www.erdosproblems.com/124) | Gemini Deep Think | 30 Nov, 2025 | 🟡 Aristotle (2025) | 🔴 Did not reproduce a known partial result despite hints 
+| [[124]](https://www.erdosproblems.com/124) | Gemini Deep Think | 30 Nov, 2025 | 🟡 Aristotle (2025) | Did not reproduce a known partial result despite hints 
 | [[198]](https://www.erdosproblems.com/198) | AlphaProof | 2025 |  🟢 Baumgartner (1975) | 🟢 New proof found
 | [[224]](https://www.erdosproblems.com/224) | Codex, GPT-5.2 Thinking | 14 Jan, 2026 | 🟢 Danzer and Grünbaum (1962) | 🟢 New proof found (Lean)
-| [[264]](https://www.erdosproblems.com/264) | Aristotle | 18 Dec, 2025 | 🟡 Kovač and Tao (2024) | 🟡 New proof of partial result (Lean); 🔴 no progress on remaining open problems
+| [[264]](https://www.erdosproblems.com/264) | Aristotle | 18 Dec, 2025 | 🟡 Kovač and Tao (2024) | 🟡 New proof of partial result (Lean); no progress on remaining open problems
 | [[349]](https://www.erdosproblems.com/349) | GPT-5.2 Thinking | 9 Mar, 2026 | 🟡 van Doorn (2026) | 🟡 Improved partial result
 | [[379]](https://www.erdosproblems.com/379) | Seed Prover 1.5 | 21 Dec, 2025 | 🟢 Cambie, Kovač, and Tao (2025) | 🟢 New proof found
-| [[391]](https://www.erdosproblems.com/391) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟢 Alexeev, Conway, Rosenfeld, Sutherland, Tao, Uhr, and Ventello (2025) | 🔴 Did not match past constructions |
+| [[391]](https://www.erdosproblems.com/391) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟢 Alexeev, Conway, Rosenfeld, Sutherland, Tao, Uhr, and Ventello (2025) | Did not match past constructions |
 | [[392]](https://www.erdosproblems.com/392) | Aristotle, GPT-5.2 Pro | 31 Dec, 2025 |  🟡 Erdős and Graham (unpublished, 1980) + Cambie (2025) | Unable to reconstruct unpublished proof (which is now believed to be incomplete)
 | [[488]](https://www.erdosproblems.com/488) | Aristotle | 27 Nov, 2025 | 🟡 Cambie (2025) | 🟡 New solution to variant problem (Lean)
 | [[493]](https://www.erdosproblems.com/493) | Aristotle, GPT, Seed Prover | 2025 | 🟢 Seamans (2025) | 🟢 New or existing proof found (Lean)
@@ -171,15 +174,15 @@ The data in this section is organized into four subsections, depending on what r
 | [[1047]](https://www.erdosproblems.com/1047) | Aristotle | 21 Jan, 2026 |  🟢 Goodman (1966) | 🟢 New proof found (Lean)
 | [[1048]](https://www.erdosproblems.com/1048) | Aristotle | 28 Jan, 2026 |  🟢 Pommerenke (1961) | 🟢 Proof found (Lean), which is a specific case of Pommerenke
 | [[1090]](https://www.erdosproblems.com/1090) | Aristotle, Gemini 3 Flash | 27 Feb, 2026 |  🟢 Graham and Selfridge (unpublished, ~1975) | 🟢 Proof found (Lean)
-| [[1095]](https://www.erdosproblems.com/1095) | Aristotle | 30 Dec, 2025 |  🟡 Ecklund, Erdős, and Selfridge (1975) | 🟡 New proof of (slightly weaker) partial result (Lean); 🔴 no progress on remaining open problems
+| [[1095]](https://www.erdosproblems.com/1095) | Aristotle | 30 Dec, 2025 |  🟡 Ecklund, Erdős, and Selfridge (1975) | 🟡 New proof of (slightly weaker) partial result (Lean); no progress on remaining open problems
 | [[1097]](https://www.erdosproblems.com/1097) | [AlphaEvolve](https://arxiv.org/abs/2511.02864) | 3 Nov, 2025 | 🟡 Lemm (2015) | 🟡 Slight improvement to past construction |
 
-**NOTE**: For the problems in this section, an existing result in the literature may have been provided as input to an autonomous AI tool, which in some (though not all) cases was able to obtain alternate proofs or improved results.  As indicated in the table, the existing result that was inputted could be either human-generated, AI-generated, or some combination of both.  In some cases, the prior literature was not explicitly given to the tool, but (as in Section 1(b)) it is possible that this literature was included its training data. The exact nature of the interaction with the prior literature varies from problem to problem, and readers are encouraged to visit the problem page on the Erdős problem web site to find out more details about each such instance.
+**NOTE**: For the problems in this section, an existing result in the literature may have been provided as input to an autonomous AI system, which in some cases was able to obtain alternate proofs or improved results. As indicated in the table, the existing result that was inputted could be generated either by human, AI, or some combination of both. In some cases, the prior literature was not explicitly given to the system, but, as in section 1(b), this literature might be included in its training data. The exact nature of the interaction with the prior literature varies from problem to problem, and readers are encouraged to visit the problem page on the Erdős problem web site to find out more details about each such instance.
 
-## 1(d). Solutions generated by humans in collaboration with AI
+## 1(d). Solutions generated by humans and AI systems in collaboration
 
-| Problem | Human collaborators | AI tools | Date | Outcome | 
-| ------- | ------------------- | -------- | ---- | ------- |
+| Problem | Humans | AI systems | Date | Outcome | 
+| ------- | ------ | ---------- | ---- | ------- |
 | [[12]](https://www.erdosproblems.com/12) | Nat Sothanaphan, Terence Tao | GPT-5.4 Thinking | 7 Apr, 2026 | 🟡 Partial result
 | [[25]](https://www.erdosproblems.com/25) | Przemek Chojecki | GPT-5.4 Pro | 19 Mar, 2026 | 🟡 Partial result
 | [[138]](https://www.erdosproblems.com/138) | Nat Sothanaphan | GPT-5.4 Thinking | 10 Apr, 2026 | 🟡 Partial result of variant problem
@@ -220,14 +223,14 @@ The data in this section is organized into four subsections, depending on what r
 | [[1153]](https://www.erdosproblems.com/1153) | Aron Bhalla, Nat Sothanaphan, Terence Tao | AlphaEvolve, Claude, Gemini Pro, GPT-5.2 Thinking, GPT-5.4 Pro | 2 Feb-24 Mar, 2026 | 🟢 Full solution
 | [[1183]](https://www.erdosproblems.com/1183) | Przemek Chojecki, Quanyu Tang | GPT-5.4 Pro | 18 Mar, 2026  | 🟡 Partial result
 
-**NOTE**: It is expected that research projects involving significant human input will likely rely upon, or be directly or indirectly inspired by, previous literature on this or related problems; and during the course of literature review (or the refereeing process), it is also not uncommon that other relevant existing literature is brought to light.  In contrast to Sections 1(b) and 1(c), we do not report these (routine) linkages to the literature here, but refer the reader to the discussion pages for the indicated Erdős problem, as well as the writeup of these results, for such connections to the literature.
+**NOTE**: It is expected that research projects involving significant human input will likely rely upon, or be directly or indirectly inspired by, previous literature on the same or related problems; and during the course of literature review or the refereeing process, it is also not uncommon that other relevant literature is brought to light. In contrast to sections 1(b) and 1(c), we do not report these routine linkages to the literature here, but refer the reader to the discussion pages for the indicated Erdős problem, as well as the writeup of these results, for such literature connections.
 
-# 2. Secondary contributions by AI tools
+# 2. Secondary contributions by AI systems
 
-## 2(a). Problems with an AI-powered literature review, or which were primarily solved by such a review
+## 2(a). Problems with a literature review by AI, or which were solved primarily by such a review
 
-| Problem | AI tools | Date | Outcome |
-| ------- | -------- | ---- | ------- |
+| Problem | AI systems | Date | Outcome |
+| ------- | ---------- | ---- | ------- |
 | [[35]](https://www.erdosproblems.com/35) | GPT-5 | 13 Oct, 2025 | 🟡 Partial results found |
 | [[66]](https://www.erdosproblems.com/66) | GPT-5 | 13 Oct, 2025 | 🟡 Partial results found |
 | [[94]](https://www.erdosproblems.com/94) | GPT-5 | 2 Nov, 2025 | 🟢 Full solution found |
@@ -241,24 +244,24 @@ The data in this section is organized into four subsections, depending on what r
 | [[214]](https://www.erdosproblems.com/214) | ChatGPT Deep research, Gemini Deep Research | 20 Feb, 2026 | 🟡 Partial results found |
 | [[223]](https://www.erdosproblems.com/223) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
 | [[248]](https://www.erdosproblems.com/248) | Gemini Deep Research | 19 Oct, 2025 | No significant results found |
-| [[281]](https://www.erdosproblems.com/281) | ChatGPT Deep research, Claude, Gemini Deep Research | 17 Jan, 2026 | 🔴 Failed to find the two literature results which, when combined, solve the problem |
+| [[281]](https://www.erdosproblems.com/281) | ChatGPT Deep research, Claude, Gemini Deep Research | 17 Jan, 2026 | Failed to find the two literature results which, when combined, solve the problem |
 | [[288]](https://www.erdosproblems.com/288) | Claude | 2 Feb, 2026 | No significant results found |
 | [[306]](https://www.erdosproblems.com/306) | GPT-5.2 Thinking | 25 Feb, 2026 | 🟡 Partial results found |
 | [[325]](https://www.erdosproblems.com/325) | ChatGPT Deep research | 9 Mar, 2026 | 🟡 Partial results found |
-| [[330]](https://www.erdosproblems.com/330) | ChatGPT Deep research, Claude, Gemini Deep Research | 19 Dec, 2025 | 🔴 Partial results found (with inaccuracies; did not find literature proof) |
-| [[333]](https://www.erdosproblems.com/333) | GPT-5.2 Pro | 25 Dec, 2025 | 🔴 Incorrect proof claimed; did not find literature proof |
+| [[330]](https://www.erdosproblems.com/330) | ChatGPT Deep research, Claude, Gemini Deep Research | 19 Dec, 2025 | 🔴 Partial results found with inaccuracies; literature proof not found |
+| [[333]](https://www.erdosproblems.com/333) | GPT-5.2 Pro | 25 Dec, 2025 | 🔴 Incorrect proof claimed; literature proof not found |
 | [[333]](https://www.erdosproblems.com/333) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found
 | [[334]](https://www.erdosproblems.com/334) | Gemini Deep Research | 19 Nov, 2025 | No significant results found |
 | [[339]](https://www.erdosproblems.com/339) | GPT-5 | 11 Oct, 2025 | 🟢 Full solution found |
 | [[347]](https://www.erdosproblems.com/347) | ChatGPT Deep research | 25 Oct, 2025 | 🟡 Partial results found |
 | [[354]](https://www.erdosproblems.com/354) | ChatGPT Deep research | 19 Oct, 2025 | 🟡 Partial results found |
-| [[367]](https://www.erdosproblems.com/367) | ChatGPT Deep research, Gemini Deep Research | 22 Nov, 2025 | 🔴 No significant results found; did not find Erdős problems community proof |
+| [[367]](https://www.erdosproblems.com/367) | ChatGPT Deep research, Gemini Deep Research | 22 Nov, 2025 | No significant results found; did not find Erdős problems community proof |
 | [[370]](https://www.erdosproblems.com/370) | ChatGPT Deep research, Gemini, Gemini Deep Research | 17 Oct, 2025 | 🟡 Problem found to be misstated; solutions to variant problems found |
 | [[387]](https://www.erdosproblems.com/387) | ChatGPT Deep research | 1 Nov, 2025 | 🟡 Partial results found |
 | [[397]](https://www.erdosproblems.com/397) | ChatGPT Deep research | 10 Jan, 2026 | 🟢 Full solution found  |
 | [[401]](https://www.erdosproblems.com/401) | Claude | Jan 10, 2026 | No significant results found |
 | [[421]](https://www.erdosproblems.com/421) | ChatGPT Deep research, Gemini Deep Research | 18 Oct, 2025 | No significant results found |
-| [[434]](https://www.erdosproblems.com/434) | GPT-5 | 29 Oct, 2025 | 🔴 Literature proof not found |
+| [[434]](https://www.erdosproblems.com/434) | GPT-5 | 29 Oct, 2025 | Literature proof not found |
 | [[481]](https://www.erdosproblems.com/481) | ChatGPT Deep research, Gemini Deep Research | 1 Dec, 2025 | 🟡 Unwittingly reproduced existing proof |
 | [[481]](https://www.erdosproblems.com/481) | GPT | 3 Dec, 2025 | 🟢 Full solution found |
 | [[494]](https://www.erdosproblems.com/494) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found |
@@ -277,16 +280,16 @@ The data in this section is organized into four subsections, depending on what r
 | [[645]](https://www.erdosproblems.com/645) | GPT-5 | 20 Oct, 2025 | 🟢 Full solution found |
 | [[650]](https://www.erdosproblems.com/650) | ChatGPT Deep research | 6 Mar, 2026 | 🟢 Full solution found |
 | [[652]](https://www.erdosproblems.com/652) | GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Full solution by applying literature results |
-| [[652]](https://www.erdosproblems.com/652) | ChatGPT Deep research | 17 Jan, 2026 | 🔴 Failed to find the literature result that essentially solves the problem |
+| [[652]](https://www.erdosproblems.com/652) | ChatGPT Deep research | 17 Jan, 2026 | Failed to find the literature result that essentially solves the problem |
 | [[652]](https://www.erdosproblems.com/652) | Aletheia | 2 Feb, 2026 | 🟢 Full solution by applying literature results |
-| [[659]](https://www.erdosproblems.com/659) | Gemini Deep Research | 13 Jan, 2026 | 🟡 Partial results (upgradeable to full solution) found |
+| [[659]](https://www.erdosproblems.com/659) | Gemini Deep Research | 13 Jan, 2026 | 🟡 Partial results, upgradeable to full solution, found |
 | [[686]](https://www.erdosproblems.com/686) | Gemini Deep Research, Gemini Deep Think, GPT | 18 Oct, 2025 | No significant results found  |
 | [[689]](https://www.erdosproblems.com/689) | ChatGPT Deep research, Gemini Deep Research | 29 Oct, 2025 | No significant results found |
 | [[672]](https://www.erdosproblems.com/672) | GPT | 7 Jan, 2025 | 🟡 Partial results found |
 | [[700]](https://www.erdosproblems.com/700) | ChatGPT Deep research | 17 Dec, 2025 | No significant results found |
 | [[705]](https://www.erdosproblems.com/705) | GPT | 26 Jan, 2026 | 🟢 Full solution found  |
 | [[705]](https://www.erdosproblems.com/705) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found
-| [[707]](https://www.erdosproblems.com/707) | GPT | 22 Oct, 2025 | 🔴 Literature proof not found |
+| [[707]](https://www.erdosproblems.com/707) | GPT | 22 Oct, 2025 | Literature proof not found |
 | [[728]](https://www.erdosproblems.com/728) | ChatGPT Deep research | 15 Dec, 2025 | No significant results found |
 | [[729]](https://www.erdosproblems.com/729) | ChatGPT Deep research | Jan 10, 2026 | 🟡 Related results found |
 | [[737]](https://www.erdosproblems.com/737) | GPT-5 | 30 Sep, 2025 | 🟢 Full solution found |
@@ -343,12 +346,12 @@ The data in this section is organized into four subsections, depending on what r
 | [[1216]](https://www.erdosproblems.com/1216) | ChatGPT Deep research | 10 Mar, 2026 | 🟢 Solution stronger than problem found |
 | [[1216]](https://www.erdosproblems.com/1216) | GPT-5.4 Thinking | 12 Apr, 2026 | 🟡 Related results found |
 
-**NOTE**: This category includes both (i) results of an AI explicitly being prompted to perform a literature review, and (ii) results of an AI that was not explicitly prompted to perform a literature review, but performed one anyway, and for which this review was an essential component of the final results.  Use of AI to explain standard concepts (that might be found in an encyclopaedic reference such as Wikipedia) are not recorded here.
+**NOTE**: This section includes both (i) results of an AI being explicitly prompted to perform a literature review, and (ii) results of an AI that was not explicitly prompted to perform a literature review but performed one, and for which this review was an essential component of the final results. Use of AI to explain standard concepts that might be found in an encyclopaedic reference, such as Wikipedia, are not recorded here.
 
 ## 2(b). Proofs that were formalized by AI
 
-| Problem | Proof to be formalized by | AI tools | Date | Other known proofs |
-| ------- | ------------------------- | -------- | -----| ------------------ |
+| Problem | Proof to be formalized | AI systems | Date | Other proofs |
+| ------- | ---------------------- | ---------- | -----| ------------ |
 | [[16]](https://www.erdosproblems.com/16) | 🟢 Chen (2023) | Antigravity, Gemini 3.1 Pro | 25 Feb, 2026 |
 | [[26]](https://www.erdosproblems.com/26) | 🟢 Ruzsa | Aristotle | 28 Dec, 2025 |
 | [[31]](https://www.erdosproblems.com/31) | 🟢 Lorentz (1954), Wouter van Doorn (2025) | Aristotle, GPT | 24 Nov, 2025 |
@@ -467,12 +470,10 @@ The data in this section is organized into four subsections, depending on what r
 | [[1141]](https://www.erdosproblems.com/1141) | 🟢 OpenAI internal model (2026) | GPT-5.4 Pro | 11 Apr, 2026 |
 | [[1148]](https://www.erdosproblems.com/1148) | 🟢 Chojecki (2026) | Claude Opus 4.6, Gemini 3.1, GPT-5.4, UlamAI Prover | 17 Mar, 2026 |
 
-For a general discussion of how such problems have been formalized by AI tools, see [this blog post of Boris Alexeev](https://xenaproject.wordpress.com/2025/12/05/formalization-of-erdos-problems/) from 5 December, 2025.
-
 ## 2(c). Secondary artifacts generated by AI such as computer code and scientific images
 
-| Problem | Result | Date | AI tools | Nature of tool use |
-| ------- | ------ | ---- | -------- | ------------------ |
+| Problem | Result | Date | AI systems | Artifacts |
+| ------- | ------ | ---- | ---------- | --------- |
 | [[69]](https://www.erdosproblems.com/69), [[248]](https://www.erdosproblems.com/248), [[946]](https://www.erdosproblems.com/946) | 🟢🟢🟡 Tao and Teravainen | 1 Dec, 2025 | GPT | Numerics and image generation
 | [[114]](https://www.erdosproblems.com/114) | 🟡 Tao | 13 Dec, 2025 | AlphaEvolve, Gemini | Initial numerics, code and image generation
 | [[513]](https://www.erdosproblems.com/513) | 🟡 He and Tang | 12 Feb, 2026 | GPT-5.2 Pro | Code generation
@@ -481,10 +482,10 @@ For a general discussion of how such problems have been formalized by AI tools, 
 
 **NOTE**: Use of AI to generate non-scientific images for illustrative purposes are not recorded here.
 
-## 2(d).  AI tools used to rewrite an existing argument, either directly or via a critique
+## 2(d). AI systems used to rewrite an existing argument, either directly or via a critique
 
-| Problem | AI tools | Date | Previous argument |
-| ------- | -------- | ---- | ----------------- |
+| Problem | AI systems | Date | Previous argument |
+| ------- | ---------- | ---- | ----------------- |
 | [[281]](https://www.erdosproblems.com/281) | Gemini 3 Pro, GPT-5.2 Pro | 17 Jan, 2026 | 🟢 Somani / GPT-5.2 Pro (2026)
 | [[392]](https://www.erdosproblems.com/392) | GPT-5.2 Thinking | 27 Feb, 2026 | 🟢 Tao (2026)
 | [[457]](https://www.erdosproblems.com/457) | GPT-5.2 Thinking | 3 Mar, 2026 | 🟢 Tao (2026) (extension of problem)
@@ -494,12 +495,12 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[783]](https://www.erdosproblems.com/783) | GPT-5.2 Thinking | 21 Feb, 2026 | 🟡 Tao (2026)
 | [[846]](https://www.erdosproblems.com/846) | GPT-5.2 Thinking | 25 Feb, 2026 | 🟢 DeepMind prover agent (2026)
 
-**NOTE**: Uses of AI to perform minor edits (such as spelling or grammar fixes), translate from one language to another, extract or reformat data, or summarize an existing document, are not recorded here. The standard here is that the AI-generated revision or critique generated substantive mathematical contributions to the argument, for instance by identifying gaps, simplifying proofs, or strengthening the results.
+**NOTE**: Uses of AI to perform minor edits such as spelling or grammar fixes, translate from one language to another, extract or reformat data, or summarize an existing document, are not recorded here. The standard is that the generated revision or critique led to substantive mathematical contributions to the argument, for instance by identifying gaps, simplifying proofs, or strengthening results.
 
-## 2(e).  AI tools used to perform numerical computation
+## 2(e). AI systems used to perform numerical computation
 
-| Problem | Date | AI tools | Nature of tool use | 
-| ------- | --- | --------- | ------------------ |
+| Problem | Date | AI systems | Computation | 
+| ------- | ---- | ---------- | ----------- |
 | [[42]](https://www.erdosproblems.com/42) | 20 Jan, 2026 | Grok | Computational verification and exploration
 | [[43]](https://www.erdosproblems.com/43) | 20 Jan, 2026 | Grok | Computational verification and exploration
 | [[271]](https://www.erdosproblems.com/271) | 11 Jan, 2026 | Unspecified | OEIS sequence generation
@@ -515,7 +516,7 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | [[993]](https://www.erdosproblems.com/993) | 15 Feb-12 Mar, 2026 | Claude Opus 4.6, Gemini 3 Pro, GPT-5.2 Pro, GPT-5.3-Codex | Exhaustive computational verification and exploration |
 | [[1044]](https://www.erdosproblems.com/1044) | 5 Jan, 2026 | GPT-5.2 Pro | Computational exploration
 
-**NOTE**: Only computation which materially helped a research project on the problem in question are recorded in this table.
+**NOTE**: Only computation which materially helped a research project on the problem in question are recorded.
 
 # 3. Pending assessment
 
@@ -523,4 +524,4 @@ For a general discussion of how such problems have been formalized by AI tools, 
 | ------- | - | - | - | - | - | - |
 | None
 
-**NOTE**: Incomplete AI-generated solutions that are still works in progress will not be included in this section until there is consensus that the solution has stabilized into a completed form suitable for review.
+**NOTE**: Works in progress are not included in this section until there is consensus that the solutions have stabilized into completed forms suitable for review.
