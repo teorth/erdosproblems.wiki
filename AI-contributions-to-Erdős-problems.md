@@ -103,6 +103,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[1091]](https://www.erdosproblems.com/1091) | OpenAI internal model | 9 Apr, 2026 | 🟢 Full solution
 | [[1139]](https://www.erdosproblems.com/1139) | GPT-5.2 | 26 Jan, 2026  | Initial exploration
 | [[1141]](https://www.erdosproblems.com/1141) | OpenAI internal model | 9 Apr, 2026 | 🟢 Full solution
+| [[1196]](https://www.erdosproblems.com/1196) | GPT-5.4 Pro | 13 Apr, 2026 | 🟢 Full solution
 | [[1202]](https://www.erdosproblems.com/1202) | GPT-5.4 Pro | 1 Apr, 2026 | 🟢 Full solution
 
 **IMPORTANT NOTE:** The results in this section in particular are particularly prone to a strong reporting bias: an application of an autonomous AI system to an open Erdős problem that does not result in significant progress will likely fail to be reported on the site. As such, there are a large number of failures to solve such problems that are absent from the above table; indeed, it may be assumed that any widely available frontier AI system has already been quietly applied at least once to some fraction of the currently open Erdős problems. **One should keep this reporting bias in mind when assessing the success rates of these systems**.
@@ -538,6 +539,6 @@ The data in this section is organized into four subsections, depending on what r
 
 | Problem | A | B | C | D | E | F |
 | ------- | - | - | - | - | - | - |
-| [[1196]](https://www.erdosproblems.com/1196) | GPT-5.4 Pro | 13 Apr, 2026 |
+| None
 
 **NOTE**: Works in progress are not included in this section until there is consensus that the solutions have stabilized into completed forms suitable for review.
