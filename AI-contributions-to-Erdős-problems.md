@@ -154,6 +154,7 @@ The data in this section is organized into four subsections, depending on what r
 | [[124]](https://www.erdosproblems.com/124) | Gemini Deep Think | 30 Nov, 2025 | 🟡 Aristotle (2025) | Did not reproduce a known partial result despite hints 
 | [[198]](https://www.erdosproblems.com/198) | AlphaProof | 2025 |  🟢 Baumgartner (1975) | 🟢 New proof found
 | [[224]](https://www.erdosproblems.com/224) | Codex, GPT-5.2 Thinking | 14 Jan, 2026 | 🟢 Danzer and Grünbaum (1962) | 🟢 New proof found (Lean)
+| [[258]](https://www.erdosproblems.com/258) | GPT-5.4 Pro | 14 Apr, 2026 | 🟡 Tao and Teräväinen (2025) | 🟢 Full solution
 | [[264]](https://www.erdosproblems.com/264) | Aristotle | 18 Dec, 2025 | 🟡 Kovač and Tao (2024) | 🟡 New proof of partial result (Lean); no progress on remaining open problems
 | [[349]](https://www.erdosproblems.com/349) | GPT-5.2 Thinking | 9 Mar, 2026 | 🟡 van Doorn (2026) | 🟡 Improved partial result
 | [[379]](https://www.erdosproblems.com/379) | Seed Prover 1.5 | 21 Dec, 2025 | 🟢 Cambie, Kovač, and Tao (2025) | 🟢 New proof found
