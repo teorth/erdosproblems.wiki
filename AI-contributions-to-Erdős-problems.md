@@ -32,11 +32,11 @@ For a more in-depth discussion of these disclaimers, see [this page](https://git
 
 ## Frequently asked questions
 
-1. [I just saw an exciting announcement on social media about AI being used to solve an Erdős problem.  Why can't I find out about it on this page?](https://github.com/teorth/erdosproblems/wiki/I-just-saw-an-exciting-announcement-on-social-media-about-AI-being-used-to-solve-an-Erd%C5%91s-problem.-Why-can't-I-find-out-about-it-on-this-page%3F)
-2. [I think I managed to get my favorite AI tool to solve an open Erdős problem!  What do I do next?](https://github.com/teorth/erdosproblems/wiki/I-think-I-managed-to-get-my-favorite-AI-tool-to-solve-an-open-Erd%C5%91s-problem!--What-do-I-do-next%3F)
-3. [I'm not a domain expert, but my AI tool seems to have made some partial progress on an Erdős problem, before getting stuck.  How can I finish the job?](https://github.com/teorth/erdosproblems/wiki/I'm-not-a-domain-expert,-but-my-AI-tool-seems-to-have-made-some-partial-progress-on-an-Erd%C5%91s-problem,-before-getting-stuck.--How-can-I-finish-the-job%3F)
+1. [I just saw an exciting announcement on social media about AI being used to solve an Erdős problem. Why can't I find out about it on this page?](https://github.com/teorth/erdosproblems/wiki/I-just-saw-an-exciting-announcement-on-social-media-about-AI-being-used-to-solve-an-Erd%C5%91s-problem.-Why-can't-I-find-out-about-it-on-this-page%3F)
+2. [I think I managed to get my favorite AI system to solve an open Erdős problem! What do I do next?](https://github.com/teorth/erdosproblems/wiki/I-think-I-managed-to-get-my-favorite-AI-system-to-solve-an-open-Erd%C5%91s-problem!-What-do-I-do-next%3F)
+3. [I'm not a domain expert, but my AI system seems to have made some partial progress on an Erdős problem, before getting stuck. How can I finish the job?](https://github.com/teorth/erdosproblems/wiki/I'm-not-a-domain-expert,-but-my-AI-system-seems-to-have-made-some-partial-progress-on-an-Erd%C5%91s-problem,-before-getting-stuck.-How-can-I-finish-the-job%3F)
 
-See also [the FAQ for the Erdős problem web site](https://www.erdosproblems.com/faq).
+See also the [FAQ for the Erdős problem site](https://www.erdosproblems.com/faq).
 
 ## External sources
 
