@@ -14,20 +14,21 @@ Sometimes the entry may not fit these colors and we do not provide a color indic
 
 The evaluation of AI contributions to these problems is complex and nuanced and cannot be reduced to simple leaderboards or numerical metrics.
 
-One should interpret the contributions listed here with the following caveats in mind:
-1. [One should not view this page as representing any sort of finely calibrated benchmark](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#1-one-should-not-view-this-page-as-representing-any-sort-of-finely-calibrated-benchmark).
-2. [Many of the problems on the site currently lack a thorough literature review](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#2-many-of-the-problems-on-the-site-currently-lack-a-thorough-literature-review).
-3. [One should keep selection bias in mind before drawing any conclusions about the success rate of these tools](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#3-one-should-keep-selection-bias-in-mind-before-drawing-any-conclusions-about-the-success-rate-of-these-tools).
-4. [In a few cases, Erdős (or the problem web site) stated the problem incorrectly](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#4-in-a-few-cases-erd%C5%91s-or-the-problem-web-site-stated-the-problem-incorrectly).
-5. [Absence of any past progress may be a reflection of the obscurity of the problem rather than of its difficulty](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#5-absence-of-any-past-progress-may-be-a-reflection-of-the-obscurity-of-the-problem-rather-than-of-its-difficulty).
-6. [Contributions to Erdős problems should be evaluated holistically](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#6-contributions-to-erd%C5%91s-problems-should-be-evaluated-holistically).
-7. [Not every solution to an open Erdős problem would automatically qualify as a publishable paper in a reputable math journal](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#7-not-every-solution-to-an-open-erd%C5%91s-problem-would-automatically-qualify-as-a-publishable-paper-in-a-reputable-math-journal).
-8. [It is considered good practice to formalize AI-generated proofs in a proof assistant language such as Lean](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#8-it-is-considered-good-practice-to-formalize-ai-generated-proofs-in-a-proof-assistant-language-such-as-lean).
-9. [One should view this wiki as reference to allow one to begin the complex process of assessing the full ramifications of an AI-assisted contribution, rather than a definitive verdict on that assessment](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#9-one-should-view-this-wiki-as-reference-to-allow-one-to-begin-the-complex-process-of-assessing-the-full-ramifications-of-an-ai-assisted-contribution-rather-than-a-definitive-verdict-on-that-assessment).
-10. [If the result was only obtained in the last few days, the information provided on this site should be regarded as fluid and provisional, rather than definitive and final](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#10-if-the-result-was-only-obtained-in-the-last-few-days-the-information-provided-on-this-site-should-be-regarded-as-fluid-and-provisional-rather-than-definitive-and-final).   
-11. [Problem-solving is only one component of the mathematical research process](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#11-problem-solving-is-only-one-component-of-the-mathematical-research-process).
+One should interpret the contributions listed here with the following disclaimers in mind:
 
-For a more in depth discussion of these caveats, see [this page](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats), or click in the individual items listed above.
+1. [This page is not a benchmark.](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#disclaimer-1)
+2. [Many problems on the site lack a thorough literature review.](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#disclaimer-2)
+3. [Keep selection bias in mind when drawing conclusions about success rates of AI systems.](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#disclaimer-3)
+4. [In some cases, Erdős himself or the problem site stated the problem incorrectly.](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#disclaimer-4)
+5. [Absence of past progress may reflect obscurity rather than difficulty.](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#disclaimer-5)
+6. [Contributions should be evaluated holistically.](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#disclaimer-6)
+7. [A solution to an Erdős problem does not automatically qualify as a publishable paper in a journal.](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#disclaimer-7)
+8. [We encourage formalizations of AI proofs in a formal language such as Lean.](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#disclaimer-8)
+9. [This wiki is only a superficial reference and is not a definitive verdict or assessment.](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#disclaimer-9)
+10. [The information provided on this page is provisional rather than final.](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#disclaimer-10)
+11. [Problem solving is only one component of mathematical research.](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#disclaimer-11)
+
+For a more in-depth discussion of these disclaimers, see [this page](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats), or click the individual items above.
 
 ## Frequently asked questions
 
