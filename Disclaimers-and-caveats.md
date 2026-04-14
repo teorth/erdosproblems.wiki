@@ -1,63 +1,73 @@
-One should interpret the contributions listed on the [AI contributions page](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems) with the following caveats in mind.
+One should interpret contributions listed on the [AI contributions page](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems) with the following disclaimers in mind.
 
 <a id="disclaimer-1"></a>
-## 1. One should not view this page as representing any sort of finely calibrated benchmark.  
+## 1. This page is not a benchmark.  
 
-Erdős problems vary widely in difficulty (by several orders of magnitude), with a core of very interesting, but extremely difficult problems at one end of the spectrum, and a "long tail" of under-explored problems at the other, many of which are "low hanging fruit" that are very suitable for being attacked by current AI tools.  Unfortunately, it is hard to tell in advance which category a given problem falls into, short of an expert literature review, which is not always available; see Disclaimer 2.  (However, if an Erdős problem is only stated once in the literature, and there is scant record of any followup work on the problem, this suggests that the problem may be of the second category.)  In particular, I would advise against direct comparison of raw counts of problems solved by one methodology or another, as this may not be an apples-to-apples comparison.   
+Erdős problems vary widely in difficulty, by several orders of magnitude, ranging from extremely difficult problems to low-hanging fruits. It is hard to tell in advance which category a given problem falls into. Moreover, a thorough literature review is not always available; see disclaimer 2. However, a problem only stated once in the literature with scant record of followup work may very well be of the second category. In particular, we advise against direct comparison of raw counts of problems solved by different methodologies, as this could be comparing apples to oranges.
 
 <a id="disclaimer-2"></a>
-## 2. Many of the problems on the site currently lack a thorough literature review. 
+## 2. Many problems on the site lack a thorough literature review. 
 
-In the absence of such a review, any designation of a problem as "open" should be viewed as provisional.  In particular, it has already happened multiple times that an AI tool has managed to solve a problem listed as open on the site, only to find shortly afterwards that the problem was in fact solved in the literature (though sometimes by a slightly different method); see Section 1(b) of the [main AI contributions page](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems). But this does not automatically imply that the AI somehow utilized the literature results to produce its own solution; it may instead be an indication that the problem was sufficiently low in difficulty that it was within reach of both the human literature and (independently) the AI tools.
+A designation of a problem as "open" is always provisional. It has happened many times that an AI system solved a problem listed as open, only to find that the problem was already solved in the literature; see section 1(b) of the [AI contributions page](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems). Note this does not automatically imply that the AI utilized the literature results to produce its solution.
 
-On the other hand, AI tools (particularly deep research tools) have been helpful in bridging this literature gap, although they are not 100% guaranteed to locate all relevant references.  Section 2(a) of the [main AI contributions page](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems) contains a reasonably comprehensive list of such uses of these tools for the Erdős problems.
+On the other hand, AI systems, particularly deep research products, have been helpful in bridging the literature gap. These are recorded in section 2(a) of the [AI contributions page](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems).
 
 <a id="disclaimer-3"></a>
-## 3. One should keep selection bias in mind before drawing any conclusions about the success rate of these tools.  
+## 3. Keep selection bias in mind when drawing conclusions about success rates of AI systems.  
 
-The reporting of these AI tools on this page is highly incomplete, particularly with regards to negative results.  For some more systematic efforts to collect both positive and negative results, see [here](https://mehmetmars7.github.io/Erdosproblems-llm-hunter/erdos.html) and [here](https://www.ocf.berkeley.edu/~neel/erdos.html).
+The reporting of AI contributions on this page is most likely incomplete, in particular with regards to negative results.
 
 <a id="disclaimer-4"></a>
-## 4. In a few cases, Erdős (or the problem web site) stated the problem incorrectly.  
+## 4. In some cases, Erdős himself or the problem site stated the problem incorrectly.  
 
-In such cases, the problem as literally stated might be solvable on a technicality, even though this was not the actual question Erdős intended to ask.  Working out what Erdős actually intended in such cases requires a somewhat subjective contextual analysis guided by expertise in the subject.
+In these cases, the problem as literally stated might be easily solvable, perhaps on a technicality, but this likely was not the actual question Erdős intended.  Working out what Erdős intended may require some expertise in the subject.
 
-It is also worth bearing in mind that the Erdős problems are not meant to be a precise test, benchmark, competition, or exam; their interest and value is not so much in the literal solvability of their "official" statement, but rather in how they advance the understanding of the field as a whole. See Disclaimers 1 and 6.
+Also bear in mind that the Erdős problems are not meant to be a precise test, benchmark, or competition; see disclaimer 1. Moreover, their interest is not in the literal solvability but rather in how they advance our understanding of mathematics; see disclaimer 6.
 
 <a id="disclaimer-5"></a>
-## 5. Absence of any past progress may be a reflection of the obscurity of the problem rather than of its difficulty.
+## 5. Absence of past progress may reflect obscurity rather than difficulty.
 
-If an Erdős problem was first posed $N$ years ago, and was recently solved by an AI tool, it may be misleading to make announcements such as "this problem resisted all human efforts at proof for $N$ years" in order to imply that the problem is particularly difficult.  Such an announcement may be technically true, especially if a comprehensive literature review turns up no significant prior literature on the problem, but it is also possible that this particular question received very little attention from human mathematicians during this time period.  (If on the other hand there is substantial literature expending significant effort on establishing partial results, without generating a clear path to a full solution, this is more convincing evidence of difficulty than mere absence of literature.) 
+If an Erdős problem was posed $N$ years ago and was recently solved by an AI system, it may be tempting to read this as: "the problem resisted all human attempts at solution for $N$ years" in order to imply that the problem is difficult. Instead, it could very well be that the problem has received little attention from or is relatively unknown to mathematicians.
+
+On the contrary, if there is substantial literature expending effort on partial results, without getting a clear path to a full solution, this is much stronger evidence of the problem's difficulty.
 
 <a id="disclaimer-6"></a>
-## 6. Contributions to Erdős problems should be evaluated holistically.  
+## 6. Contributions should be evaluated holistically.
 
-The mathematical interest in these problems does not stem purely from their solution, but also on what insights and lessons the work on these problems sheds on related topics, and how the problem fits into the broader context of the field.  When a solution is human-generated, such additional connections to the rest of the subject tend to be provided organically through the remarks and comments generated in the writing process (which often includes a literature review step).  However, when a solution is primarily AI-generated, this useful penumbra of additional context may be largely absent, rendering the final product of less mathematical utility even if it does technically solve the stated problem.  Thus, one should take into account the extent to which the results have been integrated into the existing web of knowledge around the problem, in addition to whether the problem itself was solved.  See also Disclaimer 11.
+Interest in a mathematical problem does not stem purely from their solution but also from lessons and insights that the work on these problems shed on related topics and how the problem fits into the broader context of its field.
+
+Usually, connections to the rest of the subject are provided through remarks and comments as part of the writing process, which includes literature review. Nevertheless, a solution that is primarily generated by AI may lack this penumbra of additional context. The final product may thus have less utility than usual even though it solves the problem. One should keep this in mind when evaluating AI contributions. See also disclaimer 11.
 
 <a id="disclaimer-7"></a>
-## 7. Not every solution to an open Erdős problem would automatically qualify as a publishable paper in a reputable math journal.  
+## 7. A solution to an Erdős problem does not automatically qualify as a publishable paper in a journal.
 
-This is especially the case if the problem has not attracted significant prior literature, and the proof techniques ended up being minor modifications of existing methods.  However, even when the problem solved was obscure and the proof was routine, it is still worth having the solution recorded somewhere in the published literature; the usual solution in such situations is to bundle such solutions as components of a larger paper which makes additional contributions such as a broader literature review, an exploration of the strengths and weaknesses of known methods (using such solutions as examples), and highlighting the open problems that continue to lie out of reach of these methods.
+This is especially the case if the problem has no significant prior literature and the proof methods are minor modifications of existing techniques.
+
+However, it sometimes is worth recording such a solution somewhere in literature. One way is to bundle many solutions as components of a larger paper which also makes other contributions such as a broader literature review, an exploration of strengths and weaknesses of known methods using such solutions as examples, and highlighting open problems that cannot be solved by these methods.
 
 <a id="disclaimer-8"></a>
-## 8. It is considered good practice to formalize AI-generated proofs in a proof assistant language such as Lean.  
+## 8. We encourage formalizations of AI proofs in a formal language such as Lean.
 
-This significantly increases confidence in the argument and can encourage more experts to invest time into reading the proof. However, there are still "exploits" available in such guarantees, for instance if the formal proof introduces additional axioms, or if there is a misformalization of the problem statement that may exploit some quirk of the math library or syntax used in the formalization.  An AI-generated formal proof that is suspiciously short and elementary (or suspiciously verbose and trivial) is particularly subject to this issue, particularly in the hands of a user without extensive experience formalizing proofs by hand.
+This increases confidence in the argument and can incentivize experts to invest time into examining the argument. But note that there are still possible exploits here. See <a href="https://leanprover-community.github.io/did_you_prove_it.html">this Lean guide</a> as a starting point.
+
+Some common risks are: 1) introduction of unproved axioms; 2) misformalization of the problem statement. If the formal proof is suspiciously short, is suspiciously long, or looks suspiciously trivial, there may be reason to look into it further.
 
 <a id="disclaimer-9"></a>
-## 9. One should view this wiki as reference to allow one to begin the complex process of assessing the full ramifications of an AI-assisted contribution, rather than a definitive verdict on that assessment.
+## 9. This wiki is only a superficial reference and is not a definitive verdict or assessment.
 
-The data in these tables is only a summary of some of the aspects of the AI contribution being recorded, in order to organize such data in a systematic fashion.  However, the nature of each contribution often contains additional nuances and details beyond the information recorded here.  For a fuller picture of each contribution, I recommend visiting the linked page on the Erdős problem web site, and reading both the status page and the forum comments carefully.
+The data in these tables is only a summary of some aspects of the AI contributions being recorded, organized in a systematic fashion. The nature of each contribution itself contains additional nuances and details. For a fuller picture if desired, we recommend visiting the linked page on the Erdős problem site.
 
 <a id="disclaimer-10"></a>
-## 10. If the result was only obtained in the last few days, the information provided on this site should be regarded as fluid and provisional, rather than definitive and final.   
+## 10. The information provided on this page is provisional rather than final.
 
-The status of AI contributions as recorded on this wiki is subject to revision as new information comes in, for instance regarding the discovery of relevant past literature, or errors found in the AI-generated argument, the formulation of the Erdős problem, or in previous published or unpublished work on the problem.  This status tends to stabilize, but only after a few days of the result being reported.
+The status of AI contributions is always subject to revision as new information comes in. This could be, for instance, discovery of relevant literature, error found in the argument, or change in problem formulation.
 
 <a id="disclaimer-11"></a>
-## 11. Problem solving is only one component of the mathematical research process.
+## 11. Problem solving is only one component of mathematical research.
 
-The Erdős problem web site, and by extension this repository, is of course focused on the (solved and unsolved) problems of Erdős.  The solving of mathematical problems is an important component of mathematical research, and is one which is relatively easy to quantify: as long as arguments and problem statements are both written clearly and unambiguously, one can check whether a proposed argument solves a problem or not.  This quantification makes problem-solving a particularly attractive goal for experiments with machine learning and AI tools, as it provides some obvious benchmarks to hillclimb on.  However, this singular focus on problem-solving can give the misleading impression that this is the **only** activity that mathematicians 
-consider to be important in research, which is certainly not the case.  For instance, the complementary activity of *theory-building* - developing conceptual frameworks that most naturally encapsulate a body of mathematical results and phenomena - is also essential, albeit significantly harder to quantify.  Thurston's famous essay "[On proof and progress in mathematics](https://arxiv.org/abs/math/9404236)" is well worth reading in this regard, as is Timothy Gowers "[The two cultures of mathematics](https://www.dpmms.cam.ac.uk/~wtg10/2cultures.pdf)". Other important activities include exposition, teaching and outreach, curating and developing the literature, mentoring and building mathematical communities, and developing other research infrastructure such as conferences, journals, mathematics departments, institutes, societies, or mathematical databases and software.  
+The Erdős problem site, and by extension this repository, is focused on the solved and unsolved problems of Erdős. The solving of mathematical problems is an important component of mathematical research, and it is one which is relatively easy to quantify: as long as arguments and problem statements are both written clearly and unambiguously, one can check whether a proposed argument solves a problem. This quantification makes problem solving an attractive goal for experimentation with AI systems, as it provides objective criteria for improvements.
 
-In view of this, one should not draw any conclusions about the mathematical community as a whole from a perusal of this specific web site devoted to a specific set of mathematical problems.  See also Disclaimer 6.
+Such focus on problem solving may give the misleading impression that this is the **only**, or at least primary, activity that mathematicians 
+consider important in research. This is not the case. The complementary activity of *theory-building* - developing conceptual frameworks that most naturally encapsulate a body of mathematical results and phenomena - is also essential, albeit harder to quantify. Thurston's famous essay "[On proof and progress in mathematics](https://arxiv.org/abs/math/9404236)" is well worth reading in this regard, as is Timothy Gowers' "[The two cultures of mathematics](https://www.dpmms.cam.ac.uk/~wtg10/2cultures.pdf)". Other activities include exposition, teaching and outreach, curating and developing the literature, mentoring and building mathematical communities, and developing other research infrastructure such as conferences, journals, mathematics departments, institutes, societies, or mathematical databases and software.
+
+The takeaway is that one should refrain from drawing conclusions about the mathematical community as a whole from this specific web site only devoted to a small subset of mathematics problems. See also disclaimer 6.
