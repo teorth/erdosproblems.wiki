@@ -1,0 +1,33 @@
+This can be exciting and exhilarating! But if you are not a domain expert in this subject, then you may fall victim to one of the [caveats](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats) (disclaimers 2, 4, 6, 8, and 10 are particularly relevant), since AI systems can give incorrect statements and arguments.
+
+## 1. Questions to ask yourself
+
+Take a deep breath, stay grounded, and ask yourself the following:
+
+1. **Do I understand what the key ideas of the solution are, and how the hypotheses are utilized to reach the conclusion?** If you cannot communicate the main ideas of the proof to others without consulting the AI solution, this is a significant *red flag* that the solution may be incorrect.
+
+2. **Do I understand why this question was asked by Erdős, and why the hypotheses and conclusions were formulated the way they were?** Carefully reading the original source papers of Erdős, as well as other references mentioned on the Erdős problem page, can provide valuable context. Also be aware that you may be solving a wrong version of the problem (see [disclaimer 4](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#disclaimer-4)).
+
+3. **Have I performed my own literature review on the problem? How does this problem relate to other results and questions in the field?** Traditional literature review involves careful reading of relevant papers, using web search tools such as [Google Scholar](https://scholar.google.com/), or bibliographic search engines such as [MathSciNet](https://mathscinet.ams.org/mathscinet/search.html) or [zbMath](https://zbmath.org/); in particular, doing forward and backward citation searches on the key papers identified on Erdős problem page is an excellent place to start (see [disclaimer 2](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#disclaimer-2)). Nowadays, AI deep research products, such as in ChatGPT or Gemini, are also worth utilizing. If you are not a domain expert, but are in contact with one, running your proposed solution past them for comments would also be highly recommended, provided you stay respectful of their time.
+
+4. **How does the proof method compare to that in past literature? What was the key new insight that allowed this solution to succeed when previous methods failed?** Being able to answer previous questions will likely give you the ability to answer this question as well; in contrast, being unable to satisfactorily answer this question is another significant *red flag*. Concretely, **a proof that is suspiciously short, is suspiciously elementary, proves significantly more than the problem asks for, or does not fully utilize the given hypotheses, could  be solving a misstated or misformalized version of the problem**.
+
+## 2. Best practices
+
+The following practices also help:
+
+1. **Submit your proof to a separate AI system and ask it to critically evaluate the proof for correctness, and whether it is actually solving the Erdős problem in the spirit intended**. Nevertheless, note well that it is important to specify that one is interested in constructive criticism; current AI systems tend to exhibit *sycophancy* and will aim for flattering responses rather than critical ones.
+
+2. **Proposed solutions are more likely to be taken seriously if written to professional standards**. If you are not a professional mathematician, you may find this [writing advice](https://terrytao.wordpress.com/advice-on-writing-papers/) to be useful. However, do note that such writing when produced with AI may be of less utility than comparable human writing (see [disclaimer 6](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#disclaimer-6)).
+
+3. **If possible, generate a formalized version of the proof**. Nowadays there are several autoformalization systems available to formalize your solution in a language such as Lean; for instance, one can try any of the major LLMs, or specialized systems such as Aristotle. If an LLM can indeed be coaxed to produce a Lean proof, one should then verify it, for instance by following these [instructions](https://leanprover-community.github.io/did_you_prove_it.html) and, for additional security, these [further instructions](https://lean-lang.org/doc/reference/latest/ValidatingProofs/). Having a valid Lean certificate will **significantly** increase the chance that your solution receives serious expert attention, although there is still the possibility of reliance on exploits if you do not have expertise in Lean to verify the proof (see [disclaimer 8](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#disclaimer-8)). Also, it is best if the statement of the result being proven is formalized by a human, or an external third party, rather than by the AI doing the proof, as the latter can lead to a misformalized statement.
+
+If you believe you have performed due diligence, then it would be appropriate to announce your solution, with relevant links and summaries, to the Erdős problem page, where the community there will evaluate this submission. One should bear in mind the <a href="https://www.erdosproblems.com/forum/">comment policy</a> of that site when doing so.
+
+## 3. Additional tips
+
+These further points are worth making:
+
+1. **Erdős problems are not a benchmaxxing competition**. The problems should be viewed primarily as a convenient set of guideposts for deepening our understanding of an area of mathematics; while some of them have turned out to be central to further development of a field, they are not an objective in and of themselves. (Although, Erdős did offer some minor cash prizes for a small number of problems; these are currently administered by [Steve Butler](https://sites.google.com/view/stevebutler) at the Combinatorics Foundation.) An overly competitive lens is in fact detrimental to the collaborative spirit of modern mathematics, and is generally discouraged by the mathematics community.
+
+2. **Rushing to announce your results may lead to an awkward update later**. It has happened multiple times when an AI proof of an Erdős problem was excitedly announced on social media once it received preliminary positive comments from the community, with the post then going viral, only to find a day or two later that there were additional relevant references or other context that required a significant correction to the initial post. We recommend doing your own due diligence on the problem as above before making any major social media announcements; and perhaps wait a little bit for community assessment (see [disclaimer 10](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#disclaimer-10)).
