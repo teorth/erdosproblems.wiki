@@ -569,4 +569,4 @@ Sorted by author's last name alphabetically.
 
 | Problem | A | B | C | D | E | F |
 | ------- | - | - | - | - | - | - |
-| None
+| [[856]](https://www.erdosproblems.com/856) | Przemek Chojecki | GPT-5.4 Pro | 15 Apr, 2026 | ?
