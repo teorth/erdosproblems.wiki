@@ -100,6 +100,7 @@ Sorted by author's last name alphabetically.
 | [[138]](https://www.erdosproblems.com/138) | DeepMind prover agent | 10 Apr, 2026 | 🟡 Partial result (Lean)
 | [[205]](https://www.erdosproblems.com/205) | Aristotle, GPT-5.2 Thinking | 10 Jan, 2026 | 🟢 Full solution (Lean)
 | [[233]](https://www.erdosproblems.com/233) | GPT-5.2 Pro | 18 Jan, 2026 | 🔴 Incorrect (conditional) proof found
+| [[251]](https://www.erdosproblems.com/251) | GPT-5.4 Pro | 15 Apr, 2026 | 🟡 Solution to variant problem
 | [[358]](https://www.erdosproblems.com/358) | GPT-5.2 Pro | 11 Feb, 2026 | 🔴 Argument with major gaps made
 | [[457]](https://www.erdosproblems.com/457) | Aristotle, GPT-5.2 Pro | 2 Mar, 2026 | 🟢 Full solution (Lean)
 | [[460]](https://www.erdosproblems.com/460) | GPT-5.2 Thinking | 14 Jan, 2026 | 🟡 Cheap solution to previous formulation of the problem
