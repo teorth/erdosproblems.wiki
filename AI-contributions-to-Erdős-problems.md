@@ -388,7 +388,7 @@ Sorted by author's last name alphabetically.
 | [[1216]](https://www.erdosproblems.com/1216) | GPT-5.4 Thinking | 12 Apr, 2026 | 🟡 Related results found
 
 <a id="sect-2b"></a>
-## 2(b). Formalization
+### 2(b). Formalization
 
 | Problem | Proof to formalize | AI systems | Date |
 | ------- | ------------------ | ---------- | -----|
