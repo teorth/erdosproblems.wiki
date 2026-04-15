@@ -326,7 +326,7 @@ Sorted by author's last name alphabetically.
 | [[659]](https://www.erdosproblems.com/659) | Gemini Deep Research | 13 Jan, 2026 | 🟡 Partial results, upgradeable to full solution, found
 | [[686]](https://www.erdosproblems.com/686) | Gemini Deep Research, Gemini Deep Think, GPT | 18 Oct, 2025 | No significant results found 
 | [[689]](https://www.erdosproblems.com/689) | ChatGPT Deep research, Gemini Deep Research | 29 Oct, 2025 | No significant results found
-| [[672]](https://www.erdosproblems.com/672) | GPT | 7 Jan, 2025 | 🟡 Partial results found
+| [[672]](https://www.erdosproblems.com/672) | GPT | 7 Jan, 2026 | 🟡 Partial results found
 | [[700]](https://www.erdosproblems.com/700) | ChatGPT Deep research | 17 Dec, 2025 | No significant results found
 | [[705]](https://www.erdosproblems.com/705) | GPT | 26 Jan, 2026 | 🟢 Full solution found
 | [[705]](https://www.erdosproblems.com/705) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found
