@@ -488,6 +488,7 @@ Sorted by author's last name alphabetically.
 | [[898]](https://www.erdosproblems.com/898) | 🟢 Barrow and Mordell (1937) | Aristotle, Gemini 3 Flash | 28 Jan, 2026
 | [[905]](https://www.erdosproblems.com/905) | 🟢 Khadžiivanov and Nikiforov (1979) | Aristotle, GPT-5.4 | 7 Apr, 2026
 | [[907]](https://www.erdosproblems.com/907) | 🟢 de Bruijn (1951) | Aristotle | 7 Apr, 2026
+| [[914]](https://www.erdosproblems.com/914) | 🟢 Kierstead and Kostochka (2008) | Aristotle | 15 Apr, 2026
 | [[947]](https://www.erdosproblems.com/947) | 🟢 Mirsky and Newman + Davenport and Rado | Aristotle, GPT | 2 Feb, 2026
 | [[958]](https://www.erdosproblems.com/958) | 🟢 Clemen, Dumitrescu, and Liu (2025) | Seed Prover 1.5 | 19 Dec, 2025
 | [[964]](https://www.erdosproblems.com/964) | 🟢 Eberhard (2025) | Antigravity, Aristotle, Gemini | 14 Feb, 2026
