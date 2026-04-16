@@ -579,3 +579,4 @@ Sorted by author's last name alphabetically.
 | ------- | - | - | - | - | - | - |
 | [[856]](https://www.erdosproblems.com/856) | Przemek Chojecki | GPT-5.4 Pro | 15 Apr, 2026 | ?
 | [[858]](https://www.erdosproblems.com/858) | Przemek Chojecki | GPT-5.4 Pro | 15 Apr, 2026 | ?
+| [[1217]](https://www.erdosproblems.com/1217) | GPT-5.4 Pro | 16 Apr, 2026 | 🟢 Full solution [lit?]
