@@ -389,6 +389,7 @@ Sorted by author's last name alphabetically.
 | [[1153]](https://www.erdosproblems.com/1153) | ChatGPT Deep research | 1 Feb, 2026 | No new significant results found
 | [[1154]](https://www.erdosproblems.com/1154) | GPT-5.2 Thinking | 24 Jan, 2026 | 🟡 Partial results found
 | [[1161]](https://www.erdosproblems.com/1161) | GPT-5.2 Thinking | 24 Jan, 2026 | 🟢 Full solution found
+| [[1198]](https://www.erdosproblems.com/1198) | GPT-5.4 | 16 Apr, 2026 | 🟡 Partial results found
 | [[1216]](https://www.erdosproblems.com/1216) | ChatGPT Deep research | 10 Mar, 2026 | 🟢 Solution stronger than problem found
 | [[1216]](https://www.erdosproblems.com/1216) | GPT-5.4 Thinking | 12 Apr, 2026 | 🟡 Related results found
 
