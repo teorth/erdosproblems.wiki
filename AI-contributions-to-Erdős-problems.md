@@ -453,6 +453,7 @@ Sorted by author's last name alphabetically.
 | [[476]](https://www.erdosproblems.com/476) | 🟢 Alon, Nathanson, and Ruzsa (1995) | Aristotle | 31 Dec, 2025
 | [[480]](https://www.erdosproblems.com/480) | 🟢 Chung and Graham (1984) | Aristotle | 28 Nov, 2025
 | [[481]](https://www.erdosproblems.com/481) | 🟢 Barreto (2025) | Aristotle, Claude | 1 Dec, 2025
+| [[484]](https://www.erdosproblems.com/484) | 🟢 Erdős, Sárközy, and Sós (1989) | Aristotle | 15 Apr, 2026
 | [[487]](https://www.erdosproblems.com/487) | 🟢 Kleitman (1971) | Aristotle | 16 Feb, 2026
 | [[497]](https://www.erdosproblems.com/497) | 🟢 Kleitman (1969) | Aristotle | 4 Feb, 2026
 | [[498]](https://www.erdosproblems.com/498) | 🟢 Kleitman (1965) | Aristotle, Claude Opus, Gemini Flash, Gemini Pro | Jan 27, 2026
