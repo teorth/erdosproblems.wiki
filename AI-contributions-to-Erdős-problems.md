@@ -498,6 +498,7 @@ Sorted by author's last name alphabetically.
 | [[867]](https://www.erdosproblems.com/867) | 🟢 Freud (1993) | Aristotle | 7 Apr, 2026
 | [[897]](https://www.erdosproblems.com/897) | 🟢 Erdős and Wirsing (1975) | Aristotle | 27 Nov, 2025
 | [[898]](https://www.erdosproblems.com/898) | 🟢 Barrow and Mordell (1937) | Aristotle, Gemini 3 Flash | 28 Jan, 2026
+| [[904]](https://www.erdosproblems.com/904) | 🟢 Bollobás and Nikiforov (2005) | Aristotle | 18 Apr, 2026
 | [[905]](https://www.erdosproblems.com/905) | 🟢 Khadžiivanov and Nikiforov (1979) | Aristotle, GPT-5.4 | 7 Apr, 2026
 | [[907]](https://www.erdosproblems.com/907) | 🟢 de Bruijn (1951) | Aristotle | 7 Apr, 2026
 | [[914]](https://www.erdosproblems.com/914) | 🟢 Kierstead and Kostochka (2008) | Aristotle | 15 Apr, 2026
