@@ -136,6 +136,7 @@ Sorted by author's last name alphabetically.
 | [[1141]](https://www.erdosproblems.com/1141) | OpenAI internal model | 9 Apr, 2026 | 🟢 Full solution
 | [[1196]](https://www.erdosproblems.com/1196) | GPT-5.4 Pro | 13 Apr, 2026 | 🟢 Full solution
 | [[1202]](https://www.erdosproblems.com/1202) | GPT-5.4 Pro | 1 Apr, 2026 | 🟢 Full solution
+| [[1217]](https://www.erdosproblems.com/1217) | GPT-5.4 Pro | 16 Apr, 2026 | 🟢 Full solution
 
 <a id="sect-1b"></a>
 ### 1(b). AI alongside literature
@@ -584,4 +585,3 @@ Sorted by author's last name alphabetically.
 | ------- | - | - | - | - | - | - |
 | [[856]](https://www.erdosproblems.com/856) | Przemek Chojecki | GPT-5.4 Pro | 15 Apr, 2026 | ?
 | [[858]](https://www.erdosproblems.com/858) | Przemek Chojecki | GPT-5.4 Pro | 15 Apr, 2026 | ?
-| [[1217]](https://www.erdosproblems.com/1217) | GPT-5.4 Pro | 16 Apr, 2026 | 🟢 Full solution [lit?]
