@@ -430,6 +430,7 @@ Sorted by author's last name alphabetically.
 | [[258]](https://www.erdosproblems.com/258) | 🟢 GPT-5.4 Pro (2026) | Aristotle | 14 Apr, 2026
 | [[268]](https://www.erdosproblems.com/268) | 🟢 Kovač (2024) | Aristotle | 13 Apr, 2026
 | [[275]](https://www.erdosproblems.com/275) | 🟢 Balister, Bollobas, Morris, Sahasrabudhe, and Tiba (2020) | Aristotle | 20 Jan, 2026
+| [[280]](https://www.erdosproblems.com/280) | 🟢 Cambie (2025) | Aristotle | 18 Apr, 2026
 | [[281]](https://www.erdosproblems.com/281) | 🟢 GPT-5.2 Pro (2026) | Aristotle, Gemini 3 Flash | 19 Jan, 2026
 | [[283]](https://www.erdosproblems.com/283) | 🟡 van Doorn (2025) | Aristotle | 28 Mar, 2026
 | [[290]](https://www.erdosproblems.com/290) | 🟢 van Doorn (2024) | Aristotle | 14 Jan, 2026
