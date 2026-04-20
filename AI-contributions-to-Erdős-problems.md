@@ -1,5 +1,7 @@
 This AI Wiki collects contributions of AI systems to the understanding of Erdős problems.
 
+If you are interested in getting started with using AI for research mathematics, we have some [free advice](https://github.com/teorth/erdosproblems/wiki/Getting-started-with-using-AI-for-research-mathematics).
+
 ## Introduction
 
 For some further discussion of AI contributions, see the [AI thread](https://www.erdosproblems.com/forum/thread/AI%20Contributions).
