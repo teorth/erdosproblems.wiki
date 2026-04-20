@@ -562,6 +562,7 @@ Sorted by author's last name alphabetically.
 | [[783]](https://www.erdosproblems.com/783) | GPT-5.2 Thinking | 24 Jan, 2026 | 🟡 GPT-5.2 (2026)
 | [[783]](https://www.erdosproblems.com/783) | GPT-5.2 Thinking | 21 Feb, 2026 | 🟡 Tao (2026)
 | [[846]](https://www.erdosproblems.com/846) | GPT-5.2 Thinking | 25 Feb, 2026 | 🟢 DeepMind prover agent (2026)
+| [[1196]](https://www.erdosproblems.com/1196) | GPT-5.4 Thinking | 20 Apr, 2026 | 🟢 Tao (2026)
 
 <a id="sect-2e"></a>
 ### 2(e). Computation
