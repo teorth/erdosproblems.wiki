@@ -4,7 +4,7 @@ If one is not a domain expert, and is not sufficiently cautious when using these
 
 Domain experts make progress on difficult open problems by finding arguments to reduce the problems to simpler ones, which then need the assistance of other mathematicians with a different *box of tools* to solve. AI systems do have capability to also achieve such reductions. However, AI systems can also "reduce" the problem to an even more difficult problem, especially if the final claim is highly technical. In general, it is often easier to show that a problem follows from a *harder* problem than to show that it follows from an easier one!
 
-Human experts, with their [combination of both rigorous and intuitive reasoning](https://terrytao.wordpress.com/career-advice/theres-more-to-mathematics-than-rigour-and-proofs/), eventually develop a sense of how difficult a given claim should be to prove, and if a claimed reduction is obtained by other humans, they can assess with some degree of accuracy whether that reduction represents real progress towards a problem, or is simply relocating its main difficulties. On the other hand, AI arguments may lack the high-level conceptual overview that facilitates such an assessment. As such, it can require a significant investment of time and careful attention in order for a human expert to assess whether an AI partial solution is viable.
+Human experts, with the [combination of both rigorous and intuitive reasoning](https://terrytao.wordpress.com/career-advice/theres-more-to-mathematics-than-rigour-and-proofs/), eventually develop a sense of how difficult a given claim should be to prove, and if a claimed reduction is obtained by other humans, they can assess with some degree of accuracy whether that reduction represents real progress towards a problem, or is simply relocating its main difficulties. On the other hand, AI arguments may lack the high-level conceptual overview that facilitates such an assessment. As such, it can require a significant investment of time and careful attention in order for a human expert to assess whether an AI partial solution is viable.
 
 This may not entice domain experts to look at an AI partial solution.
 
@@ -18,4 +18,4 @@ For reductions specifically, these tips may also help:
 
 2. Explain at a conceptual level what this statement is saying, and how it compares to other statements, conjectures, or heuristics of a similar nature in the literature.
 
-3. Describe at a high level, and preferably in your own voice, how the original problem follows from this statement.
+3. Describe at a high level, preferably in your own voice, how the original problem follows from this statement.
