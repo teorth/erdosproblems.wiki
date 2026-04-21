@@ -329,6 +329,7 @@ Sorted by author's last name alphabetically.
 | [[575]](https://www.erdosproblems.com/575) | GPT | 14 Jan, 2026 | 🟡 Paper identifying a misstatement to the problem found
 | [[591]](https://www.erdosproblems.com/591) | ChatGPT Deep research | 17 Jan, 2026 | 🟢 Full solution found
 | [[591]](https://www.erdosproblems.com/591) | Aletheia | 1 Feb, 2026 | 🟢 Full solution found
+| [[602]](https://www.erdosproblems.com/602) | GPT-5-4. Thinking | 20 Apr, 2026 | 🟡 Related results found
 | [[621]](https://www.erdosproblems.com/621) | GPT-5 | 13 Oct, 2025 | 🟢 Full solution found
 | [[645]](https://www.erdosproblems.com/645) | GPT-5 | 20 Oct, 2025 | 🟢 Full solution found
 | [[650]](https://www.erdosproblems.com/650) | ChatGPT Deep research | 6 Mar, 2026 | 🟢 Full solution found
