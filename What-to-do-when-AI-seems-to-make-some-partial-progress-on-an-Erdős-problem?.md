@@ -1,4 +1,4 @@
-If one is not a domain expert, one may not be able to distinguish a useful partial progress from a useless one, and one needs to put in some efforts to help experts to make such judgments.
+If one is not a domain expert, one may not be able to distinguish a useful partial progress from a useless one, and one needs to put in some efforts to help experts make such judgments.
 
 ## Where the difficulties lie
 
@@ -10,10 +10,10 @@ Human experts use their [combination of rigorous and intuitive reasoning](https:
 
 Follow "Questions to ask yourself" and "Best practices" in [this FAQ](https://github.com/teorth/erdosproblems/wiki/What-to-do-when-I-think-I-managed-to-get-AI-to-solve-an-Erd%C5%91s-problem%3F).
 
-Additional tips specific to partial progress:
+Tips specific to partial progress:
 
 1. Clearly identify salient results obtained.
 
-2. Conceptually describe how these compare to similar statements, heuristics, or conjectures in the literature.
+2. Conceptually describe how these compare to similar statements, heuristics, or conjectures in literature.
 
 3. Personally explain how these are expected to help with the problem.
