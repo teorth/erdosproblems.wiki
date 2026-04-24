@@ -48,7 +48,7 @@ This is especially so if the problem has no significant prior literature and the
 However, it may be worth recording such a solution in literature. One way is to include the solution in a larger paper that makes other contributions.
 
 <a id="disclaimer-8"></a>
-### 8. We encourage formalizations of AI proofs in a formal language such as Lean.
+### 8. We encourage formalizations of AI proofs in a formal language such as Lean
 
 This increases confidence in the argument and can incentivize experts to invest time into examining the argument. But note there are still possible exploits here. See <a href="https://leanprover-community.github.io/did_you_prove_it.html">this Lean guide</a> as a starting point.
 
