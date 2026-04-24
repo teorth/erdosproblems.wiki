@@ -1,21 +1,19 @@
-If one is not a domain expert, and is not sufficiently cautious when using these AI systems, one may not be able to distinguish a useful reduction (simplification of problem) from a useless one, and one needs to make some efforts to make it easier for experts to weigh in on such judgments.
+If one is not a domain expert, one may not be able to distinguish a useful partial progress from a useless one, and one needs to put in some efforts to help experts to make such judgments.
 
 ## Where the difficulties lie
 
-Domain experts make progress on difficult open problems by finding arguments to reduce the problems to simpler ones, which then need the assistance of other mathematicians with a different *box of tools* to solve. AI systems do have capability to also achieve such reductions. However, AI systems can also "reduce" the problem to an even more difficult problem, especially if the final claim is highly technical. In general, it is often easier to show that a problem follows from a *harder* problem than to show that it follows from an easier one!
+Domain experts make progress on difficult problems by, e.g., finding arguments to reduce the problems to simpler ones. These can then be attacked by other mathematicians with different *boxes of tools*. AI systems can also play a similar role. However, it also possible to "reduce" the problem to a more difficult problem.
 
-Human experts, with the [combination of both rigorous and intuitive reasoning](https://terrytao.wordpress.com/career-advice/theres-more-to-mathematics-than-rigour-and-proofs/), eventually develop a sense of how difficult a given claim should be to prove, and if a claimed reduction is obtained by other humans, they can assess with some degree of accuracy whether that reduction represents real progress towards a problem, or is simply relocating its main difficulties. On the other hand, AI arguments may lack the high-level conceptual overview that facilitates such an assessment. As such, it can require a significant investment of time and careful attention in order for a human expert to assess whether an AI partial solution is viable.
-
-This may not entice domain experts to look at an AI partial solution.
+Human experts use their [combination of rigorous and intuitive reasoning](https://terrytao.wordpress.com/career-advice/theres-more-to-mathematics-than-rigour-and-proofs/) to gauge the difficulty of a given claim. They can often assess human arguments with reasonable accuracy. In contrast, AI arguments may lack high-level conceptual overview that helps with such assessment. It can require a significant time investment for an expert to assess the significance of an AI's partial progress.
 
 ## What you can do
 
-You can follow "Questions to ask yourself" and "Best practices" in [this FAQ](https://github.com/teorth/erdosproblems/wiki/I-think-I-managed-to-get-my-favorite-AI-system-to-solve-an-open-Erd%C5%91s-problem!-What-do-I-do-next%3F).
+Follow "Questions to ask yourself" and "Best practices" in [this FAQ](https://github.com/teorth/erdosproblems/wiki/What-to-do-when-I-think-I-managed-to-get-AI-to-solve-an-Erd%C5%91s-problem%3F).
 
-For reductions specifically, these tips may also help:
+Additional tips specific to partial progress:
 
-1. Identify a clear, stand-alone statement that one has reduced the problem to. This statement should be described with *standard* notation in literature.
+1. Clearly identify salient results obtained.
 
-2. Explain at a conceptual level what this statement is saying, and how it compares to other statements, conjectures, or heuristics of a similar nature in the literature.
+2. Conceptually describe how these compare to similar statements, heuristics, or conjectures in the literature.
 
-3. Describe at a high level, preferably in your own voice, how the original problem follows from this statement.
+3. Personally explain how these are expected to help with the problem.
