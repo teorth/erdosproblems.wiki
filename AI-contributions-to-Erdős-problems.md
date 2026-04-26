@@ -518,6 +518,7 @@ Sorted by the author's last name alphabetically.
 | [[785]](https://www.erdosproblems.com/785) | 🟡 Narkiewicz (1959/60) + 🟢 Ruzsa (2015) | Aristotle | 6 Mar, 2026
 | [[788]](https://www.erdosproblems.com/788) | 🟡 GPT-5.2 Pro (2026) | Aristotle | 20 Jan, 2026
 | [[794]](https://www.erdosproblems.com/794) | 🟢 Harris (2025) | Aristotle | 5 Feb, 2026
+| [[818]](https://www.erdosproblems.com/818) | 🟢 Solymosi (2009) | Aristotle | 25 Apr, 2026
 | [[835]](https://www.erdosproblems.com/835) | 🟡 Likely folklore | AlphaProof | 26 Dec, 2025
 | [[845]](https://www.erdosproblems.com/845) | 🟢 van Doorn and Everts (2025) | Aristotle | 8 Jan, 2026 (one form of result), 21 Jan, 2026 (second form)
 | [[848]](https://www.erdosproblems.com/848) | 🟢 Sawhney (2025) | Aristotle, Claude, GPT-5.2 | 28 Jan, 2026
