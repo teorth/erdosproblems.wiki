@@ -1,4 +1,4 @@
-One should interpret contributions on the [AI contributions page](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems) with the following disclaimers in mind.
+Here are some disclaimers on AI contributions to Erdős problems.
 
 <a id="disclaimer-1"></a>
 ### 1. This page is not a benchmark
@@ -10,14 +10,14 @@ However, a problem only stated once in the literature with scant record of follo
 <a id="disclaimer-2"></a>
 ### 2. Many problems on the site lack a thorough literature review
 
-A designation of a problem as "open" is always provisional. It has happened many times that an AI system solved a problem listed as open, only to find that the problem was already solved in the literature; see section 1(b) of the [AI contributions page](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems). Note this does not automatically imply that the AI utilized the literature results to produce its solution.
+A designation of a problem as "open" is always provisional. It has happened many times that an AI system solved a problem listed as open, only to find that the problem was already solved in the literature; see section 1(b). Note this does not automatically imply that the AI utilized the literature results to produce its solution.
 
-On the other hand, AI systems, particularly deep research products, have been helpful in bridging the literature gap. These are recorded in section 2(a) of the [AI contributions page](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems).
+On the other hand, AI systems, particularly deep research products, have been helpful in bridging the literature gap. These are recorded in section 2(a).
 
 <a id="disclaimer-3"></a>
 ### 3. Keep selection bias in mind when drawing conclusions about success rates of AI systems
 
-The reporting of AI contributions on this page is most likely incomplete, in particular with regards to negative results.
+The reporting of AI contributions in this wiki is most likely incomplete, in particular with regards to negative results.
 
 <a id="disclaimer-4"></a>
 ### 4. In some cases, Erdős himself or the problem site stated the problem incorrectly
@@ -29,7 +29,7 @@ Working out what Erdős intended may require some expertise in the subject.
 <a id="disclaimer-5"></a>
 ### 5. Absence of past progress may reflect obscurity rather than difficulty
 
-If an Erdős problem was posed $N$ years ago and was recently solved by an AI system, it may be tempting to conclude: "the problem resisted all human attempts at solution for $N$ years" in order to imply the problem is difficult. Instead, it could be that the problem has received little attention from or is relatively unknown to mathematicians.
+If an Erdős problem was posed $N$ years ago and was recently solved by AI, it may be tempting to conclude: "the problem resisted all human attempts at solution for $N$ years" in order to imply the problem is difficult. Instead, it could be that the problem has received little attention from or is relatively unknown to mathematicians.
 
 On the contrary, if there is literature expending effort on partial results without getting a clear path to a full solution, this is stronger evidence of the problem's difficulty.
 
@@ -69,6 +69,6 @@ The status of AI contributions is always subject to revision as new information 
 <a id="disclaimer-11"></a>
 ### 11. Problem solving is only one component of mathematical research
 
-The Erdős problem site and this wiki are focused on the problems of Erdős. The solving of mathematical problems is an important component of mathematical research, which is relatively easy to quantify. As long as problems and arguments are unambiguous, one can check whether a proposed argument solves a problem. Hence problem solving is an attractive goal for experimentation with AI systems as it provides objective improvement criteria.
+The Erdős problem site and this wiki are focused on problems of Erdős. Solving mathematical problems is an important component of mathematical research, which is relatively easy to quantify. As long as problems and arguments are unambiguous, one can check whether an argument solves a problem. Hence problem solving is an attractive goal for experimentation with AI systems as it provides objective improvement criteria.
 
-Such focus on problem solving may give the impression that this is the *only*, or primary, activity that mathematicians value in research. This is not the case. The complementary activity of *theory building* - construction of frameworks that naturally encapsulate mathematical phenomena - is no less essential but harder to quantify. We recommend reading Thurston's "[On proof and progress in mathematics](https://arxiv.org/abs/math/9404236)" and Timothy Gowers' "[The two cultures of mathematics](https://www.dpmms.cam.ac.uk/~wtg10/2cultures.pdf)". Other activities include exposition, teaching, curating literature, building communities, developing software and databases, and administration such as in journals, conferences, departments, and institutes.
+Such focus on problem solving may give the impression that this is the *only*, or primary, activity that mathematicians value in research. This is not the case. The complementary activity of *theory building* - construction of frameworks that naturally encapsulate mathematical phenomena - is no less essential but harder to quantify. For further reading, we recommend Thurston's "[On proof and progress in mathematics](https://arxiv.org/abs/math/9404236)" and Timothy Gowers' "[The two cultures of mathematics](https://www.dpmms.cam.ac.uk/~wtg10/2cultures.pdf)". Other activities include exposition, teaching, curating literature, building communities, developing software and databases, and administrative duties.
