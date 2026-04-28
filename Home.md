@@ -1,4 +1,4 @@
-Welcome to the AI Wiki of <a href="https://www.erdosproblems.com/">Erdős problems site</a>!
+Welcome to the AI Wiki of <a href="https://www.erdosproblems.com/">Erdős problems site</a>.
 
 Main page
 
