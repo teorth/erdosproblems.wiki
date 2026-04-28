@@ -76,7 +76,7 @@ Section 2 is further subdivided into:
 
 ### Section 2(c). Artifact generation
 
-*Artifact generation* is to make <a href="https://en.wikipedia.org/wiki/Artifact_(software_development)">tangible by-products</a> such as computer code and scientific images.
+*Artifact generation* is to make [tangible by-products](https://en.wikipedia.org/wiki/Artifact_(software_development)) such as computer code and scientific images.
 
 **Note**. Use of AI to generate non-scientific images for illustrative purposes are not recorded.
 
@@ -88,10 +88,10 @@ Section 2 is further subdivided into:
 
 ### Section 2(e). Computation
 
-*Computation* is to carry out a <a href="https://en.wikipedia.org/wiki/Computation">well-defined calculation</a>.
+*Computation* is to carry out a [well-defined calculation](https://en.wikipedia.org/wiki/Computation).
 
 **Q**: *Isn't AI automatically computing by its nature?*<br>
-**A**: Unless the desired task is directly performed by AI, the AI must write code to perform the *requested* computation. The *writing of code* and other informal reasoning is usually not a well-defined task, even though the code itself performs a well-defined task. So in practice this correctly defines what you'd expect regardless of the AI's nature. See also <a href="https://plato.stanford.edu/entries/supervenience/">here<a> if curious.
+**A**: Unless the desired task is directly performed by AI, the AI must write code to perform the *requested* computation. The *writing of code* and other informal reasoning is usually not a well-defined task, even though the code itself performs a well-defined task. So in practice this correctly defines what you'd expect regardless of the AI's nature. See also [here](https://plato.stanford.edu/entries/supervenience/) if curious.
 
 **Note**. Only computation which materially helped a research project on the problem in question are recorded.
 
