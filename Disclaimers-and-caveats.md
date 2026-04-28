@@ -50,7 +50,7 @@ However, it may be worth recording such a solution in literature. One way is to 
 <a id="disclaimer-8"></a>
 ### 8. We encourage formalizations of AI proofs in a formal language such as Lean
 
-This increases confidence in the argument and can incentivize experts to invest time into examining the argument. But note there are still possible exploits here. See <a href="https://leanprover-community.github.io/did_you_prove_it.html">this Lean guide</a> as a starting point.
+This increases confidence in the argument and can incentivize experts to invest time into examining the argument. But note there are still possible exploits here. See [this Lean guide](https://leanprover-community.github.io/did_you_prove_it.html) as a starting point.
 
 Some common risks are: 1) introduction of unproved axioms; 2) misformalization of the problem statement. If the formal proof is suspiciously short/long or looks suspiciously trivial, there may be reason to look into it further.
 
