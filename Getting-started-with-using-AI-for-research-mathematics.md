@@ -33,7 +33,7 @@ here because there is no objective consensus and the situation changes frequentl
 ### 4. Do not trust AI companies' recommendations
 
 We're not talking about profits or ulterior motives here. (And for the record, please do not assume such things
-beforehand; see also <a href="https://en.wikipedia.org/wiki/Hanlon%27s_razor">Hanlon's razor</a>.)
+beforehand; see also [Hanlon's razor](https://en.wikipedia.org/wiki/Hanlon%27s_razor).)
 
 For example, some features may have undesired (unintended) side effects that interfere with the AI's work.
 You are encouraged to look into what factors may have hindered the AI's performance and work to eliminate or reduce
@@ -77,8 +77,7 @@ Most importantly, you should be proud of the work, and you should care.
 ### 7. Stay positive
 
 Disruption to the old way invariably invites negative sentiments. See here for
-<a href="https://www.saturdayeveningpost.com/2017/01/get-horse-americas-skepticism-toward-first-automobiles/">
-some analogy</a>.
+[some analogy](https://www.saturdayeveningpost.com/2017/01/get-horse-americas-skepticism-toward-first-automobiles/).
 
 Nevertheless, stay positive.
 
