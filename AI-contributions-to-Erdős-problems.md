@@ -532,6 +532,7 @@ Sorted by the author's last name alphabetically.
 | [[1125]](https://www.erdosproblems.com/1125) | 🟢 Laczkovich (1984) | Aristotle | 11 Apr, 2026
 | [[1126]](https://www.erdosproblems.com/1126) | 🟢 de Bruijn (1966) | Aristotle | 27 Feb, 2026
 | [[1136]](https://www.erdosproblems.com/1136) | 🟢 Müller (2011) | Aristotle | 19 Apr, 2026
+| [[1138]](https://www.erdosproblems.com/1138) | 🟢 Cheri, Kumrawat, and Sunder (2026) | Aristotle | 4 May, 2026
 | [[1141]](https://www.erdosproblems.com/1141) | 🟢 OpenAI internal model (2026) | GPT-5.4 Pro | 11 Apr, 2026
 | [[1148]](https://www.erdosproblems.com/1148) | 🟢 Chojecki (2026) | Claude Opus 4.6, Gemini 3.1, GPT-5.4, UlamAI Prover | 17 Mar, 2026
 | [[1193]](https://www.erdosproblems.com/1193) | 🟢 Trivial | Aristotle | 13 Apr, 2026
