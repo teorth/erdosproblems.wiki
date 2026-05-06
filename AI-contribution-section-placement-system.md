@@ -74,19 +74,13 @@ Section 2 is further subdivided into:
 
 *Formalization* is to convert a mathematical proof into a formal language such as Lean.
 
-### Section 2(c). Artifact generation
-
-*Artifact generation* is to make [tangible by-products](https://en.wikipedia.org/wiki/Artifact_(software_development)) such as computer code and scientific images.
-
-**Note**. Use of AI to generate non-scientific images for illustrative purposes are not recorded.
-
-### Section 2(d). Rewriting
+### Section 2(c). Rewriting
 
 *Rewriting* is to produce a document based on a previous document either directly or via a critique.
 
 **Note**. Uses of AI to perform minor edits such as spelling or grammar fixes, translate from one language to another, extract or reformat data, or summarize an existing document, are not recorded. The standard is that the generated revision or critique led to substantive mathematical contributions to the argument, for instance by identifying gaps, simplifying proofs, or strengthening results.
 
-### Section 2(e). Computation
+### Section 2(d). Computation
 
 *Computation* is to carry out a [well-defined calculation](https://en.wikipedia.org/wiki/Computation).
 
@@ -107,10 +101,8 @@ Section 2 is further subdivided into:
 
 * Explanation of standard concepts; see section 2(a).
 
-* Generation of non-scientific images; see section 2(c).
+* Auxiliary writing tasks; see section 2(c).
 
-* Auxiliary writing tasks; see section 2(d).
-
-* Non-significant computation; see section 2(e).
+* Non-significant computation; see section 2(d).
 
 * Contributions not ready for review; see section 3.
