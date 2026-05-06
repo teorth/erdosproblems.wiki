@@ -3,16 +3,16 @@ Here are some disclaimers on AI contributions to Erdős problems.
 <a id="disclaimer-1"></a>
 ### 1. This page is not a benchmark
 
-Erdős problems vary widely in difficulty, by several orders of magnitude, ranging from extremely difficult problems to low-hanging fruits. It is hard to tell in advance which category a given problem falls into. Moreover, a thorough literature review is not always available; see disclaimer 2. 
+Erdős problems vary widely in difficulty, by several orders of magnitude, ranging from extremely difficult problems to low-hanging fruits. It is hard to tell in advance which category a given problem falls into. Moreover, a thorough literature review is not always available; see [disclaimer 2](#disclaimer-2). 
 
 However, a problem only stated once in the literature with scant record of followup work may very well be of the second category. In particular, we advise against direct comparison of raw counts of problems solved by different methodologies, as this could be comparing apples to oranges.
 
 <a id="disclaimer-2"></a>
 ### 2. Many problems on the site lack a thorough literature review
 
-A designation of a problem as "open" is always provisional. It has happened many times that an AI system solved a problem listed as open, only to find that the problem was already solved in the literature; see section 1(b). Note this does not automatically imply that the AI utilized the literature results to produce its solution.
+A designation of a problem as "open" is always provisional. It has happened many times that an AI system solved a problem listed as open, only to find that the problem was already solved in the literature; see [section 1(b)](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems#sect-1b). Note this does not automatically imply that the AI utilized the literature results to produce its solution.
 
-On the other hand, AI systems, particularly deep research products, have been helpful in bridging the literature gap. These are recorded in section 2(a).
+On the other hand, AI systems, particularly deep research products, have been helpful in bridging the literature gap. These are recorded in [section 2(a)](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems#sect-2a).
 
 <a id="disclaimer-3"></a>
 ### 3. Keep selection bias in mind when drawing conclusions about success rates of AI systems
