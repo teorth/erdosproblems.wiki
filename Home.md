@@ -7,6 +7,7 @@ Main page
 Supporting pages
 
 * [Getting started with using AI for research mathematics](https://github.com/teorth/erdosproblems/wiki/Getting-started-with-using-AI-for-research-mathematics)
+* [Notable cases of AI contributions to Erdős problems](https://github.com/teorth/erdosproblems/wiki/Notable-cases-of-AI-contributions-to-Erd%C5%91s-problems)
 * [AI contribution section placement system](https://github.com/teorth/erdosproblems/wiki/AI-contribution-section-placement-system)
 * [Disclaimers and caveats](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats)
 
