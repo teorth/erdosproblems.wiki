@@ -99,6 +99,7 @@ Sorted by the author's last name alphabetically.
 | [[205]](https://www.erdosproblems.com/205) | Aristotle, GPT-5.2 Thinking | 10 Jan, 2026 | 🟢 Full solution (Lean)
 | [[233]](https://www.erdosproblems.com/233) | GPT-5.2 Pro | 18 Jan, 2026 | 🔴 Incorrect (conditional) proof found
 | [[251]](https://www.erdosproblems.com/251) | GPT-5.4 Pro | 15 Apr, 2026 | 🟡 Solution to variant problem
+| [[263]](https://www.erdosproblems.com/263) | Aristotle, Claude Opus 4.7, GPT-5.5 Pro | 9 May, 2026 | 🟡 Partial result (Lean) (solution to second part)
 | [[358]](https://www.erdosproblems.com/358) | GPT-5.2 Pro | 11 Feb, 2026 | 🔴 Argument with major gaps made
 | [[457]](https://www.erdosproblems.com/457) | Aristotle, GPT-5.2 Pro | 2 Mar, 2026 | 🟢 Full solution (Lean)
 | [[477]](https://www.erdosproblems.com/477) | AlphaProof | 7 Jan, 2026 | 🟡 Solution to variant problem (Lean)
