@@ -397,6 +397,7 @@ Sorted by the author's last name alphabetically.
 | [[31]](https://www.erdosproblems.com/31) | 🟢 Lorentz (1954), Wouter van Doorn (2025) | Aristotle, GPT | 24 Nov, 2025
 | [[34]](https://www.erdosproblems.com/34) | 🟢 Konieczny (2015) | Aristotle | 5 Feb, 2026
 | [[38]](https://www.erdosproblems.com/38) | 🟢 GPT-5.5 Pro (2026) | Aristotle | 1 May, 2026
+| [[42]](https://www.erdosproblems.com/42) | 🟢 GPT-5.5 Pro (2026) | Codex, GPT-5.5 Pro | 10 May, 2026
 | [[43]](https://www.erdosproblems.com/43) | 🟡 Barreto (2025) | Aristotle, Claude | 21 Dec, 2025
 | [[56]](https://www.erdosproblems.com/56) | 🟢 Ahlswede and Khachatrian (1995) | Aristotle, GPT | 25 Nov, 2025
 | [[93]](https://www.erdosproblems.com/93) | 🟢 Altman (1963) | Aristotle, Claude Opus 4.5, Claude Opus 4.6, Gemini 3 Flash, Gemini 3 Pro, Numina Lean Agent | 17 Feb, 2026
