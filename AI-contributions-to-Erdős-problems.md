@@ -483,6 +483,7 @@ Sorted by the author's last name alphabetically.
 | [[540]](https://www.erdosproblems.com/540) | 🟢 Szemerédi (1970) | Aristotle | 15 Apr, 2026
 | [[541]](https://www.erdosproblems.com/541) | 🟢 Grynkiewicz (2011) | Aristotle, GPT | 30 Dec, 2025
 | [[582]](https://www.erdosproblems.com/582) | 🟢 Folkman (1970) | Aristotle | 5 Feb, 2026
+| [[603]](https://www.erdosproblems.com/603) | 🟢 Chojecki and GPT-5.4 Pro (2026) | Codex, GPT-5.5 | 17 May, 2026
 | [[613]](https://www.erdosproblems.com/613) | 🟢 Pikhurko (2001) | GPT Pro | 4 Nov, 2025
 | [[618]](https://www.erdosproblems.com/618) | 🟢 Alon | Aristotle | 8 Feb, 2026
 | [[621]](https://www.erdosproblems.com/621) | 🟢 Norin and Sun (2016) | Aristotle | 19 Apr, 2026
