@@ -1,5 +1,3 @@
 If the social media post is recent, the claim may be undergoing peer review over at the [Erdős problem web site](https://www.erdosproblems.com/). The discussion page for the Erdős problem in question is the best place to get updates.
 
-A problem that is pending assessment is placed in [section 3](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems#sect-3). Once the discussion has reached consensus, the contribution will be moved to a different section; until then, we recommend taking claims about this achievement with a grain of salt. See also [disclaimer 10](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats#disclaimer-10).
-
 Bear in mind that social media and online communities may selectively present news items that are consistent with a single narrative, downplaying or not mentioning news items that go against such a narrative. The effects of [observer bias](https://en.wikipedia.org/wiki/Observer_bias) and [reporting bias](https://en.wikipedia.org/wiki/Reporting_bias) may also be present; we encourage direct inspection of the source material and seeking out diverse opinions.
