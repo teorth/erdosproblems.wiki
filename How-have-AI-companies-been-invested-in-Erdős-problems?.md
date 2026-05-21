@@ -17,3 +17,4 @@ We wouldn't know internal details. However, there are some public announcements.
 * Nov 2025. This [blog post](https://openai.com/index/accelerating-science-gpt-5/) + associated [arXiv preprint](https://arxiv.org/abs/2511.16072).
 * Mar 2026. This [arXiv preprint](https://arxiv.org/abs/2603.29961).
 * Apr 2026. This [arXiv preprint](https://arxiv.org/abs/2604.06609).
+* May 2026. This [blog post](https://openai.com/index/model-disproves-discrete-geometry-conjecture/) + associated [arXiv preprint](https://arxiv.org/abs/2605.20695).
