@@ -1,12 +1,10 @@
 ## Top-level
 
-We divide [AI contributions](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems) into three top-level categories:
+We divide [AI contributions](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems) into two top-level categories:
 
 * [Section 1](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems#sect-1) contains contributions to Erdős problems in which AI systems play a *primary* role.
 
 * [Section 2](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems#sect-2) contains contributions to Erdős problems in which AI systems play a *secondary* role.
-
-* [Section 3](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems#sect-3) contains contributions that are pending assessment.
 
 **What is a primary/secondary contribution?** Roughly, a contribution is primary if it proposes ideas, advances understanding, or makes progress in a way that, for a human, qualifies for authorship in a potential work. Admittedly this is subjective.
 
