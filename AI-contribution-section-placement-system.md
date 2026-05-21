@@ -37,28 +37,28 @@ These depend on two subjective concepts:
 *Literature presence*: comparable literature unknown.<br>
 *Human involvement*: non-significant.
 
-**Note**. Be mindful of a strong reporting bias: a failure of an AI system to make progress on a problem may not be reported. We do not advise inferring success rates of AI systems just from this data.
+Be mindful of a strong reporting bias: a failure of an AI system to make progress on a problem may not be reported. We do not advise inferring success rates of AI systems just from this data.
 
 ### Section 1(b). AI alongside literature
 
 *Literature presence*: comparable literature discovered *afterwards*.<br>
 *Human involvement*: non-significant.
 
-**Note**. The literature might be included in the AI training data. But even if it were, we cannot conclude from this whether the AI contributions were influenced by this literature. The AI system may have independently arrived at a comparable solution by itself. However, we do our best to extract any literature connections we can find according to professional standards. You can also compare the AI contributions with literature and draw your own tentative conclusions. (We do not endorse the view that *plagiarism* is automatic just from presence in training data, as then by analogy a human who has seen a result, does not remember it, and later re-derives it also plagiarizes, which is absurd.)
+The literature might be included in the AI training data. But even if it were, we cannot conclude from this whether the AI contributions were influenced by this literature. The AI system may have independently arrived at a comparable solution by itself. However, we do our best to extract any literature connections we can find according to professional standards. You can also compare the AI contributions with literature and draw your own tentative conclusions. (We do not endorse the view that *plagiarism* is automatic just from presence in training data, as then by analogy a human who has seen a result, does not remember it, and later re-derives it also plagiarizes, which is absurd.)
 
 ### Section 1(c). AI building on literature
 
 *Literature presence*: comparable literature known *beforehand* and not discovered *afterwards*.<br>
 *Human involvement*: non-significant.
 
-**Note**. The literature may have been provided as input to the AI system itself. In the case where it was not provided, the literature might still be included in the AI training data. The exact nature of such interaction varies with the problem; please visit the problem pages for more details.
+The literature may have been provided as input to the AI system itself. In the case where it was not provided, the literature might still be included in the AI training data. The exact nature of such interaction varies with the problem; please visit the problem pages for more details.
 
 ### Section 1(d). AI collaborating with humans
 
 *Literature presence*: any.<br>
 *Human involvement*: significant.
 
-**Note**. It is expected that projects involving significant human input rely on or are inspired by previous literature; and during literature review or refereeing, it is common that other relevant literature is discovered. We do not report these routine linkages. Please refer to the discussion pages for the Erdős problems and/or the writeups of these results for literature connections.
+It is expected that projects involving significant human input rely on or are inspired by previous literature; and during literature review or refereeing, it is common that other relevant literature is discovered. We do not report these routine linkages. Please refer to the discussion pages for the Erdős problems and/or the writeups of these results for literature connections.
 
 ## Section 2. Secondary contributions
 
@@ -68,7 +68,7 @@ Section 2 is further subdivided into:
 
 *Literature search* is to look for works and results that are relevant to the problem.
 
-**Note**. This section includes both (i) results of an AI system being explicitly instructed to perform a literature search, and (ii) results of an AI system that was not explicitly instructed to perform a literature search but performed one, and for which this was an essential component of the final results. Use of AI to explain standard concepts that might be found in an encyclopaedic reference, such as Wikipedia, are not recorded.
+This section includes both (i) results of an AI system being explicitly instructed to perform a literature search, and (ii) results of an AI system that was not explicitly instructed to perform a literature search but performed one, and for which this was an essential component of the final results.
 
 ### Section 2(b). Formalization
 
@@ -78,7 +78,7 @@ Section 2 is further subdivided into:
 
 *Rewriting* is to produce a document based on a previous document either directly or via a critique.
 
-**Note**. Uses of AI to perform minor edits such as spelling or grammar fixes, translate from one language to another, extract or reformat data, or summarize an existing document, are not recorded. The standard is that the generated revision or critique led to substantive mathematical contributions to the argument, for instance by identifying gaps, simplifying proofs, or strengthening results.
+Uses of AI to perform minor edits such as spelling or grammar fixes, translate from one language to another, extract or reformat data, or summarize an existing document, are not recorded. The standard is that the generated revision or critique led to substantive mathematical contributions to the argument, for instance by identifying gaps, simplifying proofs, or strengthening results.
 
 ### Section 2(d). Computation
 
@@ -87,22 +87,16 @@ Section 2 is further subdivided into:
 **Q**: *Isn't AI automatically computing by its nature?*<br>
 **A**: Unless the desired task is directly performed by AI, the AI must write code to perform the *requested* computation. The *writing of code* and other informal reasoning is usually not a well-defined task, even though the code itself performs a well-defined task. So in practice this correctly defines what you'd expect regardless of the AI's nature. See also [here](https://plato.stanford.edu/entries/supervenience/) if curious.
 
-**Note**. Only computation which materially helped a research project on the problem in question are recorded.
-
-## Section 3. Pending assessment
-
-**Note**. Works in progress are not included in this section until there is consensus that the contributions have stabilized into completed forms suitable for review.
+Only computation which materially helped a research project on the problem in question are recorded.
 
 ## Contributions not recorded
 
 * Minor observations.
 
-* Verification and critique of other works.
+* Works in progress or otherwise not ready for review.
 
-* Explanation of standard concepts; see section 2(a).
+* Verification and critique of other works.
 
 * Auxiliary writing tasks; see section 2(c).
 
 * Non-significant computation; see section 2(d).
-
-* Contributions not ready for review; see section 3.
