@@ -31,3 +31,9 @@ We hope that it is useful to understand AI trajectories and to gather preliminar
 *Final outcome*. Novel technique resolving this problem, [[1217]](https://www.erdosproblems.com/1217), [[164]](https://www.erdosproblems.com/164), and two other conjectures.
 
 *Resources*. This [arXiv preprint](https://arxiv.org/abs/2605.00301). This [blog post](https://terrytao.wordpress.com/2026/05/03/primitive-sets-and-von-mangoldt-chains-erdos-problem-1196-and-beyond/).
+
+## Problem [[90]](https://www.erdosproblems.com/90)
+
+*Timeframe*. May 2026.
+
+(Ongoing development.)
