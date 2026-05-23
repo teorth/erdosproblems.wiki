@@ -36,4 +36,6 @@ We hope that it is useful to understand AI trajectories and to gather preliminar
 
 *Timeframe*. May 2026.
 
+*Significance*. Resolved major open problem in a mathematical area with prior widespread expert attention.
+
 (Ongoing development.)
