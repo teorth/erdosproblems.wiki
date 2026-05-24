@@ -38,4 +38,6 @@ We hope that it is useful to understand AI trajectories and to gather preliminar
 
 *Significance*. Resolved major open problem in a mathematical area with prior widespread expert attention.
 
-(Ongoing development.)
+*Final outcome*. Also disproved [[92]](https://www.erdosproblems.com/92). Admissible exponent recorded as a new [optimization constant](https://teorth.github.io/optimizationproblems/constants/84a.html).
+
+*Resources*. This [arXiv preprint](https://arxiv.org/abs/2605.20695). This [arXiv preprint](https://arxiv.org/abs/2605.20579). This [MathOverflow question](https://mathoverflow.net/questions/511514/what-is-the-unit-distance-exponent).
