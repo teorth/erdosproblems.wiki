@@ -11,6 +11,7 @@ We wouldn't know internal details. However, there are some public announcements.
 * Nov 2025. This [arXiv preprint](https://arxiv.org/abs/2511.02864).
 * Jan 2026. This [arXiv preprint](https://arxiv.org/abs/2601.22401).
 * Feb 2026. This [blog post](https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think/) + associated [arXiv preprint](https://arxiv.org/abs/2602.10177).
+* May 2026. This [arXiv preprint](https://arxiv.org/abs/2605.22763).
 
 ## OpenAI
 
