@@ -422,7 +422,7 @@ Sorted by the author's last name alphabetically.
 | Problem | Proof to formalize | AI systems | Date |
 | ------- | ------------------ | ---------- | -----|
 | [[16]](https://www.erdosproblems.com/16) | 🟢 Chen (2023) | Antigravity, Gemini 3.1 Pro | 25 Feb, 2026
-| [[24]](https://www.erdosproblems.com/24) | 🟢 Grzesik (2012) | Aristotle | 23 Apr, 2026
+| [[24]](https://www.erdosproblems.com/24) | 🟢 Grzesik (2012) | Aristotle | 23 Apr-26 May, 2026
 | [[26]](https://www.erdosproblems.com/26) | 🟢 Ruzsa | Aristotle | 28 Dec, 2025
 | [[31]](https://www.erdosproblems.com/31) | 🟢 Lorentz (1954), Wouter van Doorn (2025) | Aristotle, GPT | 24 Nov, 2025
 | [[34]](https://www.erdosproblems.com/34) | 🟢 Konieczny (2015) | Aristotle | 5 Feb, 2026
