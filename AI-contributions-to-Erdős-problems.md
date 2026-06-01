@@ -528,7 +528,7 @@ Sorted by the author's last name alphabetically.
 | [[645]](https://www.erdosproblems.com/645) | 🟢 Brown and Landman (1999) | Aristotle, GPT | 23 Nov, 2025
 | [[646]](https://www.erdosproblems.com/646) | 🟢 Berend (1997) | Aristotle | 27 Feb, 2026
 | [[648]](https://www.erdosproblems.com/648) | 🟢 Cambie (2025) | Aristotle | 4 Feb, 2026
-| [[649]](https://www.erdosproblems.com/649) | 🟢 Tong; Sampaio | Aristotle, GPT | 7 Feb, 2026
+| [[649]](https://www.erdosproblems.com/649) | 🟢 Tong; Sampaio | Aristotle, GPT | 7 Feb-1 Jun, 2026
 | [[650]](https://www.erdosproblems.com/650) | 🟢 He, Li and Tang (2026) | Aristotle | 6-8 Mar, 2026
 | [[658]](https://www.erdosproblems.com/658) | 🟢 Solymosi (2004) | Aristotle | 20 Apr, 2026
 | [[659]](https://www.erdosproblems.com/659) | 🟢 Gemini and Grayzel (2026) | Aristotle | 14 Jan, 2026
