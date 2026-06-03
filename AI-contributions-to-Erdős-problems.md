@@ -544,7 +544,7 @@ Sorted by the author's last name alphabetically.
 | [[751]](https://www.erdosproblems.com/751) | 🟢 Bondy and Vince (1998) | GPT-5.2-Codex, GPT-5.2 Thinking | 27 Jan, 2026
 | [[753]](https://www.erdosproblems.com/753) | 🟢 Alon (1992) | Aristotle | 14 Apr, 2026
 | [[756]](https://www.erdosproblems.com/756) | 🟢 Bhowmick (2024) | Aristotle | 15 Mar, 2026
-| [[760]](https://www.erdosproblems.com/760) | 🟢 Alon, Krivelevich, and Sudakov (1997) | Aristotle | 23 Apr, 2026
+| [[760]](https://www.erdosproblems.com/760) | 🟢 Alon, Krivelevich, and Sudakov (1997) | Aristotle | 23 Apr-2 Jun, 2026
 | [[762]](https://www.erdosproblems.com/762) | 🟢 Steiner (2024) | Aristotle, GPT | 8 Feb, 2026
 | [[765]](https://www.erdosproblems.com/765) | 🟢 Aigner and Ziegler (1998) | Aristotle | 16 May, 2026
 | [[775]](https://www.erdosproblems.com/775) | 🟢 Gao (2025) | Aristotle | 19 Apr, 2026
