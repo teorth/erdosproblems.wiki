@@ -1,4 +1,6 @@
-There are some common pitfalls that we have seen. We hope that some of this advice may help with getting started.
+These are some common pitfalls that we have seen. We hope that some of this advice may help with getting started.
+
+Compare also with recommendations from the [Leiden Declaration](https://leidendeclaration.ai/).
 
 ### 1. Using AI well requires experience
 
