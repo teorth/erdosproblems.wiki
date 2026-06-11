@@ -310,7 +310,7 @@ Sorted by the author's last name alphabetically.
 | [[951]](https://www.erdosproblems.com/951) | Nat Sothanaphan | GPT-5.2 Thinking | 28 Jan, 2026 | 🟡 New solution to variant problem
 | [[976]](https://www.erdosproblems.com/976) | Aron Bhalla | GPT-5.4 | 16 Apr, 2026 | 🟡 Conditional partial result
 | [[1026]](https://www.erdosproblems.com/1026) | Boris Alexeev, Stijn Cambie, Terence Tao, Lawrence Wu | AlphaEvolve, Aristotle, Gemini, GPT | 8 Dec, 2025  | 🟢 Full solution (Lean)
-| [[1038]](https://www.erdosproblems.com/1038) | jspier, Junnosuke Koizumi, Nat Sothanaphan, Terence Tao | AlphaEvolve, GPT-5.2 Thinking, GPT-5.4 Thinking | 16 Dec, 2025-19 Mar, 2026 | 🟡 Partial result
+| [[1038]](https://www.erdosproblems.com/1038) | catsflowers5544, jspier, Junnosuke Koizumi, Kenneth Mendoza, Nat Sothanaphan, Terence Tao, Hua Xu | AlphaEvolve, Claude Fable 5, Codex, GPT-5.2 Thinking, GPT-5.4 Thinking, GPT-5.5 | 16 Dec, 2025-10 Jun, 2026 | 🟡 Partial result
 | [[1039]](https://www.erdosproblems.com/1039) | Houi | Aristotle, Claude Opus 4.6 | 6-8 Mar, 2026 | 🟡 Partial result (Lean)
 | [[1041]](https://www.erdosproblems.com/1041) | shtuka | Claude Opus 4.6, Gemini 3.1 Pro, GPT-5.4 | 17-24 Mar, 2026 | 🔴 Argument with major gaps made
 | [[1062]](https://www.erdosproblems.com/1062) | Damek Davis | GPT-5.4 Pro | 19 Apr, 2026 | 🟡 Partial result
