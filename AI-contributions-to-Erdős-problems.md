@@ -510,6 +510,7 @@ Sorted by the author's last name alphabetically.
 | [[433]](https://www.erdosproblems.com/433) | 🟢 Dixmier (1990) | Aristotle, Claude Opus 4.8, Claude Sonnet 4.6, Gemini 3 Flash, Gemini 3.1 Pro, Project Numina | 24 Feb-29 May, 2026
 | [[434]](https://www.erdosproblems.com/434) | 🟢 Continued from [433] formalization | Aristotle, Claude Opus 4.8 | 24 Feb-29 May, 2026
 | [[435]](https://www.erdosproblems.com/435) | 🟢 Cambie (2025) | Aristotle | 4 Feb, 2026
+| [[441]](https://www.erdosproblems.com/441) | 🟡 Chen and Dai (2007) | AxiomProver | 19 Jun, 2026
 | [[443]](https://www.erdosproblems.com/443) | 🟢 Hegyvári (2025) | Aristotle | 4 Feb, 2026
 | [[447]](https://www.erdosproblems.com/447) | 🟢 Kleitman (1971) | Aristotle | 10 Feb, 2026
 | [[453]](https://www.erdosproblems.com/453) | 🟢 Pomerance (1979) | Aristotle | 31 Jan, 2026
