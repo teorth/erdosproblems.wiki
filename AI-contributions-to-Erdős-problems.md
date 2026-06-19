@@ -486,6 +486,7 @@ Sorted by the author's last name alphabetically.
 | [[303]](https://www.erdosproblems.com/303) | 🟢 Brown and Rödl (1991) | Seed Prover | 21 Dec, 2025
 | [[314]](https://www.erdosproblems.com/314) | 🟢 Lim and Steinerberger (2024) | Aristotle | 1 Apr, 2026
 | [[315]](https://www.erdosproblems.com/315) | 🟢 Kamio (2025) | Aristotle | 31 Jan, 2026
+| [[328]](https://www.erdosproblems.com/328) | 🟢 Nešetřil and Rödl (1985) | AxiomProver | 19 Jun, 2026
 | [[330]](https://www.erdosproblems.com/330) | 🟢 GPT-5.5 Pro and Turturean (2026) | Codex, GPT-5.5 Pro | 5 May, 2026
 | [[331]](https://www.erdosproblems.com/331) | 🟢 Ruzsa | Aristotle | 31 Jan, 2026
 | [[337]](https://www.erdosproblems.com/337) | 🟢 Ruzsa and Turjányi (1985) | Aristotle | 10 Dec, 2025
