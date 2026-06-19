@@ -500,6 +500,7 @@ Sorted by the author's last name alphabetically.
 | [[370]](https://www.erdosproblems.com/370) | 🟢 Steinerberger (2025) | Aristotle, GPT | 24 Nov, 2025
 | [[392]](https://www.erdosproblems.com/392) | 🟢 Tao (2026) | Various | 6 Jan-23 Feb, 2026
 | [[399]](https://www.erdosproblems.com/399) | 🟢 Barfield (2025) | Codex | Feb 2026
+| [[403]](https://www.erdosproblems.com/403) | 🟢 Unspecified | AxiomProver | 19 Jun, 2026
 | [[418]](https://www.erdosproblems.com/418) | 🟢 Browkin and Schinzel (1995) | Aristotle, GPT | 22 Nov, 2025
 | [[419]](https://www.erdosproblems.com/419) | 🟢 Sawhney (2025) | Aristotle | 31 Jan, 2026
 | [[425]](https://www.erdosproblems.com/425) | 🟢 Erdős (1938) | Aristotle, GPT | 5-17 May, 2026
