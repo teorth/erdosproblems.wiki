@@ -554,6 +554,7 @@ Sorted by the author's last name alphabetically.
 | [[694]](https://www.erdosproblems.com/694) | 🟢 GPT-5.5 Pro (2026) | Aristotle, Claude Code, Claude Opus 4.7, GPT-5.5 Pro | 3 May-5 Jun, 2026
 | [[698]](https://www.erdosproblems.com/698) | 🟢 Bergman (2011) | Aristotle | 16 Jan, 2026
 | [[707]](https://www.erdosproblems.com/707) | 🟢 Hall (1947) | GPT | 23 Nov, 2025
+| [[716]](https://www.erdosproblems.com/716) | 🟢 Ruzsa and Szemerédi (1978) | Aristotle | 20 Jun, 2026
 | [[728]](https://www.erdosproblems.com/728) | 🟢 Pomerance (2026) | Aristotle | 22 Jan, 2026
 | [[750]](https://www.erdosproblems.com/750) | 🟢 Chojecki and GPT-5.5 Pro (2026) | Claude Code, Claude Opus 4.7, GPT-5.5 Pro | 4 May, 2026
 | [[751]](https://www.erdosproblems.com/751) | 🟢 Bondy and Vince (1998) | GPT-5.2-Codex, GPT-5.2 Thinking | 27 Jan, 2026
