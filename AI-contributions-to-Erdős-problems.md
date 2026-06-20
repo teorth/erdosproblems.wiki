@@ -496,7 +496,7 @@ Sorted by the author's last name alphabetically.
 | [[337]](https://www.erdosproblems.com/337) | 🟢 Ruzsa and Turjányi (1985) | Aristotle | 10 Dec, 2025
 | [[350]](https://www.erdosproblems.com/350) | 🟢 Ryavec (1974) | Aristotle, GPT | 25 Nov, 2025
 | [[351]](https://www.erdosproblems.com/351) | 🟢 Barreto, GPT-5.5 Pro, and Price (2026) | Claude Opus 4.7, GPT-5.5 Pro | 6 May, 2026
-| [[353]](https://www.erdosproblems.com/353) | 🟡 Kovač and Predojević (2024) + Koizumi (2025) | Aristotle | 19-20 Jun, 2026
+| [[353]](https://www.erdosproblems.com/353) | 🟢 Kovač and Predojević (2024) + Koizumi (2025) | Aristotle | 19-20 Jun, 2026
 | [[355]](https://www.erdosproblems.com/355) | 🟢 van Doorn and Kovač (2025) (almost the entirety) | Aristotle, Gemini 3 | 30 Jan-13 Mar, 2026
 | [[363]](https://www.erdosproblems.com/363) | 🟢 Ulas (2005) | Aristotle | 10 Mar, 2026
 | [[367]](https://www.erdosproblems.com/367) | 🟡 van Doorn and Tao (2025) | Aristotle | 22 Nov, 2025
