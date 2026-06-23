@@ -92,6 +92,7 @@ Sorted by the author's last name alphabetically.
 | [[125]](https://www.erdosproblems.com/125) | DeepMind prover agent | 21 Feb, 2026 | 🟡 Solution to variant problem (Lean)
 | [[125]](https://www.erdosproblems.com/125) | DeepMind prover agent | 30 Mar, 2026 | 🟢 Full solution (Lean)
 | [[138]](https://www.erdosproblems.com/138) | DeepMind prover agent | 10 Apr, 2026 | 🟡 Partial result (Lean)
+| [[176]](https://www.erdosproblems.com/176) | Codex, GPT-5.5 Pro | 23 Jun, 2026 | ⚪ Candidate partial result (Lean)
 | [[205]](https://www.erdosproblems.com/205) | Aristotle, GPT-5.2 Thinking | 10 Jan, 2026 | 🟢 Full solution (Lean)
 | [[233]](https://www.erdosproblems.com/233) | GPT-5.2 Pro | 18 Jan, 2026 | 🔴 Incorrect (conditional) proof found
 | [[251]](https://www.erdosproblems.com/251) | GPT-5.4 Pro | 15 Apr, 2026 | 🟡 Solution to variant problem
