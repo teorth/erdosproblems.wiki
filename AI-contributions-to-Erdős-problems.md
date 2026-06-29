@@ -81,6 +81,7 @@ Sorted by the author's last name alphabetically.
 | Problem | AI systems | Date | Outcome |
 | ------- | ---------- | ---- | ------- |
 | [[11]](https://www.erdosproblems.com/11) | Aristotle, GPT | 24 Jan, 2026 | 🔴 Incorrect claim made
+| [[36]](https://www.erdosproblems.com/36) | GPT-5.5 Pro | 29 Jun, 2026 | ⚪ Candidate partial result
 | [[38]](https://www.erdosproblems.com/38) | GPT-5.5 Pro | 25 Apr, 2026 | 🟢 Full solution
 | [[42]](https://www.erdosproblems.com/42) | Codex, GPT-5.2, GPT-5.2 Pro | 19 Jan, 2026 | 🟡 Partial result (Lean)
 | [[51]](https://www.erdosproblems.com/51) | ChatGPT free version | 11 Jan, 2026 | 🔴 Incorrect proof found
