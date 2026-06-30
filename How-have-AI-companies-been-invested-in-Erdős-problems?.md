@@ -1,3 +1,7 @@
+**The wiki is no longer updated. The latest data is as of Jun 30, 2026.**
+
+***
+
 We are decidedly unaffiliated with any AI company.
 
 Nevertheless, due to public attention on Erdős problems and the fact that these happen to be a suitable collection of open problems to measure AI systems at this time, there has been some interest from AI companies in tackling these problems.
