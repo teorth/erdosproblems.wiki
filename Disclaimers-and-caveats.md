@@ -1,3 +1,7 @@
+**The wiki is no longer updated. The latest data is as of Jun 30, 2026.**
+
+***
+
 Here are some disclaimers on AI contributions to Erdős problems.
 
 <a id="disclaimer-1"></a>
