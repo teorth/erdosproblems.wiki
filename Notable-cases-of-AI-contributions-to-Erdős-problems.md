@@ -1,3 +1,7 @@
+**The wiki is no longer updated. The latest data is as of Jun 30, 2026.**
+
+***
+
 We record some notable cases of AI contributions to Erdős problems.
 
 We hope that it is useful to understand AI trajectories and to gather preliminary information for further investigation.
