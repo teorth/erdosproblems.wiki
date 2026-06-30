@@ -1,3 +1,7 @@
+**The wiki is no longer updated. The latest data is as of Jun 30, 2026.**
+
+***
+
 This AI Wiki collects contributions of AI systems to the understanding of Erdős problems.
 
 If you are interested in getting started with using AI for research mathematics, we have some [free advice](https://github.com/teorth/erdosproblems/wiki/Getting-started-with-using-AI-for-research-mathematics).
