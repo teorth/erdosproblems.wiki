@@ -1,3 +1,7 @@
+**The wiki is no longer updated. The latest data is as of Jun 30, 2026.**
+
+***
+
 These are some common pitfalls that we have seen. We hope that some of this advice may help with getting started.
 
 Compare also with recommendations from the [Leiden Declaration](https://leidendeclaration.ai/).
