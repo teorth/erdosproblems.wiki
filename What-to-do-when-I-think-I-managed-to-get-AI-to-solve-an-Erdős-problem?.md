@@ -1,3 +1,7 @@
+**The wiki is no longer updated. The latest data is as of Jun 30, 2026.**
+
+***
+
 This can be exciting. But you can easily get misled since AI systems can give incorrect statements and arguments. In particular, [disclaimers](https://github.com/teorth/erdosproblems/wiki/Disclaimers-and-caveats) 2, 4, 6, 8, and 10 are related.
 
 ## Questions to ask yourself
