@@ -1,3 +1,7 @@
+**The wiki is no longer updated. The latest data is as of Jun 30, 2026.**
+
+***
+
 Welcome to the AI Wiki of [Erdős problems site](https://www.erdosproblems.com/).
 
 Main page
