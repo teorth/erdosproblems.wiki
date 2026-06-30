@@ -1,3 +1,7 @@
+**The wiki is no longer updated. The latest data is as of Jun 30, 2026.**
+
+***
+
 ## Top-level
 
 We divide [AI contributions](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems) into two top-level categories:
